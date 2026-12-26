@@ -143,3 +143,19 @@ A thief hides inside other people’s blinks. Her pursuer happens to blink for a
 姐姐说父亲一生没吃过自己种的苹果。妹妹在遗物里找到一枚果核。
 
 Sigrid says their father never tasted his own apples. Inga finds a core among his things.
+
+### 017 · [海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](../san-vela/night-desk.md)
+
+圣维拉市 / San Vela　｜　海怪奇观 · 酒店通话剧 / Sea monster, telephone play
+
+空旅馆沉到海里后，前台电话每晚都会响。接线员听到的第一句是「我是那头鲸。」
+
+The hotel went down empty. Each night its reception phone rings. The first words are “I’m the whale.”
+
+### 018 · [黑牌朝外 / Black Side Out](../blackridge/nameplate.md)
+
+黑岩市 / Blackridge　｜　犯罪独白 · 工业怪谈 / Crime confession, industrial folklore
+
+你替公司抹掉一个人的名字，第二天他的家属就开始喊你妈妈。
+
+Erase a worker from the books and the next morning their family calls you Mum.
