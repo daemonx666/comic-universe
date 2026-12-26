@@ -717,3 +717,27 @@ Seventeen-year-old Lan first stands in midair while chasing a borrowed coin.
 同一天有五位爸爸来接露西亚放学。只有一个记得带她讨厌吃的苹果。
 
 Five fathers show up after school. Only one brings the apple Lucía hates.
+
+### 084 · [我只雇你修白纸 / I Only Hire You for Blank Paper](../granville/blank.md)
+
+格兰维尔市 / Granville　｜　师徒前传 · 手艺 / Apprenticeship
+
+她先学会把一张纸补得谁都看不出来，才接到一桩绝不能补好的委托。
+
+First she learns to make a repair invisible. Then comes a job she must leave unfinished.
+
+### 085 · [在此停留三秒 / Hold for Three Seconds](../neonfall/sit.md)
+
+霓光市 / Neonfall　｜　异能初现 · 一间剪辑室 / A power in the cutting room
+
+第一次看见未来时，米娜以为同事把三秒后的素材剪错了位置。
+
+Mina first sees the future and blames the assistant for misplacing a shot.
+
+### 086 · [雪里两只红袜子 / Red Socks in the Snow](../northwick/warm.md)
+
+诺斯维克市 / Northwick　｜　测绘员前传 · 极地探路 / Surveyor, polar expedition
+
+地图上有两条完全一样的路。西格丽走上左边那条，十五年后才知道谁画了右边那条。
+
+Two identical paths cross the map. Sigrid takes the left. Fifteen years later she learns who drew the right.
