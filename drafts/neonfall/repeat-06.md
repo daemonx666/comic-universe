@@ -97,3 +97,7 @@ Rotate the order slip seen in heat two. Let the reader compare the three paths. 
 | 3 | 「这场我当第二棒，先接住再说。」 | “I’ll be on the second leg. Let me catch it first.” |
 | 4 | 「那队长呢？」姜焰把护腕塞到他手里。「给你当四十秒。用完给我。」 | “Who’s captain?” Jenna puts the wrist guard in his hand. “Yours for forty seconds. Bring it back.” |
 | 5 | 裁判看看表格上清清楚楚的两行签名，粥汁正慢慢往下滴。「转队还用吗？」梁羽「用。我还没滑过呢。」 | Ref looks at two legible names, congee dripping off the paper. “Still want the transfer?” Finn. “Yes. Haven’t raced yet.” |
+
+---
+
+[下一回 / Continue · 夜间重播 07 · 直道上的四秒 / Late Repeat 07 · Four Seconds of Straight](../neonfall/repeat-07.md)

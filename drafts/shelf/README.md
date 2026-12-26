@@ -53,7 +53,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **云上的地址 / Address Above the Clouds**　[411](../langu/clouds-01.md) → [412](../langu/clouds-02.md) → [413](../langu/clouds-03.md) → [414](../langu/clouds-04.md) → [415](../langu/clouds-05.md) → [416](../langu/clouds-06.md) → [417](../langu/clouds-07.md) → [418](../langu/clouds-08.md) → [419](../langu/clouds-09.md) → [420](../langu/clouds-10.md)
 - **第三张脸 / A Third Face**　[421](../shuangqiao/third-01.md) → [422](../shuangqiao/third-02.md) → [423](../shuangqiao/third-03.md) → [424](../shuangqiao/third-04.md) → [425](../shuangqiao/third-05.md) → [426](../shuangqiao/third-06.md) → [427](../shuangqiao/third-07.md) → [428](../shuangqiao/third-08.md) → [429](../shuangqiao/third-09.md) → [430](../shuangqiao/third-10.md)
 - **禁书修复室 / The Banned Book Bindery**　[431](../granville/bindery-01.md) → [432](../granville/bindery-02.md) → [433](../granville/bindery-03.md) → [434](../granville/bindery-04.md) → [435](../granville/bindery-05.md) → [436](../granville/bindery-06.md) → [437](../granville/bindery-07.md) → [438](../granville/bindery-08.md) → [439](../granville/bindery-09.md) → [440](../granville/bindery-10.md)
-- **夜间重播 / Late Repeat**　[441](../neonfall/repeat-01.md) → [442](../neonfall/repeat-02.md) → [443](../neonfall/repeat-03.md) → [444](../neonfall/repeat-04.md) → [445](../neonfall/repeat-05.md) → [446](../neonfall/repeat-06.md)
+- **夜间重播 / Late Repeat**　[441](../neonfall/repeat-01.md) → [442](../neonfall/repeat-02.md) → [443](../neonfall/repeat-03.md) → [444](../neonfall/repeat-04.md) → [445](../neonfall/repeat-05.md) → [446](../neonfall/repeat-06.md) → [447](../neonfall/repeat-07.md) → [448](../neonfall/repeat-08.md) → [449](../neonfall/repeat-09.md)
 
 <a id="vol-01"></a>
 
@@ -3802,3 +3802,27 @@ Mina sees the frame ahead in perfect detail. Nobody reminds her that her future 
 梁羽的转队申请只有一处没填。米娜借来一支笔，把那处空白拿给了两位队长。
 
 There’s one empty space on Finn’s transfer request. Mina borrows a pen and shows the gap to both captains.
+
+### 447 · [夜间重播 07 · 直道上的四秒 / Late Repeat 07 · Four Seconds of Straight](../neonfall/repeat-07.md)
+
+霓光市 / Neonfall　｜　霓光第二案 · 雨夜轮滑 / Neonfall II, night skating · P25–28 · 12 格 / 12 panels
+
+轮到梁羽决定往哪儿跑以后，他用了半辈子那么长的四秒，享受了一回不等人的日子。
+
+When Finn finally gets to choose a direction he takes four seconds, half a lifetime, to discover what it’s like not to wait.
+
+### 448 · [夜间重播 08 · 再换一次 / Late Repeat 08 · One More Change](../neonfall/repeat-08.md)
+
+霓光市 / Neonfall　｜　霓光第二案 · 雨夜轮滑 / Neonfall II, night skating · P29–32 · 19 格 / 19 panels
+
+决胜局开始前，金队也交了一张换人表。场上最想看看前面那条直道的人，足足等了十二年。
+
+Gold hands in a change before the decider. The skater who’s waited longest for a clear straight ahead has waited twelve years.
+
+### 449 · [夜间重播 09 · 借把椅子 / Late Repeat 09 · A Seat for One Second](../neonfall/repeat-09.md)
+
+霓光市 / Neonfall　｜　霓光第二案 · 雨夜轮滑 / Neonfall II, night skating · P33–36 · 17 格 / 17 panels
+
+裁判能叫停比赛。她喊停的时候，场上还有一个人得再滑三秒钟。
+
+A referee can stop a race. When she blows the whistle one skater still has three seconds to go.
