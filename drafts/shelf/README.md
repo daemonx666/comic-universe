@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22)
 
 ## 连载顺序 / Reading order
 
@@ -30,6 +30,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **错误博士 · 退货之夜 / Dr. Error · Many Happy Returns**　[175](../shelf/return-slip.md) → [176](../shelf/empty-drawer.md) → [177](../shelf/receipt-end.md)
 - **千人龙 / The Thousandfold Dragon**　[178](../shelf/last-scale.md) → [179](../shelf/dragon-zero.md) → [180](../shelf/dragon-dance.md)
 - **星期日大使 / The Sunday Ambassador**　[187](../shelf/foreign-post.md) → [188](../shelf/four-clocks.md) → [189](../shelf/missing-shadow.md) → [190](../shelf/home-post.md)
+- **败者专车 / A Ride for the Loser**　[211](../shelf/loser-fare.md) → [212](../shelf/fare-two.md) → [213](../shelf/home-bound.md)
 
 <a id="vol-01"></a>
 
@@ -1794,3 +1795,31 @@ The last human at the rescue station retires. A dog takes the first call. One ho
 全校最畅销的英雄杂志卖出了二百份。有人用其中一份，找到了九个英雄不准备公开的住址。
 
 The school’s best-selling hero zine moves two hundred copies. Someone uses one to find the private addresses of nine heroes.
+
+<a id="vol-22"></a>
+
+## 22　无名之辈 / Names Unlisted
+
+### 211 · [败者专车 Ⅰ · 请从后门上车 / A Ride for the Loser I · Please Get In Back](../shelf/loser-fare.md)
+
+咏港市 / Songport　｜　街头黑色电影 · 普通人 / Street noir, an ordinary driver
+
+每次超级英雄输掉一场架，总有一辆旧出租车停在他身边。今天来打车的是赢的那个。
+
+Whenever a superhero loses, a shabby cab pulls up beside him. Tonight the winner wants a ride.
+
+### 212 · [败者专车 Ⅱ · 不开车的那一天 / A Ride for the Loser II · The Day I Didn’t Drive](../shelf/fare-two.md)
+
+咏港市 / Songport　｜　追车惊悚 · 多人通话 / Street chase, one line open
+
+贺云珠开过城里每一条街。全城只剩下一个她二十年来不肯经过的路口。
+
+Pearl’s driven every street in town. Only one crossing she’s avoided for twenty years.
+
+### 213 · [败者专车 Ⅲ · 这一趟不收钱 / A Ride for the Loser III · This One’s on Me](../shelf/home-bound.md)
+
+咏港市 / Songport　｜　街头英雄 · 终点站 / Street heroes, last stop
+
+后座的男人能指定下一个转弯。司机还有一件事可以自己决定，她开的是不是一趟生意。
+
+The passenger can pick the next turn. The driver still gets to decide whether this journey is a fare.
