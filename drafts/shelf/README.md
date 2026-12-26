@@ -6,7 +6,7 @@
 
 Earth Year 217. One country, many local ways of life. Start anywhere. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10)
 
 ## 连载顺序 / Reading order
 
@@ -773,3 +773,31 @@ The first Golden Tooth winner never entered a race. He didn’t even know the pe
 十一岁的莱拉决定给妈妈一个没有太阳的下午。整个市集的人都因此看见了妈妈藏起来的第二份工作。
 
 Eleven-year-old Layla gives her mother a sunless afternoon. The whole market sees her other job.
+
+<a id="vol-10"></a>
+
+## 10　无主之能 / Unclaimed Powers
+
+### 091 · [千万别跟她说谢谢 / Whatever You Do, Don’t Thank Her](../shelf/thankyou.md)
+
+弧光市 / Arclight　｜　超人系 · 追击 / Superhuman chase
+
+只要有人真心感谢救命恩人，刀枪不入的身体就会换一个主人。
+
+When a rescued person offers sincere thanks, an invulnerable body changes hands.
+
+### 092 · [谁先睡着谁赢 / First to Fall Asleep Wins](../shelf/sleeper.md)
+
+黑麦市 / Rye City　｜　对抗赛 · 梦境动作 / Tournament of dreams
+
+冠军能替别人做噩梦。去年的冠军已经连续三百六十四天不肯闭眼。
+
+The winner can take anyone’s nightmare. Last year’s champion hasn’t closed her eyes in 364 days.
+
+### 093 · [削苹果的人继承海洋 / Whoever Peels the Apple Inherits the Sea](../shelf/peel.md)
+
+泊岬市 / Cape Haven　｜　继承 · 家族冒险 / Inheritance, family adventure
+
+祖父把遗产留给会削出一整条苹果皮的人。七个孙子都考了厨师证，海却挑中了街边的流浪汉。
+
+Seven grandchildren trained as chefs. The sea went to the man sleeping under the arcade.
