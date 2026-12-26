@@ -19,6 +19,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **夜班特别调查 / After-Hours Investigations**　[071](../shelf/dining-car.md) → [072](../shelf/spare.md) → [073](../shelf/seconds.md) → [074](../shelf/inch.md) → [075](../shelf/hot-sugar.md) → [076](../shelf/six-thousand.md) → [077](../shelf/bells.md) → [078](../shelf/receipt.md) → [079](../shelf/return-track.md) → [080](../shelf/service.md)
 - **偏一度 / One Degree**　[097](../shelf/degree-court.md) → [098](../shelf/degree-pool.md) → [099](../shelf/degree-field.md) → [100](../shelf/degree-sky.md)
 - **白线研究所 / White Line Institute**　[101](../shelf/ceiling.md) → [102](../shelf/voice-test.md) → [103](../shelf/rabbit.md) → [104](../shelf/vacancy.md) → [105](../shelf/canteen.md) → [106](../shelf/shoebox.md) → [107](../shelf/hillside.md) → [108](../shelf/fourth-person.md) → [109](../shelf/first-person.md) → [110](../shelf/lunch-break.md)
+- **英雄下班后 · 六十则四格 / Off-Duty Heroes · Sixty strips**　[111](../shelf/warranty.md) → [112](../shelf/onboarding.md) → [113](../shelf/night-school.md) → [114](../shelf/leftovers.md) → [115](../shelf/shoreleave.md) → [116](../shelf/ceiling-fan.md) → [117](../shelf/family-size.md) → [118](../shelf/borrow-a-pencil.md) → [119](../shelf/test-run.md) → [120](../shelf/another-bowl.md)
 
 <a id="vol-01"></a>
 
@@ -1019,3 +1020,11 @@ Pei’s biggest improvement this term is in throwing erasers back to the last ro
 蓝尔想知道，和一辆公交车约会，送花该送一捧还是四十七捧。
 
 When dating a bus, do you buy one bouquet or forty-seven? Laner would like to know.
+
+### 120 · [给我也盛一碗 / A Bowl for Me Too](../shelf/another-bowl.md)
+
+常宴市 / Everfeast　｜　四格 × 7 / 7 four-panel strips
+
+小甘掌控过一座城市的饭局。她妈要教她怎么和别人分一盘饺子。
+
+Junior once had the city eating out of her hand. Her mother teaches her to share a plate of dumplings.
