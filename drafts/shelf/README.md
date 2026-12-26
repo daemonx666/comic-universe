@@ -572,3 +572,19 @@ A girl living in a viewfinder saves a day’s movements for her little sister’
 在十二位市长同时消失以后，市里最先需要解决的是一条因公滞留在喷泉里的鳄鱼。
 
 When twelve mayors expire at once, the first order of business is an alligator stranded on official duty in a fountain.
+
+### 067 · [请等台上的人谢幕 / Wait for the Bow](../shelf/bow.md)
+
+雾廊市 / Mist Arcade　｜　秘密研究 · 档案续页 / Covert research, an addendum
+
+今天夜里，两个许遥都说自己是假的。教授留下了一张只能发给真许遥的工资单。
+
+Tonight both Yaos claim to be the copy. The professor has left one pay slip for the real one.
+
+### 068 · [尾巴替身 / Stunt Tail](../shelf/stunt.md)
+
+栖日市 / Sunperch　｜　片场动作喜剧 · 蜥蜴人 / Reptilian stunt comedy
+
+剧组压缩预算，把一个动作演员拆成了三个片酬比他低的临时工。
+
+To cut costs a studio splits one stunt performer into three cheaper extras.
