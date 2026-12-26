@@ -88,3 +88,7 @@ Thirty-two. Maritime stunt captain. First volunteer to try Hector’s gloves. Tu
 | 2 | 唐「你要用它停住谁？」 | Nora. “Who do you want to stop?” |
 | 3 | 白鹤把女孩的广告牌翻过去。木板后边，是一道上了三把锁的门。 | Hector swings the poster aside. Three locks on a door. |
 | 4 | 「已经停住了。我只是想让她多活一天。」 | “Already stopped. I’d just like her to live another day.” |
+
+---
+
+[下一回 / Continue · 错误博士 · 最后一个普通人 04 · 燕子没有落水 / Dr. Error · The Last Ordinary Human 04 · The Diver Never Hit the Water](../tidehaven/ordinary-four.md)

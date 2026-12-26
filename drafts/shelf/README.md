@@ -38,7 +38,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **小小的宇宙 / Pocket Universes**　[261](../shelf/button-one.md) → [262](../shelf/button-two.md) → [263](../shelf/button-three.md) → [264](../shelf/button-four.md) → [265](../shelf/button-five.md) → [266](../shelf/button-six.md) → [267](../shelf/button-seven.md) → [268](../shelf/button-eight.md) → [269](../shelf/walking-the-regent.md) → [270](../shelf/paper-at-the-door.md)
 - **消失的周末 / The Missing Weekend**　[271](../shelf/weekend-is-late.md) → [272](../shelf/no-sugar.md) → [273](../shelf/ask-for-the-real-thing.md) → [274](../shelf/per-square-inch.md) → [275](../shelf/hold-the-line.md)
 - **故乡在地球 / Earth Is Home**　[281](../shelf/the-baby-at-the-stop.md) → [282](../shelf/twenty-eight-lunches.md) → [283](../shelf/bugle-in-the-freezer.md) → [284](../shelf/four-hands-for-lunch.md) → [285](../shelf/evacuation-test.md) → [286](../shelf/last-war-prize.md) → [287](../shelf/attendance-at-the-quay.md) → [288](../shelf/the-passenger-list.md) → [289](../shelf/last-flight-of-skiff.md) → [290](../shelf/bring-some-thread.md)
-- **错误博士 · 最后一个普通人 / Dr. Error · The Last Ordinary Human**　[291](../tidehaven/ordinary-one.md) → [292](../tidehaven/ordinary-two.md) → [293](../tidehaven/ordinary-three.md)
+- **错误博士 · 最后一个普通人 / Dr. Error · The Last Ordinary Human**　[291](../tidehaven/ordinary-one.md) → [292](../tidehaven/ordinary-two.md) → [293](../tidehaven/ordinary-three.md) → [294](../tidehaven/ordinary-four.md) → [295](../tidehaven/ordinary-five.md) → [296](../tidehaven/ordinary-six.md)
 
 <a id="vol-01"></a>
 
@@ -2503,3 +2503,27 @@ Nora stops a two-metre shark just short of her nose. Six minutes later it leaves
 台上表演的是右手，台下干活的是左手。左手看守着一百样临潮市最不可靠的东西。
 
 Right hands put on the show. Left hands do the work, watching a hundred of the least reliable things in Tidehaven.
+
+### 294 · [错误博士 · 最后一个普通人 04 · 燕子没有落水 / Dr. Error · The Last Ordinary Human 04 · The Diver Never Hit the Water](../tidehaven/ordinary-four.md)
+
+临潮市 / Tidehaven　｜　旧案 · 变异 / Cold case, mutation · P18–22
+
+那座跳水馆已经关门两年了。八条泳道里还有一条在等人落水。
+
+The diving hall has been closed for two years. One of its eight lanes is still waiting for someone to come down.
+
+### 295 · [错误博士 · 最后一个普通人 05 · 奶油上的小洞 / Dr. Error · The Last Ordinary Human 05 · The Hole in the Icing](../tidehaven/ordinary-five.md)
+
+临潮市 / Tidehaven　｜　重复试验 / Replication · P23–28
+
+白鹤要买一件能永远运转的东西。陈一舟却让他再打自己一块蛋糕，这一次先不要放草莓。
+
+Hector wants something that runs forever. Evan asks for another cake in the face. Hold the strawberry this time.
+
+### 296 · [错误博士 · 最后一个普通人 06 · 剩下十七分钟 / Dr. Error · The Last Ordinary Human 06 · Seventeen Minutes Left](../tidehaven/ordinary-six.md)
+
+临潮市 / Tidehaven　｜　计时 · 危机 / Countdown, emergency · P29–33
+
+全港断电。墙上挂着两只倒计时钟。陈一舟看了一眼，先把两只钟都摘了下来。
+
+Power out across the harbor. Two countdown clocks on the wall. Evan takes one look and pulls them both down.
