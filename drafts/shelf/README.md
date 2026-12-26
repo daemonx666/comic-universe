@@ -32,6 +32,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **星期日大使 / The Sunday Ambassador**　[187](../shelf/foreign-post.md) → [188](../shelf/four-clocks.md) → [189](../shelf/missing-shadow.md) → [190](../shelf/home-post.md)
 - **败者专车 / A Ride for the Loser**　[211](../shelf/loser-fare.md) → [212](../shelf/fare-two.md) → [213](../shelf/home-bound.md)
 - **怪物家谱 / A Family of Monsters**　[221](../shelf/second-widow.md) → [222](../shelf/hollow-coat.md) → [223](../shelf/furnace-visiting-hour.md) → [224](../shelf/borrowed-pink.md) → [225](../shelf/stockyard-of-stags.md) → [226](../shelf/the-eleventh-negative.md) → [227](../shelf/eighty-two-answers.md) → [228](../shelf/the-last-sapling.md) → [229](../shelf/hold-still-goldrun.md) → [230](../shelf/forty-granddads.md)
+- **纸甲兵 / Paper Paladin**　[234](../shelf/keep-this-side-up.md) → [235](../shelf/rain-on-floor-nine.md) → [236](../shelf/fragile-address.md)
 
 <a id="vol-01"></a>
 
@@ -1992,3 +1993,27 @@ The new helmet can’t talk. Every time Gale passes the old lighthouse the dead 
 三千吨的船第一次学走路。教它迈第一步的是四个被同一家工厂开除过的人。
 
 A three-thousand-ton ship learns to walk. Its first lesson comes from four people the same factory fired.
+
+### 234 · [纸甲兵 Ⅰ · 此面朝上 / Paper Paladin I · This Side Up](../shelf/keep-this-side-up.md)
+
+伞湾市 / Parasol Bay　｜　飞行甲 · 街头英雄 / Flight armor, street hero
+
+气象台说两年没下过雨。住在车站檐下的修伞匠已经连续八个月每天接到一把湿伞。
+
+The weather office says it hasn’t rained in two years. For eight months a man under the station eaves has had a wet umbrella delivered every day.
+
+### 235 · [纸甲兵 Ⅱ · 云的九楼 / Paper Paladin II · Cloud, Ninth Floor](../shelf/rain-on-floor-nine.md)
+
+伞湾市 / Parasol Bay　｜　企业秘密 · 高空潜入 / Corporate secrets, infiltration
+
+住在云里的人要洗三次澡。出门前洗一次，回来洗一次，经过保安亭时还有一次。
+
+People in the cloud shower three times. Before going out, coming back in and once more at the security desk.
+
+### 236 · [纸甲兵 Ⅲ · 易碎地址 / Paper Paladin III · Fragile Address](../shelf/fragile-address.md)
+
+伞湾市 / Parasol Bay　｜　垂直空战 · 魔术 / Aerial combat, stage magic
+
+为让两百吨房子在观众面前消失，魔术师得先让一个穷人离开自己的座位。
+
+To vanish two hundred tons of housing in front of an audience, a magician must first get a poor man out of his seat.
