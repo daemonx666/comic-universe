@@ -115,3 +115,7 @@ At her sister’s door Sigrid remembers the line she rehearsed for six years. �
 ---
 
 [地方传说 / Local legend · 元年异闻 · 给一盏灯取名 / Year One · A Name for a Light](../northwick/year-one.md)
+
+---
+
+[诺斯维克第二案 / Northwick II · 冬日来电 01 · 接线生是个邮差 / Winter Call 01 · The Operator Is a Postwoman](../northwick/winter-01.md)

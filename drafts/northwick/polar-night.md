@@ -249,3 +249,7 @@ Full page toward the gutter. Two red lines meet in the real glass corridor. Its 
 | 1 | 门开了。英格手里还端着热水，头发被蒸汽打湿，和六年前一模一样。 | The door opens. Hot water in Inga’s hands, steam in her hair. Just the same as six years ago. |
 | 2 | 西格丽把一张卡片当信递过去。收件人是英格，发件人只写一个「姐」。 | Sigrid offers a card as if it were a letter. Addressed to Inga. The sender simply SIS. |
 | 3 | 西格丽终于想起第一句话。「这封要签收。」 | Sigrid remembers the line at last. “I’ll need a signature for this one.” |
+
+---
+
+[诺斯维克第二案 / Northwick II · 冬日来电 01 · 接线生是个邮差 / Winter Call 01 · The Operator Is a Postwoman](../northwick/winter-01.md)

@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40) · [寂静之城 · 逐格版 / City of Silence · Panel script](#vol-41) · [岚谷 · 云上的地址 / Langu · Address Above the Clouds](#vol-42) · [双桥 · 第三张脸 / Shuangqiao · A Third Face](#vol-43) · [格兰维尔 · 禁书修复室 / Granville · The Banned Book Bindery](#vol-44) · [霓光 · 夜间重播 / Neonfall · Late Repeat](#vol-45)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40) · [寂静之城 · 逐格版 / City of Silence · Panel script](#vol-41) · [岚谷 · 云上的地址 / Langu · Address Above the Clouds](#vol-42) · [双桥 · 第三张脸 / Shuangqiao · A Third Face](#vol-43) · [格兰维尔 · 禁书修复室 / Granville · The Banned Book Bindery](#vol-44) · [霓光 · 夜间重播 / Neonfall · Late Repeat](#vol-45) · [诺斯维克 · 冬日来电 / Northwick · Winter Call](#vol-46)
 
 ## 连载顺序 / Reading order
 
@@ -54,6 +54,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **第三张脸 / A Third Face**　[421](../shuangqiao/third-01.md) → [422](../shuangqiao/third-02.md) → [423](../shuangqiao/third-03.md) → [424](../shuangqiao/third-04.md) → [425](../shuangqiao/third-05.md) → [426](../shuangqiao/third-06.md) → [427](../shuangqiao/third-07.md) → [428](../shuangqiao/third-08.md) → [429](../shuangqiao/third-09.md) → [430](../shuangqiao/third-10.md)
 - **禁书修复室 / The Banned Book Bindery**　[431](../granville/bindery-01.md) → [432](../granville/bindery-02.md) → [433](../granville/bindery-03.md) → [434](../granville/bindery-04.md) → [435](../granville/bindery-05.md) → [436](../granville/bindery-06.md) → [437](../granville/bindery-07.md) → [438](../granville/bindery-08.md) → [439](../granville/bindery-09.md) → [440](../granville/bindery-10.md)
 - **夜间重播 / Late Repeat**　[441](../neonfall/repeat-01.md) → [442](../neonfall/repeat-02.md) → [443](../neonfall/repeat-03.md) → [444](../neonfall/repeat-04.md) → [445](../neonfall/repeat-05.md) → [446](../neonfall/repeat-06.md) → [447](../neonfall/repeat-07.md) → [448](../neonfall/repeat-08.md) → [449](../neonfall/repeat-09.md) → [450](../neonfall/repeat-10.md)
+- **冬日来电 / Winter Call**　[451](../northwick/winter-01.md) → [452](../northwick/winter-02.md) → [453](../northwick/winter-03.md)
 
 <a id="vol-01"></a>
 
@@ -3834,3 +3835,31 @@ A referee can stop a race. When she blows the whistle one skater still has three
 公司没有备用的金膝盖，柜台倒是多了一双没人肯租的旧轮鞋。价钱正好是一枚员工胸牌。
 
 The company has no spare golden knees. The counter has one scuffed pair nobody wants. Price of hire, one employee badge.
+
+<a id="vol-46"></a>
+
+## 46　诺斯维克 · 冬日来电 / Northwick · Winter Call
+
+### 451 · [冬日来电 01 · 接线生是个邮差 / Winter Call 01 · The Operator Is a Postwoman](../northwick/winter-01.md)
+
+诺斯维克市 / Northwick　｜　诺斯维克第二案 · 极地冒险 / Northwick II, polar adventure · P01–04 · 21 格 / 21 panels
+
+极夜的第一场大雪，西格丽接到一个用了二十九年都没换过号码的电话。电话里先有人问她，双手都空着的时候，她用来做什么。
+
+In the first big snow of polar night Sigrid gets a call from a number unchanged in twenty-nine years. The caller wants to know what she does when both hands are free.
+
+### 452 · [冬日来电 02 · 手套左边那只 / Winter Call 02 · The Left Glove](../northwick/winter-02.md)
+
+诺斯维克市 / Northwick　｜　诺斯维克第二案 · 极地冒险 / Northwick II, polar adventure · P05–08 · 20 格 / 20 panels
+
+一双没有手心的旧手套，一屋子顶到天花板的家具。西格丽第一次知道乌尔莎这二十九年怎么过的。
+
+A pair of gloves without palms. Furniture built to meet the ceiling. Sigrid sees for the first time how Ursa spent those twenty-nine years.
+
+### 453 · [冬日来电 03 · 第十二拱 / Winter Call 03 · The Twelfth Arch](../northwick/winter-03.md)
+
+诺斯维克市 / Northwick　｜　诺斯维克第二案 · 极地冒险 / Northwick II, polar adventure · P09–12 · 20 格 / 20 panels
+
+纪念馆里，市民用一根手指就能让乌尔莎回家。她的女儿试了九年，真正的那座拱还是差一块。
+
+At the museum one finger sends Ursa home. Her daughter has spent nine years trying to find the last piece of the real arch.

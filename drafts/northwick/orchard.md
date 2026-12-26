@@ -173,3 +173,7 @@ July 3, Earth Year 211 • North Station Freight Office
 “I needed something you might write back about.”
 
 **Last page**　Two adult tickets, one oversize item. A sister at either end of a new tree. In the boiler room, opened letters strewn everywhere. They used the unsent ones to wrap roots. The only postmark is on the reply from the jacket.
+
+---
+
+[诺斯维克第二案 / Northwick II · 冬日来电 01 · 接线生是个邮差 / Winter Call 01 · The Operator Is a Postwoman](../northwick/winter-01.md)
