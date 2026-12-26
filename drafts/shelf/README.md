@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36)
 
 ## 连载顺序 / Reading order
 
@@ -42,6 +42,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **飞行学校 / The Flight School**　[311](../shelf/southbound-bus.md) → [312](../shelf/weigh-in-at-dusk.md) → [313](../shelf/the-test-pilot.md) → [314](../shelf/wash-the-window.md) → [315](../shelf/haircut-on-the-cliff.md) → [316](../shelf/kito-in-a-cloud.md) → [317](../shelf/stunt-double-school.md) → [318](../shelf/stand-on-the-ceiling.md) → [319](../shelf/the-north-wall.md) → [320](../shelf/thursday-service.md)
 - **雪线以下 / Below the Snow Line**　[331](../shelf/seven-in-the-snow.md) → [332](../shelf/claw-outside.md) → [333](../shelf/jam-in-the-glove.md) → [334](../shelf/salt-by-the-bed.md) → [335](../shelf/seventeen-nights.md) → [336](../shelf/hans-eight.md) → [337](../shelf/let-me-wear-you.md) → [338](../shelf/seventeen-straps.md) → [339](../shelf/turn-the-bear-around.md) → [340](../shelf/below-the-snow.md)
 - **铁雨 / Iron Rain**　[341](../shelf/the-twelfth-rail.md) → [342](../shelf/tear-it-up.md) → [343](../shelf/four-seconds-of-braking.md) → [344](../shelf/both-left-feet.md) → [345](../shelf/platform-twelve.md) → [346](../shelf/one-building-to-go.md) → [347](../shelf/the-long-bone.md) → [348](../shelf/a-coupling-after-dark.md) → [349](../shelf/the-pilot-comes-free.md) → [350](../shelf/change-of-driver.md)
+- **会计部有条龙 / A Dragon in Accounts**　[351](../shelf/count-the-scales.md) → [352](../shelf/cape-ten.md) → [353](../shelf/refund-for-a-villain.md)
 
 <a id="vol-01"></a>
 
@@ -2982,3 +2983,31 @@ Sacha comes for suit one at midnight on the dot. Sol is to take his place. Time 
 最后一段轨道与驾驶员连在一起。要把人救出来，霍朔得把自己这辈子最得意的机器交给一个连驾照都没有的人。
 
 The last rail is joined to its driver. To save him Sol has to hand his finest machine over to someone without a license.
+
+<a id="vol-36"></a>
+
+## 36　会计部有条龙 / A Dragon in Accounts
+
+### 351 · [会计部有条龙 01 · 入职先量腰围 / A Dragon in Accounts 01 · Waist Measurement First](../shelf/count-the-scales.md)
+
+千橡市 / Oakwick　｜　四格 × 6 / 6 four-panel strips
+
+上班第一天，马文领到的办公用品有一把尺子、一只咖啡杯和半截同事。
+
+On his first morning Marvin receives a tape measure, a coffee mug and half a colleague.
+
+### 352 · [会计部有条龙 02 · 第十只口袋 / A Dragon in Accounts 02 · Tenth Pocket](../shelf/cape-ten.md)
+
+千橡市 / Oakwick　｜　四格 × 6 / 6 four-panel strips
+
+挺身侠拿九张单据报十笔钱。他坚持第十张挡住过一场灾难。
+
+Nine receipts, ten claims. Stand-Up Guy insists number ten once stopped a catastrophe.
+
+### 353 · [会计部有条龙 03 · 反派也有会员卡 / A Dragon in Accounts 03 · Villains Get a Card Too](../shelf/refund-for-a-villain.md)
+
+千橡市 / Oakwick　｜　四格 × 6 / 6 four-panel strips
+
+一名反派来报销被打坏的眼镜。会计部终于知道为什么互助社会有两扇大门。
+
+A villain claims for broken glasses. Accounts learns why the mutual has two front doors.
