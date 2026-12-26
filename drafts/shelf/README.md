@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12)
 
 ## 连载顺序 / Reading order
 
@@ -943,3 +943,31 @@ A man painted roads. One afternoon he painted one straight through his home.
 九公里长的楼房到达车站。下车的第一位乘客只有十四岁，已在这里上班二十一年。
 
 A building arrives at the station. Its first passenger is fourteen and has worked here for twenty-one years.
+
+<a id="vol-12"></a>
+
+## 12　英雄下班后 / Off-Duty Heroes
+
+### 111 · [保修不包括博士 / Warranty Excludes the Doctor](../shelf/warranty.md)
+
+临潮市 / Tidehaven　｜　四格 × 6 / 6 four-panel strips
+
+洗衣机学会了收养科学家。唐汐发现自己也进了保修期。
+
+A washer adopts a scientist. Nora discovers she’s under warranty too.
+
+### 112 · [地球新员工手册 / New to Earth](../shelf/onboarding.md)
+
+雨埠市 / Rainport　｜　四格 × 6 / 6 four-panel strips
+
+第一天，外星人学会了如何迟到。人类同事学会了怎么把年假休完。
+
+An alien learns to be late. The depot learns to use up its holidays.
+
+### 113 · [装甲选修课 / Armor as an Elective](../shelf/night-school.md)
+
+素川市 / Glazeford　｜　四格 × 6 / 6 four-panel strips
+
+当一家瓷器店愿意赞助英雄时，先问清楚它想卖的是哪套茶具。
+
+When a crockery shop sponsors a hero, find out which dinner service it wants to sell.
