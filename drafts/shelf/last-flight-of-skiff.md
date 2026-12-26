@@ -143,3 +143,7 @@ A flattened tram surfaced. After a long silence an old man climbed out, a little
 他展开两片破破烂烂的翅膀，抱着母亲慢慢游向岸边。
 
 He spread two ragged wings and swam slowly ashore with his mother.
+
+---
+
+[下一回 / Continue · 故乡在地球 Ⅹ · 带点线回来 / Earth Is Home X · Bring Some Thread](../shelf/bring-some-thread.md)

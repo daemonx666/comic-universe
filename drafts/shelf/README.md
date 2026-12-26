@@ -37,7 +37,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **她总赢一点 / One Better**　[257](../shelf/debut-sentence.md) → [258](../shelf/left-of-zero.md) → [259](../shelf/the-mountain-seat.md) → [260](../shelf/the-last-centimeter.md)
 - **小小的宇宙 / Pocket Universes**　[261](../shelf/button-one.md) → [262](../shelf/button-two.md) → [263](../shelf/button-three.md) → [264](../shelf/button-four.md) → [265](../shelf/button-five.md) → [266](../shelf/button-six.md) → [267](../shelf/button-seven.md) → [268](../shelf/button-eight.md) → [269](../shelf/walking-the-regent.md) → [270](../shelf/paper-at-the-door.md)
 - **消失的周末 / The Missing Weekend**　[271](../shelf/weekend-is-late.md) → [272](../shelf/no-sugar.md) → [273](../shelf/ask-for-the-real-thing.md) → [274](../shelf/per-square-inch.md) → [275](../shelf/hold-the-line.md)
-- **故乡在地球 / Earth Is Home**　[281](../shelf/the-baby-at-the-stop.md) → [282](../shelf/twenty-eight-lunches.md) → [283](../shelf/bugle-in-the-freezer.md) → [284](../shelf/four-hands-for-lunch.md) → [285](../shelf/evacuation-test.md) → [286](../shelf/last-war-prize.md) → [287](../shelf/attendance-at-the-quay.md) → [288](../shelf/the-passenger-list.md) → [289](../shelf/last-flight-of-skiff.md)
+- **故乡在地球 / Earth Is Home**　[281](../shelf/the-baby-at-the-stop.md) → [282](../shelf/twenty-eight-lunches.md) → [283](../shelf/bugle-in-the-freezer.md) → [284](../shelf/four-hands-for-lunch.md) → [285](../shelf/evacuation-test.md) → [286](../shelf/last-war-prize.md) → [287](../shelf/attendance-at-the-quay.md) → [288](../shelf/the-passenger-list.md) → [289](../shelf/last-flight-of-skiff.md) → [290](../shelf/bring-some-thread.md)
 
 <a id="vol-01"></a>
 
@@ -2466,3 +2466,11 @@ Granny Ina pays in full. The captain won’t open the hatch until each passenger
 一百二十年前没写进花名册的那个人，才是军官最后一件武器。港口上空只剩一辆电车敢拦她。
 
 One name outside the roster. The officer’s last weapon. Only a tram stands in her way above the harbor.
+
+### 290 · [故乡在地球 Ⅹ · 带点线回来 / Earth Is Home X · Bring Some Thread](../shelf/bring-some-thread.md)
+
+虹港市 / Rainbow Quay　｜　离港尾声 · 家书 / Sailing day, family letters
+
+白鹭号临走时，船长请儿子列一张购物单。两个人都知道，世上很少有东西能等一百二十年。
+
+Before the Egret sails the captain asks her son for a shopping list. They both know how few things will keep for 120 years.
