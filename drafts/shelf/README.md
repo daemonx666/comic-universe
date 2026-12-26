@@ -22,6 +22,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **英雄下班后 · 六十则四格 / Off-Duty Heroes · Sixty strips**　[111](../shelf/warranty.md) → [112](../shelf/onboarding.md) → [113](../shelf/night-school.md) → [114](../shelf/leftovers.md) → [115](../shelf/shoreleave.md) → [116](../shelf/ceiling-fan.md) → [117](../shelf/family-size.md) → [118](../shelf/borrow-a-pencil.md) → [119](../shelf/test-run.md) → [120](../shelf/another-bowl.md)
 - **后坐力 / Recoil**　[121](../shelf/kickback-one.md) → [122](../shelf/kickback-two.md) → [123](../shelf/kickback-three.md) → [124](../shelf/kickback-four.md)
 - **六月大盗 / The June Job**　[127](../shelf/thief-in-june.md) → [128](../shelf/thief-in-winter.md)
+- **牙签与大磕巴 / Toothpick and Chatter**　[129](../shelf/loose-tooth.md) → [130](../shelf/full-set.md)
 
 <a id="vol-01"></a>
 
@@ -1098,3 +1099,19 @@ The officer knows his prisoner will change faces at midnight. He’s worried he 
 车上有三十六个孩子和三十六只纸杯。到下一站的时候，退任州长的勋章就要多长出一圈。
 
 Thirty-six children and thirty-six paper cups. By the next stop the retired governor’s medal will have another growth ring.
+
+### 129 · [牙签与大磕巴 上 · 那颗牙在逃跑 / Toothpick and Chatter I · A Tooth on the Run](../shelf/loose-tooth.md)
+
+蓝砂市 / Dune Blue　｜　辐照怪兽 · 滑板动作 / Irradiated monster, skateboard action
+
+田麦被学校罚抄「禁止在食堂里滑板」一百遍。抄到九十九遍，食堂被怪兽吃了。
+
+Mike owes his school a hundred lines of NO SKATING IN THE CAFETERIA. On line ninety-nine a monster eats the cafeteria.
+
+### 130 · [牙签与大磕巴 下 · 双人项目 / Toothpick and Chatter II · A Doubles Event](../shelf/full-set.md)
+
+蓝砂市 / Dune Blue　｜　怪兽动作 · 校园搭档 / Monster action, school partners
+
+要让一条六十三米长的蜈蚣学会滑板，第一课得让它的每条腿都同意往同一个方向走。
+
+First lesson in teaching a sixty-three-meter centipede to skate. Convince every leg to head the same way.
