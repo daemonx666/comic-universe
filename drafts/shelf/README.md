@@ -44,6 +44,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **铁雨 / Iron Rain**　[341](../shelf/the-twelfth-rail.md) → [342](../shelf/tear-it-up.md) → [343](../shelf/four-seconds-of-braking.md) → [344](../shelf/both-left-feet.md) → [345](../shelf/platform-twelve.md) → [346](../shelf/one-building-to-go.md) → [347](../shelf/the-long-bone.md) → [348](../shelf/a-coupling-after-dark.md) → [349](../shelf/the-pilot-comes-free.md) → [350](../shelf/change-of-driver.md)
 - **会计部有条龙 / A Dragon in Accounts**　[351](../shelf/count-the-scales.md) → [352](../shelf/cape-ten.md) → [353](../shelf/refund-for-a-villain.md) → [354](../shelf/big-broom.md) → [355](../shelf/audit-dragon.md) → [356](../shelf/three-missing-capes.md) → [357](../shelf/walking-numbers.md) → [358](../shelf/the-cape-on-night-shift.md) → [359](../shelf/every-last-cent.md) → [360](../shelf/one-hour-off.md)
 - **六具空壳 / Six Empty Skins**　[361](../shelf/six-skins.md) → [362](../shelf/seventh-heel.md)
+- **请压住我哥 / Hold My Brother Down**　[363](../shelf/shelf-stackers.md) → [364](../shelf/heavy-checkout.md)
 
 <a id="vol-01"></a>
 
@@ -3088,3 +3089,19 @@ At nine each morning the first customer finds the owner’s corpse behind the co
 地板下面的老板不肯松口。地板上面的老板请前妻保密，钱可以按两个人的份额给。
 
 The owner under the floor won’t let go. The owner above asks his former wife to keep quiet. Double her usual fee.
+
+### 363 · [请压住我哥 Ⅰ · 一百二十颗气球 / Hold My Brother Down I · A Hundred and Twenty Balloons](../shelf/shelf-stackers.md)
+
+白棉市 / Cottonwood　｜　兄妹喜剧 · 夜班 / Siblings, night shift
+
+周栗已经三十六小时没有合眼。她只要打一个哈欠，屋顶上的一百二十颗西瓜就全得砸下来。
+
+Liv hasn’t slept in thirty-six hours. One yawn and a hundred and twenty melons fall off the ceiling.
+
+### 364 · [请压住我哥 Ⅱ · 收银台在水下 / Hold My Brother Down II · Checkout Under Water](../shelf/heavy-checkout.md)
+
+白棉市 / Cottonwood　｜　超人救援 · 水族馆 / Superhuman rescue, aquarium
+
+退货通道只够送一百二十颗西瓜回家。水族馆里有一百一十九人，还有一条太想回老家的鲨鱼。
+
+The returns lane can send home 120 melons. There are 119 people in the aquarium. And a shark with a bad case of homesickness.
