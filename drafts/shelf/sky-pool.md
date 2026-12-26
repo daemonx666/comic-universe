@@ -183,3 +183,7 @@ Egret opens her bone wings. A dozen white struts enter the water and slowly part
 「他嫌我给的钱少，临时改了主意。他要把整座城翻过来，抖抖口袋。」
 
 “He didn’t like my fee. Changed the job on me. Going to turn the whole city upside down and shake out its pockets.”
+
+---
+
+[下一回 / Continue · 松浦离地 Ⅲ · 大盗的两只手 / Pinewater Rises III · A Thief’s Two Hands](../shelf/thief-below.md)

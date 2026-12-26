@@ -26,7 +26,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **拖星人 / Starhauler**　[131](../shelf/parking-ticket.md) → [132](../shelf/bead-seat.md) → [133](../shelf/mile-minus-one.md) → [134](../shelf/call-the-yard.md) → [135](../shelf/deep-water.md)
 - **眼底枪手 / The Gun Behind Your Eye**　[139](../shelf/first-look.md) → [140](../shelf/photo-finish.md)
 - **两面营业 / Double Shift**　[161](../shelf/always-open.md) → [162](../shelf/folding-door.md) → [163](../shelf/freezer-b.md) → [164](../shelf/spare-finger.md) → [165](../shelf/lost-seven.md) → [166](../shelf/employee-of-night.md) → [167](../shelf/four-bottles.md) → [168](../shelf/exit-sign.md) → [169](../shelf/last-audience.md) → [170](../shelf/day-shift.md)
-- **压舱石 · 松浦离地 / Ballast · Pinewater Rises**　[171](../shelf/first-meter.md) → [172](../shelf/sky-pool.md)
+- **压舱石 · 松浦离地 / Ballast · Pinewater Rises**　[171](../shelf/first-meter.md) → [172](../shelf/sky-pool.md) → [173](../shelf/thief-below.md) → [174](../shelf/last-centimeter.md)
 
 <a id="vol-01"></a>
 
@@ -1475,3 +1475,19 @@ At the whistle forty kids jump at once. The city beneath them jumps higher.
 洪百川三年前封存了最后一根撑竿。今天他要跳的横杆是游泳馆的屋顶。
 
 Beck retired his last pole three years ago. His bar today is the roof of a swimming pool.
+
+### 173 · [松浦离地 Ⅲ · 大盗的两只手 / Pinewater Rises III · A Thief’s Two Hands](../shelf/thief-below.md)
+
+松浦市 / Pinewater　｜　海上盗案 · 空中对决 / Harbor heist, aerial duel
+
+托天贼说他最厉害的一手是把金币从别人耳朵后面掏出来。这座城市的耳朵在哪里？
+
+Underhand’s favorite trick is pulling a coin from behind somebody’s ear. Where does a city keep its ears?
+
+### 174 · [松浦离地 Ⅳ · 最后一厘米 / Pinewater Rises IV · The Last Centimeter](../shelf/last-centimeter.md)
+
+松浦市 / Pinewater　｜　超人系 · 城市着陆 / A city lands
+
+罗沛能接住一座城市。她不能保证城里的杯子、窗户和人的骨头都能同时停下来。
+
+Pei can catch a city. She can’t promise every cup, window and human bone in it can stop at the same time.
