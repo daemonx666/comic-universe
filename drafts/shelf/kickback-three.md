@@ -167,3 +167,7 @@ Two stands over the water glow green. More than a hundred children wear black st
 红扣的说明书里，从来没有哪一页写过它能把一拳分给两个人。
 
 There isn’t a page in the red stud’s manual that says it can split a punch between even two people.
+
+---
+
+[下一回 / Continue · 后坐力 Ⅳ · 全景，不许切 / Recoil IV · Hold the Wide Shot](../shelf/kickback-four.md)

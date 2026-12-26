@@ -20,7 +20,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **偏一度 / One Degree**　[097](../shelf/degree-court.md) → [098](../shelf/degree-pool.md) → [099](../shelf/degree-field.md) → [100](../shelf/degree-sky.md)
 - **白线研究所 / White Line Institute**　[101](../shelf/ceiling.md) → [102](../shelf/voice-test.md) → [103](../shelf/rabbit.md) → [104](../shelf/vacancy.md) → [105](../shelf/canteen.md) → [106](../shelf/shoebox.md) → [107](../shelf/hillside.md) → [108](../shelf/fourth-person.md) → [109](../shelf/first-person.md) → [110](../shelf/lunch-break.md)
 - **英雄下班后 · 六十则四格 / Off-Duty Heroes · Sixty strips**　[111](../shelf/warranty.md) → [112](../shelf/onboarding.md) → [113](../shelf/night-school.md) → [114](../shelf/leftovers.md) → [115](../shelf/shoreleave.md) → [116](../shelf/ceiling-fan.md) → [117](../shelf/family-size.md) → [118](../shelf/borrow-a-pencil.md) → [119](../shelf/test-run.md) → [120](../shelf/another-bowl.md)
-- **后坐力 / Recoil**　[121](../shelf/kickback-one.md) → [122](../shelf/kickback-two.md) → [123](../shelf/kickback-three.md)
+- **后坐力 / Recoil**　[121](../shelf/kickback-one.md) → [122](../shelf/kickback-two.md) → [123](../shelf/kickback-three.md) → [124](../shelf/kickback-four.md)
 
 <a id="vol-01"></a>
 
@@ -1057,3 +1057,11 @@ Dean died once. Every year another family visits his grave with celery, the food
 银幕先生在天上挥了一拳。片场里有九部摄影机，九部都拍见他站在地上。
 
 Mr. Silver threw a punch in the sky. Nine cameras on set all show him standing on the ground.
+
+### 124 · [后坐力 Ⅳ · 全景，不许切 / Recoil IV · Hold the Wide Shot](../shelf/kickback-four.md)
+
+影港市 / Silverharbor　｜　双人装甲 · 终回 / Paired armor, finale
+
+哥哥要在一百多名小演员里抢到唯一一个挨打的角色。妹妹得让观众舍不得把眼睛从他身上移开。
+
+Dean has a hundred rivals for the one part that gets punched. Yara must make it impossible for the audience to look away from him.
