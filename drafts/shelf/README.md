@@ -311,3 +311,27 @@ Two fencers must each win a duel for the other before a bowl of soup goes cold.
 一名银行大盗选择自首，请求警察把他送回雨里。
 
 A bank robber turns himself in and asks the police to send him back into the rain.
+
+### 037 · [紧急出口上的人 / The Man on the Exit Sign](../shelf/emergency.md)
+
+槐庭市 / Sophora　｜　场所异常 · 像素悬疑 / Building anomaly, a pictogram mystery
+
+火场里失踪了一位消防员。商场第四层的紧急出口牌上，多了一个向回跑的人。
+
+A firefighter disappears. On level four of a shopping center a second white figure runs the wrong way.
+
+### 038 · [蜜月套票不含本人 / Honeymoon for Two, Guests Excluded](../shelf/honeymoon.md)
+
+绳灯市 / Festoon　｜　异常票券 · 婚姻喜剧 / Ticket anomaly, marriage comedy
+
+两位打算离婚的人收到蜜月旅行的差评。差评是他们的两只行李箱写的。
+
+A couple about to divorce receives scathing reviews of their honeymoon. Their luggage wrote them.
+
+### 039 · [一寸领土 / An Inch of Territory](../shelf/ruler.md)
+
+青线市 / Blueline　｜　异常文具 · 区域政治 / Anomalous stationery, regional satire
+
+地图上两区的边界每年移动一厘米。居民对此毫无意见，直到今年多出了一支军队。
+
+A district boundary drifts a centimeter each year. Nobody objects until an army appears in the gap.
