@@ -34,6 +34,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **怪物家谱 / A Family of Monsters**　[221](../shelf/second-widow.md) → [222](../shelf/hollow-coat.md) → [223](../shelf/furnace-visiting-hour.md) → [224](../shelf/borrowed-pink.md) → [225](../shelf/stockyard-of-stags.md) → [226](../shelf/the-eleventh-negative.md) → [227](../shelf/eighty-two-answers.md) → [228](../shelf/the-last-sapling.md) → [229](../shelf/hold-still-goldrun.md) → [230](../shelf/forty-granddads.md)
 - **纸甲兵 / Paper Paladin**　[234](../shelf/keep-this-side-up.md) → [235](../shelf/rain-on-floor-nine.md) → [236](../shelf/fragile-address.md) → [237](../shelf/deliver-in-person.md)
 - **第七次黎明 / The Seventh Dawn**　[241](../shelf/two-sets-of-vows.md) → [242](../shelf/two-bad-starts.md) → [243](../shelf/one-seven-blue.md) → [244](../shelf/keep-one-eye-open.md) → [245](../shelf/a-medal-for-a-tree.md) → [246](../shelf/wrong-side-of-the-bed.md) → [247](../shelf/house-on-my-roof.md) → [248](../shelf/warm-the-lamps.md) → [249](../shelf/nobody-finished.md) → [250](../shelf/sunday-on-the-water.md)
+- **她总赢一点 / One Better**　[257](../shelf/debut-sentence.md) → [258](../shelf/left-of-zero.md) → [259](../shelf/the-mountain-seat.md)
 
 <a id="vol-01"></a>
 
@@ -2186,3 +2187,27 @@ A man who rules the city one day a week takes an apprentice who always has Tuesd
 全城最凶的纵火犯收了个浇不灭的徒弟，教她的第一件事是怎样端一碗汤。
 
 The most feared firebug in town takes on a girl who can’t go out. Lesson one, carry a bowl of soup.
+
+### 257 · [她总赢一点 Ⅰ · 出道即判刑 / One Better I · A Sentence on Debut](../shelf/debut-sentence.md)
+
+冠山市 / Crownpeak　｜　超人竞技 · 反派选秀 / Superhuman sport, villain tryouts
+
+李雁行收到体校录取通知书，随信附赠三年刑期，包吃住，寒暑假照常。
+
+Finn’s sports scholarship includes a three-year prison term. Room, board and school holidays provided.
+
+### 258 · [她总赢一点 Ⅱ · 离零还差一点 / One Better II · Just Shy of Zero](../shelf/left-of-zero.md)
+
+冠山市 / Crownpeak　｜　秘密研究 · 训练手册 / Secret research, training manual
+
+上一届反派每天都得把同一只玻璃杯向左移一毫米。第七百次，她学会了一件冠军永远也学不会的事。
+
+Last year’s villain must move the same glass a millimeter to the left every day. On try seven hundred she learns something the champion never will.
+
+### 259 · [她总赢一点 Ⅲ · 山顶贵宾席 / One Better III · The Mountain Box](../shelf/the-mountain-seat.md)
+
+冠山市 / Crownpeak　｜　公开决赛 · 欺诈 / Live final, fraud
+
+范澄把整座山从地上拔了出来。只有山底下坐着的十四个反派知道，她什么时候会松手。
+
+Faye uproots a mountain. Only the fourteen villains sitting under it know when she’ll let go.
