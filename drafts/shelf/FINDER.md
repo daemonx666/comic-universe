@@ -1,0 +1,46 @@
+# 按题材与人物找稿 · Find a story
+
+[书架 / Shelf](README.md) · [最初十城的 41 位人物 / First ten city lineups](../CAST.md) · [临潮市分镜 / Tidehaven treatment](../tidehaven/city-of-silence.md)
+
+按人名、代号或城名在本页查找。点击篇名看角色外貌、能力和故事。同一角色在不同稿件里可以有不同的发展。
+
+Search this page for a name, alias or city. Follow a title for character designs, abilities and story. Drafts may explore different paths for one character.
+
+### 能力与身体 / Powers and bodies
+
+[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [009 逆落区，今晚下人 / People Falling Up Tonight](../shelf/upfall.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md)
+
+### 异常与秘密研究 / Anomalies and research
+
+[003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [007 空座合唱团 / The Empty Chair Choir](../shelf/chorus.md)
+
+### 地外与其他族群 / Offworld and other peoples
+
+[002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [008 我妈退了一层皮 / My Mother Shed a Skin](../shelf/winter-coat.md) · [009 逆落区，今晚下人 / People Falling Up Tonight](../shelf/upfall.md)
+
+### 身份与权力 / Identity and power
+
+[002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md)
+
+### 家人、朋友与日常 / Friends, family and daily life
+
+[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [008 我妈退了一层皮 / My Mother Shed a Skin](../shelf/winter-coat.md)
+
+### 暗案与惊悚 / Crime and suspense
+
+[003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [007 空座合唱团 / The Empty Chair Choir](../shelf/chorus.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md)
+
+## 出场名单 / Cast by title
+
+| 篇名 / Title | 城市 / City | 人物与代号 / Names and aliases |
+| --- | --- | --- |
+| [001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) | 松浦市 / Pinewater | 罗沛 · 压舱石 / Pei Luo · Ballast<br>杜游 / Julian Du<br>索菲·朗 / Sophie Long<br>洪百川 / Beck Hong |
+| [002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) | 雨埠市 / Rainport | 伍恒 / Henry Wu<br>伍新 / New Wu<br>郭小琴 / Kit Kwok<br>合伙人七号 / Partner Seven |
+| [003 两扇窗之间 / Between Two Windows](../shelf/window.md) | 贝巷市 / Bellwick | 季冬 / Don Ji<br>苏碧 / Bea Su<br>石珀 / Opal Shi<br>陶笛 / Dee Tao |
+| [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) | 铆江市 / Rivermark | 沃岚 · 坞后 / Vera Lang · Dock Queen<br>齐遥 · 左撇子 / Yara Qi · Southpaw<br>万钟 / Jon Wan<br>薄宁 · 空壳 / Nolan Bo · Empty Shell |
+| [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) | 钴岬市 / Cobalt Head | 殷小草 · 快门 / Kit Yin · Shutter<br>殷芒 · 白炽 / Mara Yin · Incandescence<br>沈藻 / Jo Shen<br>鲍里斯·温 / Boris Wynn |
+| [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) | 盐冠市 / Saltcrown | 萨宾·罗什 / Sabine Roche<br>文晞 / Wren Xi<br>贝洛·萨瓦 / Bello Sava |
+| [007 空座合唱团 / The Empty Chair Choir](../shelf/chorus.md) | 雾廊市 / Mist Arcade | 许遥 / Yao Xu<br>怀尔·卢默 / Will Lummer<br>金黎 / Leigh Kim<br>附席者 / The Plus-One |
+| [008 我妈退了一层皮 / My Mother Shed a Skin](../shelf/winter-coat.md) | 栖日市 / Sunperch | 加洛·乌 / Galo U<br>茉婆 / Granny Mo<br>苏拉·乌 / Sula U<br>苗洁 / Jett Miao |
+| [009 逆落区，今晚下人 / People Falling Up Tonight](../shelf/upfall.md) | 垂海市 / Overdeep | 第六响 · 六 / Six Knocks · Six<br>塔脚 / Pierfoot<br>周让 / Jean Zhou<br>织穹 / Canopy |
+| [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) | 凯旋市 / Laurelbend | 荣盛 · 破相 / Sonny Rong · Split Lip<br>赫克托·维尔 · 凯旋公 / Hector Vale · The Laurel<br>芦薇 / Vivi Reed |

@@ -1,16 +1,23 @@
-# 新作书架 · New stories
+# 新作书架 · Story shelf
 
-[十城草稿 / City drafts](../README.md) · [第一部《寂静之城》 / City of Silence](../tidehaven/city-of-silence.md) · [初始群像 / Original cast](../CAST.md)
+[按题材和人物查找 / Theme and cast index](FINDER.md) · [十城草稿 / City drafts](../README.md) · [《寂静之城》分镜 / City of Silence](../tidehaven/city-of-silence.md) · [群像 / Art](../CAST.md)
 
-**世界共用，故事独立。** 地球历 217 年，全球一国，各地保留语言、文化与行政称谓。编号只用于找稿。这里的人物、城市、机构、能力和结局均可改写。异常档案里的记录者也可能会犯错。
+地球历 217 年。地球只有一个国家，各地有自己的生活。编号方便找稿，任选一篇开始。全为创作备选，部分包含恐怖情节与结局。
 
-**Shared world, standalone stories.** Earth Year 217. A single country, many languages, cultures and local administrations. Numbers are shelf marks. All new names, institutions, powers and endings are provisional. Even the narrators of incident files can be wrong.
+Earth Year 217. One country, many local ways of life. Start anywhere. These are non-canon drafts with occasional horror and spoilers.
+
+[普通人的另一面 / Unusual Lives](#vol-01)
+
+<a id="vol-01"></a>
+
+## 01　普通人的另一面 / Unusual Lives
 
 ### 001 · [校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md)
 
 松浦市 / Pinewater　｜　超人系 · 校园体育 / Superhuman sports comedy
 
 一个能托起游轮的女生，连续三年跳远不及格。
+
 A girl who can hold up an ocean liner has failed the long jump three years running.
 
 ### 002 · [离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md)
