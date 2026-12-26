@@ -52,7 +52,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **寂静之城 · 逐格版 / City of Silence · Panel Script**　[401](../tidehaven/silence-01.md) → [402](../tidehaven/silence-02.md) → [403](../tidehaven/silence-03.md) → [404](../tidehaven/silence-04.md) → [405](../tidehaven/silence-05.md) → [406](../tidehaven/silence-06.md) → [407](../tidehaven/silence-07.md) → [408](../tidehaven/silence-08.md) → [409](../tidehaven/silence-09.md) → [410](../tidehaven/silence-10.md)
 - **云上的地址 / Address Above the Clouds**　[411](../langu/clouds-01.md) → [412](../langu/clouds-02.md) → [413](../langu/clouds-03.md) → [414](../langu/clouds-04.md) → [415](../langu/clouds-05.md) → [416](../langu/clouds-06.md) → [417](../langu/clouds-07.md) → [418](../langu/clouds-08.md) → [419](../langu/clouds-09.md) → [420](../langu/clouds-10.md)
 - **第三张脸 / A Third Face**　[421](../shuangqiao/third-01.md) → [422](../shuangqiao/third-02.md) → [423](../shuangqiao/third-03.md) → [424](../shuangqiao/third-04.md) → [425](../shuangqiao/third-05.md) → [426](../shuangqiao/third-06.md) → [427](../shuangqiao/third-07.md) → [428](../shuangqiao/third-08.md) → [429](../shuangqiao/third-09.md) → [430](../shuangqiao/third-10.md)
-- **禁书修复室 / The Banned Book Bindery**　[431](../granville/bindery-01.md) → [432](../granville/bindery-02.md) → [433](../granville/bindery-03.md)
+- **禁书修复室 / The Banned Book Bindery**　[431](../granville/bindery-01.md) → [432](../granville/bindery-02.md) → [433](../granville/bindery-03.md) → [434](../granville/bindery-04.md) → [435](../granville/bindery-05.md) → [436](../granville/bindery-06.md)
 
 <a id="vol-01"></a>
 
@@ -3693,3 +3693,27 @@ At five each day a book gives a select few a twelve-hour start. Time enough to f
 修复室天花板上有人敲了两下。伊芙找了六年的证人，正趴在窗外等她腾出一只手来。
 
 Two taps near the ceiling. A witness Ève spent six years trying to find lies outside the window waiting for her to free up a hand.
+
+### 434 · [禁书修复室 04 · 穿错了的孔 / The Banned Book Bindery 04 · The Wrong Holes](../granville/bindery-04.md)
+
+格兰维尔市 / Granville　｜　格兰维尔第二案 · 午夜推理 / Granville II, midnight mystery · P11–13 · 16 格 / 16 panels
+
+书页上有两排线眼。一排属于书，另一排属于一个每天只开一次的地方。
+
+Two runs of holes on the loose leaves. One belongs to the book. The other to a place that opens once a day.
+
+### 435 · [禁书修复室 05 · 第一张 / The Banned Book Bindery 05 · First Off](../granville/bindery-05.md)
+
+格兰维尔市 / Granville　｜　格兰维尔第二案 · 午夜推理 / Granville II, midnight mystery · P14–16 · 15 格 / 15 panels
+
+报纸头一张给机长看。第二张给报童。艾妲想知道，一个人究竟能有几张头一张。
+
+The first copy goes to the operator. The next to the paperboy. Ada wants to know just how many first copies one man can have.
+
+### 436 · [禁书修复室 06 · 三十七个坏消息 / The Banned Book Bindery 06 · Thirty-Seven Pieces of Bad News](../granville/bindery-06.md)
+
+格兰维尔市 / Granville　｜　格兰维尔第二案 · 午夜推理 / Granville II, midnight mystery · P17–20 · 20 格 / 20 panels
+
+韦尔每年都给图书馆送一笔捐款。沿河三十七家铺子的主人，替他付了今年那一笔。
+
+Vey makes a donation to the library every year. This year thirty-seven shopkeepers on the river paid for it.

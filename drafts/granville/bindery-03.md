@@ -85,3 +85,7 @@ Reverse the metal type. Set the clipping right-reading. Odile talks about bad om
 | 3 | 艾妲「搭车上城北。」奥迪尔「我想先拿钱。」 | Ada. “Catch the coach north.” Odile. “Get paid.” |
 | 4 | 她把油布袋里的铅字倒在毛巾上。字粒里夹着一张几乎烂成两片的旧纸。「后来我拿到了这个。」 | Odile empties the type onto a towel. In between the letters, paper almost worn in two. “Ended up with this instead.” |
 | 5 | 旧单据缺了中间整一条。最底下还剩一排字。「领取人，奥迪尔·李。物品，第四版。数量，壹。」 | A strip missing across the middle of a voucher. Last line still there. RECEIVED BY ODILE LEE. ITEM, PAGE FOUR. QUANTITY, ONE. |
+
+---
+
+[下一回 / Continue · 禁书修复室 04 · 穿错了的孔 / The Banned Book Bindery 04 · The Wrong Holes](../granville/bindery-04.md)
