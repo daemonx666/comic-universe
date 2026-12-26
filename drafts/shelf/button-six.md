@@ -91,3 +91,7 @@ Another Morn grown on a pear tree from a hair mailed off the lighthouse five cen
 | 2 | 一筐解下拴在梨树上的第五个结，露出背面另一张明信片。 | Basket undoes knot five on the pear tree. A second card behind it. |
 | 3 | 「你爸确实没寄。」 | “Your dad didn’t.” |
 | 4 | 明信片上，一个大肚子的女人剪下一根头发。地址写的是第七颗行星。 | On the card a heavily pregnant woman snips off a hair. Addressed to the seventh planet. |
+
+---
+
+[下一回 / Continue · 小小的宇宙 07 · 宇宙尽头的裁缝铺 / Pocket Universes 07 · Tailor at the End of the Universe](../shelf/button-seven.md)

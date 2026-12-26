@@ -35,7 +35,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **纸甲兵 / Paper Paladin**　[234](../shelf/keep-this-side-up.md) → [235](../shelf/rain-on-floor-nine.md) → [236](../shelf/fragile-address.md) → [237](../shelf/deliver-in-person.md)
 - **第七次黎明 / The Seventh Dawn**　[241](../shelf/two-sets-of-vows.md) → [242](../shelf/two-bad-starts.md) → [243](../shelf/one-seven-blue.md) → [244](../shelf/keep-one-eye-open.md) → [245](../shelf/a-medal-for-a-tree.md) → [246](../shelf/wrong-side-of-the-bed.md) → [247](../shelf/house-on-my-roof.md) → [248](../shelf/warm-the-lamps.md) → [249](../shelf/nobody-finished.md) → [250](../shelf/sunday-on-the-water.md)
 - **她总赢一点 / One Better**　[257](../shelf/debut-sentence.md) → [258](../shelf/left-of-zero.md) → [259](../shelf/the-mountain-seat.md) → [260](../shelf/the-last-centimeter.md)
-- **小小的宇宙 / Pocket Universes**　[261](../shelf/button-one.md) → [262](../shelf/button-two.md) → [263](../shelf/button-three.md) → [264](../shelf/button-four.md) → [265](../shelf/button-five.md) → [266](../shelf/button-six.md)
+- **小小的宇宙 / Pocket Universes**　[261](../shelf/button-one.md) → [262](../shelf/button-two.md) → [263](../shelf/button-three.md) → [264](../shelf/button-four.md) → [265](../shelf/button-five.md) → [266](../shelf/button-six.md) → [267](../shelf/button-seven.md) → [268](../shelf/button-eight.md) → [269](../shelf/walking-the-regent.md)
 
 <a id="vol-01"></a>
 
@@ -2272,3 +2272,27 @@ Two fleets have laid down arms nine hundred times. The one sailor who can step o
 第六颗行星每年秋天都能收获祖先。今年，果园里多出一个拿着钥匙的地球看门人。
 
 The sixth planet harvests its ancestors every autumn. This year the orchard yields a caretaker with a set of keys to a door on Earth.
+
+### 267 · [小小的宇宙 07 · 宇宙尽头的裁缝铺 / Pocket Universes 07 · Tailor at the End of the Universe](../shelf/button-seven.md)
+
+落环市 / Ringfall　｜　星际邮路 / Interstellar mail · 6 页 24 格 / 6 pages, 24 panels
+
+妈妈寄了一根头发，想换一件能穿到九岁的外套。裁缝说她的儿子还没来试衣服。
+
+Mum sent a hair to pay for a coat her son could wear till nine. The tailor’s still waiting for the fitting.
+
+### 268 · [小小的宇宙 08 · 第八颗扣子 / Pocket Universes 08 · The Eighth Button](../shelf/button-eight.md)
+
+落环市 / Ringfall　｜　深空失踪案 / Deep-space disappearance · 6 页 24 格 / 6 pages, 24 panels
+
+外套只有七个扣眼。诺奇扣到最上面一颗，发现衣领底下还有一只手在替他扣第八颗。
+
+Seven buttonholes. As Noki reaches the top a hand under his collar does up an eighth.
+
+### 269 · [小小的宇宙 09 · 朕的左半边 / Pocket Universes 09 · My Left Half](../shelf/walking-the-regent.md)
+
+落环市 / Ringfall　｜　宇宙反派 · 长途步行 / Cosmic villain, a long walk · 6 页 24 格 / 6 pages, 24 panels
+
+环君总是找不齐自己的左半边。有个女人穿着一双很重的靴子，在那上面走了五百年。
+
+The Regent keeps losing track of its left half. A woman in heavy boots has been walking on it for five centuries.
