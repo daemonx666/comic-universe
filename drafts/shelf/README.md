@@ -6,7 +6,7 @@
 
 Earth Year 217. One country, many local ways of life. Start anywhere. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03)
 
 <a id="vol-01"></a>
 
@@ -175,3 +175,31 @@ Two clockwork animals cross the city to steal a champion’s gold tooth before d
 借来的影子会在日落时归还。今天太阳落了两次。
 
 Every loan of shade ends at sunset. Today the sun sets twice.
+
+<a id="vol-03"></a>
+
+## 03　反派主场 / The Villains Take the Lead
+
+### 021 · [请坐上座 / The Seat of Honor](../shelf/guest.md)
+
+常宴市 / Everfeast　｜　反派出场 · 权力惊悚 / Villain debut, political horror
+
+只要她还是一桌人中职位最低的那一个，所有人就必须听她的。
+
+As long as she holds the lowest rank at a table, everyone at it must obey her.
+
+### 022 · [他从来不用第二拳 / He Never Needs a Second Punch](../shelf/brass.md)
+
+风箱市 / Bellows　｜　近身动作 · 超人系 / Superhuman ringside action
+
+拳王的第一拳能把一辆列车打停。他已经十年没敢碰过外孙女了。
+
+He could stop a train with his first blow. He hasn’t dared touch his granddaughter in a decade.
+
+### 023 · [西装里的十七层楼 / Seventeen Stories to a Suit](../shelf/tailor.md)
+
+井湾市 / Wellbay　｜　秘密建筑 · 科技窃贼 / Architectural caper
+
+拍卖师出售一套西装。看房请在周四下午，从第二颗纽扣进入。
+
+A suit goes to auction. Viewings on Thursdays through the second button.

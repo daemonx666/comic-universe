@@ -8,11 +8,11 @@ Search this page for a name, alias or city. Follow a title for character designs
 
 ### 能力与身体 / Powers and bodies
 
-[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [009 逆落区，今晚下人 / People Falling Up Tonight](../shelf/upfall.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md) · [015 请在第三秒眨眼 / Blink on Three](../neonfall/blink.md) · [017 海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](../san-vela/night-desk.md) · [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md)
+[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [009 逆落区，今晚下人 / People Falling Up Tonight](../shelf/upfall.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md) · [015 请在第三秒眨眼 / Blink on Three](../neonfall/blink.md) · [017 海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](../san-vela/night-desk.md) · [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md) · [021 请坐上座 / The Seat of Honor](../shelf/guest.md) · [022 他从来不用第二拳 / He Never Needs a Second Punch](../shelf/brass.md)
 
 ### 异常与秘密研究 / Anomalies and research
 
-[003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [007 空座合唱团 / The Empty Chair Choir](../shelf/chorus.md) · [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md) · [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md)
+[003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [007 空座合唱团 / The Empty Chair Choir](../shelf/chorus.md) · [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md) · [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md) · [023 西装里的十七层楼 / Seventeen Stories to a Suit](../shelf/tailor.md)
 
 ### 地外与其他族群 / Offworld and other peoples
 
@@ -20,7 +20,7 @@ Search this page for a name, alias or city. Follow a title for character designs
 
 ### 身份与权力 / Identity and power
 
-[002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [014 剪下来的凶手 / The Cutout Killer](../granville/cutout.md)
+[002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [014 剪下来的凶手 / The Cutout Killer](../granville/cutout.md) · [021 请坐上座 / The Seat of Honor](../shelf/guest.md) · [022 他从来不用第二拳 / He Never Needs a Second Punch](../shelf/brass.md) · [023 西装里的十七层楼 / Seventeen Stories to a Suit](../shelf/tailor.md)
 
 ### 家人、朋友与日常 / Friends, family and daily life
 
@@ -28,7 +28,7 @@ Search this page for a name, alias or city. Follow a title for character designs
 
 ### 暗案与惊悚 / Crime and suspense
 
-[003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [007 空座合唱团 / The Empty Chair Choir](../shelf/chorus.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) · [014 剪下来的凶手 / The Cutout Killer](../granville/cutout.md) · [015 请在第三秒眨眼 / Blink on Three](../neonfall/blink.md) · [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md)
+[003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [007 空座合唱团 / The Empty Chair Choir](../shelf/chorus.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) · [014 剪下来的凶手 / The Cutout Killer](../granville/cutout.md) · [015 请在第三秒眨眼 / Blink on Three](../neonfall/blink.md) · [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md) · [022 他从来不用第二拳 / He Never Needs a Second Punch](../shelf/brass.md) · [023 西装里的十七层楼 / Seventeen Stories to a Suit](../shelf/tailor.md)
 
 ## 出场名单 / Cast by title
 
@@ -54,3 +54,6 @@ Search this page for a name, alias or city. Follow a title for character designs
 | [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md) | 黑岩市 / Blackridge | 罗蔓 / Mara Luo<br>凌希 / Lucy Ling<br>麦青 / Qing Mai |
 | [019 狐狸少了一颗牙 / One Tooth Short](../hoshikawa/lost-tooth.md) | 星川市 / Hoshikawa | 豆雀 / Pip<br>赤狐 / Russet<br>神田胜 · 常胜 / Masaru Kanda · Unbeaten<br>森灯里 · 偏针 / Akari Mori · Offbeat<br>神田澪 / Mio Kanda |
 | [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md) | 阿兹兰市 / Azran | 莱拉·纳赛尔 · 织影人 / Layla Nasser · Shadeweaver<br>努尔·法里斯 / Noor Faris<br>萨米尔·拉希德 · 正午王 / Samir Rashid · The Noon King<br>布沙 / Busha |
+| [021 请坐上座 / The Seat of Honor](../shelf/guest.md) | 常宴市 / Everfeast | 甘豆 · 小甘 / Dot Gan · Junior<br>莱恩·格雷 / Ryan Grey<br>阿杏 / Xing Gan |
+| [022 他从来不用第二拳 / He Never Needs a Second Punch](../shelf/brass.md) | 风箱市 / Bellows | 钱寿 · 铜关 / Saul Chin · Brass Gate<br>梅点 / Dot Mei<br>泰·卡林 / Ty Carlin<br>乐九 / June Lok |
+| [023 西装里的十七层楼 / Seventeen Stories to a Suit](../shelf/tailor.md) | 井湾市 / Wellbay | 康瑟·布里克 · 房东 / Constance Brick · Landlady<br>翟拓 · 硬折痕 / Teo Zhai · Hard Press<br>麻琴 / Cora Ma |
