@@ -227,3 +227,27 @@ A refugee makes a fortune selling the scent of her extinct home. Her customers r
 她租给别人十万人的欢呼。第一次有人来租一场诚心诚意的沉默。
 
 She rents out the cheers of a hundred thousand. Someone wants to hire a minute of sincere silence.
+
+### 027 · [冻日夫人 / Madame Winter Sun](../shelf/sunbreaker.md)
+
+午岛市 / Meridian Isle　｜　反派视觉卡 · 重力决斗 / Villain design, gravity duel
+
+一位能把太阳拖低到海面的天文台长，每逢周日替人晒被子。
+
+The astronomer who lowers the sun to the waterline dries her neighbors’ quilts on Sundays.
+
+### 028 · [刀叉摆反了 / The Fork Is on the Wrong Side](../shelf/cutlery.md)
+
+栗港市 / Chestnut Bay　｜　无异能 · 家族饭局 / No powers, a family dinner
+
+三位罪犯围着一张只有两把椅子的桌子等母亲做饭。她已经去世两年。
+
+Three criminals, two chairs. They wait for their mother to serve dinner. She’s been dead two years.
+
+### 029 · [我们班的队长是坏人 / Our Captain Is the Villain](../shelf/captain.md)
+
+风阶市 / Windstairs　｜　学生反派 · 空中运动 / School villain, aerial sport
+
+她每次都在最危险的时候来救你。再仔细想想，最危险的时候也都是她挑的。
+
+She always rescues you at the moment of greatest danger. Think back. She picked those moments too.
