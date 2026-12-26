@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21)
 
 ## 连载顺序 / Reading order
 
@@ -1710,3 +1710,31 @@ After the Golden Tooth final the winner opens the trophy. A foot is tied underne
 阿兹兰市二十五年来头一回有人死于寒冷。织影人的徒弟走到水井边，举起剪刀，剪断了师父用一辈子接出来的阴凉路。
 
 For the first time in twenty-five years somebody dies of cold in Azran. Shadeweaver’s apprentice goes to the well with scissors and cuts the road her teacher spent a lifetime stitching.
+
+<a id="vol-21"></a>
+
+## 21　野生英雄社 / Heroes in the Wild
+
+### 201 · [雨虎 · 雨衣里有爪子 / Rain Tiger · Claws in the Slicker](../shelf/tiger-rain.md)
+
+橙岛市 / Amber Isle　｜　超人系 · 暴雨动作 / Superhuman storm action
+
+橙岛每逢暴雨都会跑出来一只老虎。市民总以为它在追逃犯，直到有人从楼顶拍下了它叼回家的东西。
+
+A tiger runs through Amber Isle whenever it pours. People think it hunts fugitives until a rooftop photo shows what it carries home.
+
+### 202 · [桥背 · 一间房的马力 / Highback · One Roompower](../shelf/overpass.md)
+
+芒塔市 / Mantower　｜　流动机甲 · 公路追逐 / Mobile armor, highway chase
+
+夜班女工把自己住的六平方米挂在通勤高架底下。一天早晨她醒来，后面多挂了整整一排卧室。
+
+A night worker slings her six-square-meter room under the commuter expressway. Wakes up towing a row of bedrooms.
+
+### 203 · [侧面同学 · 全班向右转 / Edgewise · Class, Turn Right](../shelf/turn-sideways.md)
+
+景片市 / Flatstage　｜　地外学生 · 透视动作 / Alien student, perspective action
+
+班上转来一位从来不肯排在第一列的帅哥。第一次上体操课，全校六百个人同时把他看丢了。
+
+The handsome new student refuses to stand at the head of a line. One turn at morning drill and six hundred pupils lose sight of him.
