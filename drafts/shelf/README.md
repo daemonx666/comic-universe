@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14)
 
 ## 连载顺序 / Reading order
 
@@ -23,6 +23,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **后坐力 / Recoil**　[121](../shelf/kickback-one.md) → [122](../shelf/kickback-two.md) → [123](../shelf/kickback-three.md) → [124](../shelf/kickback-four.md)
 - **六月大盗 / The June Job**　[127](../shelf/thief-in-june.md) → [128](../shelf/thief-in-winter.md)
 - **牙签与大磕巴 / Toothpick and Chatter**　[129](../shelf/loose-tooth.md) → [130](../shelf/full-set.md)
+- **拖星人 / Starhauler**　[131](../shelf/parking-ticket.md) → [132](../shelf/bead-seat.md) → [133](../shelf/mile-minus-one.md)
 
 <a id="vol-01"></a>
 
@@ -1115,3 +1116,31 @@ Mike owes his school a hundred lines of NO SKATING IN THE CAFETERIA. On line nin
 要让一条六十三米长的蜈蚣学会滑板，第一课得让它的每条腿都同意往同一个方向走。
 
 First lesson in teaching a sixty-three-meter centipede to skate. Convince every leg to head the same way.
+
+<a id="vol-14"></a>
+
+## 14　星际长途 / Interstellar Passage
+
+### 131 · [拖星人 Ⅰ · 请移走您的行星 / Starhauler Ⅰ · Please Move Your Planet](../shelf/parking-ticket.md)
+
+灰湾市 / Graybay　｜　星际救援 · 首航 / Cosmic rescue, first flight
+
+一张违停单从月亮上垂下来。车牌号码一栏填着地球。
+
+A parking ticket unfurls from the Moon. In the box for the license plate it says EARTH.
+
+### 132 · [拖星人 Ⅱ · 坐在行星上的姑娘 / Starhauler Ⅱ · The Girl on the Planet](../shelf/bead-seat.md)
+
+灰湾市 / Graybay　｜　环城追逐 · 外星航员 / Orbital chase, an alien pilot
+
+她绕着收星官的脖子开了七百年。她还没够到刹车。
+
+She has driven around the Collector’s neck for seven hundred years. She still can’t reach the brake.
+
+### 133 · [拖星人 Ⅲ · 负一公里处的道班 / Starhauler Ⅲ · The Crew at Mile Minus One](../shelf/mile-minus-one.md)
+
+灰湾市 / Graybay　｜　宇宙民间传说 · 路班 / A star-road folktale
+
+七十二个太阳不见了，七十二班养路工还在轮夜班。
+
+Seventy-two suns are gone. Seventy-two crews still take turns on the night shift.
