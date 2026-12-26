@@ -27,6 +27,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **眼底枪手 / The Gun Behind Your Eye**　[139](../shelf/first-look.md) → [140](../shelf/photo-finish.md)
 - **两面营业 / Double Shift**　[161](../shelf/always-open.md) → [162](../shelf/folding-door.md) → [163](../shelf/freezer-b.md) → [164](../shelf/spare-finger.md) → [165](../shelf/lost-seven.md) → [166](../shelf/employee-of-night.md) → [167](../shelf/four-bottles.md) → [168](../shelf/exit-sign.md) → [169](../shelf/last-audience.md) → [170](../shelf/day-shift.md)
 - **压舱石 · 松浦离地 / Ballast · Pinewater Rises**　[171](../shelf/first-meter.md) → [172](../shelf/sky-pool.md) → [173](../shelf/thief-below.md) → [174](../shelf/last-centimeter.md)
+- **错误博士 · 退货之夜 / Dr. Error · Many Happy Returns**　[175](../shelf/return-slip.md) → [176](../shelf/empty-drawer.md) → [177](../shelf/receipt-end.md)
 
 <a id="vol-01"></a>
 
@@ -1491,3 +1492,27 @@ Underhand’s favorite trick is pulling a coin from behind somebody’s ear. Whe
 罗沛能接住一座城市。她不能保证城里的杯子、窗户和人的骨头都能同时停下来。
 
 Pei can catch a city. She can’t promise every cup, window and human bone in it can stop at the same time.
+
+### 175 · [错误博士 · 退货之夜 Ⅰ · 晚饭逃跑了 / Dr. Error · Many Happy Returns I · Dinner Makes a Break for It](../shelf/return-slip.md)
+
+临潮市 / Tidehaven　｜　科学侦探 · 旧港喜剧 / Scientific detective story, Old Port comedy
+
+一只烤鸡从陈一舟的盘子里逃走，在红灯前停了二十秒。他追上去看，才发现烤鸡还付了过街费。
+
+A roast chicken flees Evan’s plate and waits twenty seconds at a red light. When he catches up, he finds it’s paid a crossing toll.
+
+### 176 · [错误博士 · 退货之夜 Ⅱ · 今天不卖票 / Dr. Error · Many Happy Returns II · No Tickets Today](../shelf/empty-drawer.md)
+
+临潮市 / Tidehaven　｜　临潮悬疑 · 失控交易 / Tidehaven mystery, a bad bargain
+
+售后小姐出价两百万，保证让轮渡掉头。陈一舟出了两块，请她先退一把扇子。
+
+Aftercare offers to turn the ferry around for two million. Evan offers two credits to send back a fan first.
+
+### 177 · [错误博士 · 退货之夜 Ⅲ · 退到哪一站 / Dr. Error · Many Happy Returns III · Where Does It Stop?](../shelf/receipt-end.md)
+
+临潮市 / Tidehaven　｜　临潮市 · 追船终篇 / Tidehaven, the ferry chase concludes
+
+一百二十件一模一样的演出服在车上。一个口袋里收过一块钱。找出这个口袋以前，得先替一台洗衣机打卡上班。
+
+A hundred and twenty identical choir uniforms. One pocket once held one credit. Before hunting down that pocket, someone needs to clock a washing machine in for work.

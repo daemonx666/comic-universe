@@ -119,3 +119,7 @@ Very tall slim 46-year-old man, slick silver hair visible above smooth white mou
 ---
 
 [24 页逐格脚本 / 24-page panel script · 寂静之城外传 · 我就在门外 / City of Silence · Right Outside](../tidehaven/outside-the-door.md)
+
+---
+
+[第二案候选 / A possible second case · 错误博士 · 退货之夜 Ⅰ · 晚饭逃跑了 / Dr. Error · Many Happy Returns I · Dinner Makes a Break for It](../shelf/return-slip.md)
