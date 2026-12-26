@@ -23,7 +23,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **后坐力 / Recoil**　[121](../shelf/kickback-one.md) → [122](../shelf/kickback-two.md) → [123](../shelf/kickback-three.md) → [124](../shelf/kickback-four.md)
 - **六月大盗 / The June Job**　[127](../shelf/thief-in-june.md) → [128](../shelf/thief-in-winter.md)
 - **牙签与大磕巴 / Toothpick and Chatter**　[129](../shelf/loose-tooth.md) → [130](../shelf/full-set.md)
-- **拖星人 / Starhauler**　[131](../shelf/parking-ticket.md) → [132](../shelf/bead-seat.md) → [133](../shelf/mile-minus-one.md)
+- **拖星人 / Starhauler**　[131](../shelf/parking-ticket.md) → [132](../shelf/bead-seat.md) → [133](../shelf/mile-minus-one.md) → [134](../shelf/call-the-yard.md) → [135](../shelf/deep-water.md)
 
 <a id="vol-01"></a>
 
@@ -1144,3 +1144,19 @@ She has driven around the Collector’s neck for seven hundred years. She still 
 七十二个太阳不见了，七十二班养路工还在轮夜班。
 
 Seventy-two suns are gone. Seventy-two crews still take turns on the night shift.
+
+### 134 · [拖星人 Ⅳ · 倒车，请注意 / Starhauler Ⅳ · Caution, Reversing](../shelf/call-the-yard.md)
+
+灰湾市 / Graybay　｜　双线灾难 · 地面救援 / Two-front disaster, ground rescue
+
+海已经升过屋顶。灰湾市接到的疏散指令却让全体居民往海边走。
+
+The sea is higher than the roofs. Graybay’s evacuation order sends everyone to the waterfront.
+
+### 135 · [拖星人 Ⅴ · 去水深的地方 / Starhauler Ⅴ · Into Deep Water](../shelf/deep-water.md)
+
+灰湾市 / Graybay　｜　星际救援 · 终航 / Cosmic rescue, the last haul
+
+阮照必须把一条比太阳系还大的死鲸拖离航道。她的绳子只剩下六米。
+
+Rona must tow a dead whale larger than the solar system out of the shipping lane. She’s got six meters of rope left.
