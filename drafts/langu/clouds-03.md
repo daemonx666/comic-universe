@@ -84,3 +84,7 @@ Onstage Felix knows his customers’ histories by heart. Give the studio he save
 | 3 | 乔岚「这些是他救下来的？」章弥「前十间，差不多吧。有些是先说好，有些是后来再说。」 | Lan. “He rescued all these?” Miri. “First ten, more or less. Some with permission. Some with permission later.” |
 | 4 | 目录第十一页，一扇掉漆的绿门。印刷体「木偶师傅全套工具，附二百一十六尊木偶」。铅笔小字「交割前清场」。 | Lot eleven. Flaking green door. COMPLETE PUPPETEER’S WORKSHOP WITH 216 FIGURES. Pencil note. VACANT ON DELIVERY. |
 | 5 | 乔岚翻回第一页。一张照片被人用剪刀剪了下来。「那一号呢？」空洞正好框住章弥的半张脸。 | Lan turns back to page one. A picture neatly scissored out. “What about number one?” Through the hole, half of Miri’s face. |
+
+---
+
+[下一回 / Continue · 云上的地址 04 · 失物招领 / Address Above the Clouds 04 · Lost Property](../langu/clouds-04.md)

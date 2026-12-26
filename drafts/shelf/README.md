@@ -50,7 +50,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **猎手的心脏 / The Hunter’s Heart**　[369](../shelf/the-second-pulse.md) → [370](../shelf/the-heart-runs.md)
 - **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md) → [394](../shelf/white-gloves.md) → [395](../shelf/west-pit.md) → [396](../shelf/pencil-on-the-door.md) → [397](../shelf/the-forty-per-cent.md) → [398](../shelf/my-name-is-ruri.md) → [399](../shelf/red-parasol-two.md) → [400](../shelf/ordinary-meal.md)
 - **寂静之城 · 逐格版 / City of Silence · Panel Script**　[401](../tidehaven/silence-01.md) → [402](../tidehaven/silence-02.md) → [403](../tidehaven/silence-03.md) → [404](../tidehaven/silence-04.md) → [405](../tidehaven/silence-05.md) → [406](../tidehaven/silence-06.md) → [407](../tidehaven/silence-07.md) → [408](../tidehaven/silence-08.md) → [409](../tidehaven/silence-09.md) → [410](../tidehaven/silence-10.md)
-- **云上的地址 / Address Above the Clouds**　[411](../langu/clouds-01.md) → [412](../langu/clouds-02.md) → [413](../langu/clouds-03.md)
+- **云上的地址 / Address Above the Clouds**　[411](../langu/clouds-01.md) → [412](../langu/clouds-02.md) → [413](../langu/clouds-03.md) → [414](../langu/clouds-04.md) → [415](../langu/clouds-05.md) → [416](../langu/clouds-06.md)
 
 <a id="vol-01"></a>
 
@@ -3523,3 +3523,27 @@ Pliers won’t reach the lock outside. Ari can drop through a building. He decid
 魔术师卖给贵宾的第一件东西，是一间早已死在大火里的小照相馆。还有十间屋子在等人出价。
 
 The magician’s first lot is a portrait studio that perished in a fire years ago. Ten more rooms are waiting for bids.
+
+### 414 · [云上的地址 04 · 失物招领 / Address Above the Clouds 04 · Lost Property](../langu/clouds-04.md)
+
+岚谷市 / Langu　｜　岚谷第二案 · 空中奇盗 / Langu II, an aerial caper · P13–16 · 20 格 / 20 panels
+
+一号拍品的失物招领启事还贴在车站。章弥把照片剪掉，因为她不愿意让人看见自己小时候的床。
+
+The lost property notice for lot one is still up at the station. Miri cut the picture out. She didn’t want strangers looking at her childhood bed.
+
+### 415 · [云上的地址 05 · 人偶不算人 / Address Above the Clouds 05 · Puppets Don’t Count](../langu/clouds-05.md)
+
+岚谷市 / Langu　｜　岚谷第二案 · 空中奇盗 / Langu II, an aerial caper · P17–20 · 21 格 / 21 panels
+
+乔岚站上拍卖台，握着魔术师给她的台词卡。卡上说整间工坊连一只老鼠都没有。
+
+Lan takes the stage with a cue card supplied by the magician. It says there isn’t a mouse in the entire workshop.
+
+### 416 · [云上的地址 06 · 最后一枚空票 / Address Above the Clouds 06 · The Last Blank](../langu/clouds-06.md)
+
+岚谷市 / Langu　｜　岚谷第二案 · 空中奇盗 / Langu II, an aerial caper · P21–24 · 20 格 / 20 panels
+
+装满藏品的拍卖厅本身也能成为藏品。封格打算两手各接一样，把他的客人和他的邮票一并带走。
+
+An auction room full of treasures can itself be a treasure. Felix plans to take both the customers and the stamps, one catch in each hand.
