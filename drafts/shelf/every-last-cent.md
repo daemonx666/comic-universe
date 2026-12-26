@@ -103,3 +103,7 @@ Forty-six. Head of accounts at Hero Mutual. Big reading glasses. ID on one lanya
 | 2 | 一小包东西落下来。她塞进龙手里。 | A little packet drops. Into the dragon’s hands. |
 | 3 | 龙「玫瑰味的泡澡粉？」 | Dragon. “Rose bath salts?” |
 | 4 | 主任「1 的请假条我批了。你得泡足一个钟头，它才肯回来。」 | Boss. “I approved One’s leave. It won’t come back until you’ve soaked a full hour.” |
+
+---
+
+[下一组 / Continue · 会计部有条龙 10 · 会计部休息一小时 / A Dragon in Accounts 10 · Accounts Closed for One Hour](../shelf/one-hour-off.md)

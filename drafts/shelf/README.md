@@ -1,6 +1,6 @@
 # 新作书架 · Story shelf
 
-[十城阅读表 / First ten issues](ISSUES.md) · [选读 / Picks 001–100](PICKS.md) · [选读 / Picks 101–200](PICKS2.md) · [选读 / Picks 201–300](PICKS3.md) · [临潮三案 / Tidehaven cases](../tidehaven/CASES.md) · [按题材和人物查找 / Theme and cast index](FINDER.md) · [十城草稿 / City drafts](../README.md) · [《寂静之城》分镜 / City of Silence](../tidehaven/city-of-silence.md) · [群像 / Art](../CAST.md)
+[十城阅读表 / First ten issues](ISSUES.md) · [四格书架 / Four-panel comics](STRIPS.md) · [选读 / Picks 001–100](PICKS.md) · [选读 / Picks 101–200](PICKS2.md) · [选读 / Picks 201–300](PICKS3.md) · [临潮三案 / Tidehaven cases](../tidehaven/CASES.md) · [按题材和人物查找 / Theme and cast index](FINDER.md) · [十城草稿 / City drafts](../README.md) · [《寂静之城》分镜 / City of Silence](../tidehaven/city-of-silence.md) · [群像 / Art](../CAST.md)
 
 主线从地球历 217 年开始，前传和假设未来另标年份。地球只有一个国家，各地有自己的生活。编号方便找稿，连载按下方顺序阅读。全为创作备选，部分包含恐怖情节与结局。
 
@@ -42,7 +42,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **飞行学校 / The Flight School**　[311](../shelf/southbound-bus.md) → [312](../shelf/weigh-in-at-dusk.md) → [313](../shelf/the-test-pilot.md) → [314](../shelf/wash-the-window.md) → [315](../shelf/haircut-on-the-cliff.md) → [316](../shelf/kito-in-a-cloud.md) → [317](../shelf/stunt-double-school.md) → [318](../shelf/stand-on-the-ceiling.md) → [319](../shelf/the-north-wall.md) → [320](../shelf/thursday-service.md)
 - **雪线以下 / Below the Snow Line**　[331](../shelf/seven-in-the-snow.md) → [332](../shelf/claw-outside.md) → [333](../shelf/jam-in-the-glove.md) → [334](../shelf/salt-by-the-bed.md) → [335](../shelf/seventeen-nights.md) → [336](../shelf/hans-eight.md) → [337](../shelf/let-me-wear-you.md) → [338](../shelf/seventeen-straps.md) → [339](../shelf/turn-the-bear-around.md) → [340](../shelf/below-the-snow.md)
 - **铁雨 / Iron Rain**　[341](../shelf/the-twelfth-rail.md) → [342](../shelf/tear-it-up.md) → [343](../shelf/four-seconds-of-braking.md) → [344](../shelf/both-left-feet.md) → [345](../shelf/platform-twelve.md) → [346](../shelf/one-building-to-go.md) → [347](../shelf/the-long-bone.md) → [348](../shelf/a-coupling-after-dark.md) → [349](../shelf/the-pilot-comes-free.md) → [350](../shelf/change-of-driver.md)
-- **会计部有条龙 / A Dragon in Accounts**　[351](../shelf/count-the-scales.md) → [352](../shelf/cape-ten.md) → [353](../shelf/refund-for-a-villain.md) → [354](../shelf/big-broom.md) → [355](../shelf/audit-dragon.md) → [356](../shelf/three-missing-capes.md) → [357](../shelf/walking-numbers.md) → [358](../shelf/the-cape-on-night-shift.md) → [359](../shelf/every-last-cent.md)
+- **会计部有条龙 / A Dragon in Accounts**　[351](../shelf/count-the-scales.md) → [352](../shelf/cape-ten.md) → [353](../shelf/refund-for-a-villain.md) → [354](../shelf/big-broom.md) → [355](../shelf/audit-dragon.md) → [356](../shelf/three-missing-capes.md) → [357](../shelf/walking-numbers.md) → [358](../shelf/the-cape-on-night-shift.md) → [359](../shelf/every-last-cent.md) → [360](../shelf/one-hour-off.md)
 
 <a id="vol-01"></a>
 
@@ -3059,3 +3059,11 @@ Overtime. Things keep falling. A little cape thinks the boss has finally given i
 差一块钱，整条龙没法缩回咖啡杯。英雄、反派和审计员出动，准备把嫌犯捉拿归案。
 
 One coin keeps a whole dragon out of her mug. Hero, villain and auditor set off in pursuit.
+
+### 360 · [会计部有条龙 10 · 会计部休息一小时 / A Dragon in Accounts 10 · Accounts Closed for One Hour](../shelf/one-hour-off.md)
+
+千橡市 / Oakwick　｜　四格 × 6 / 6 four-panel strips
+
+英雄互助社第一次集体休息。有人去约会，有人洗澡，只有巨兽还在城里找一只大一点的杯子。
+
+First office break in Hero Mutual history. A date, a bath and a kaiju looking for a bigger cup.
