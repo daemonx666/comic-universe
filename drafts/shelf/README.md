@@ -37,7 +37,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **她总赢一点 / One Better**　[257](../shelf/debut-sentence.md) → [258](../shelf/left-of-zero.md) → [259](../shelf/the-mountain-seat.md) → [260](../shelf/the-last-centimeter.md)
 - **小小的宇宙 / Pocket Universes**　[261](../shelf/button-one.md) → [262](../shelf/button-two.md) → [263](../shelf/button-three.md) → [264](../shelf/button-four.md) → [265](../shelf/button-five.md) → [266](../shelf/button-six.md) → [267](../shelf/button-seven.md) → [268](../shelf/button-eight.md) → [269](../shelf/walking-the-regent.md) → [270](../shelf/paper-at-the-door.md)
 - **消失的周末 / The Missing Weekend**　[271](../shelf/weekend-is-late.md) → [272](../shelf/no-sugar.md) → [273](../shelf/ask-for-the-real-thing.md) → [274](../shelf/per-square-inch.md) → [275](../shelf/hold-the-line.md)
-- **故乡在地球 / Earth Is Home**　[281](../shelf/the-baby-at-the-stop.md) → [282](../shelf/twenty-eight-lunches.md) → [283](../shelf/bugle-in-the-freezer.md) → [284](../shelf/four-hands-for-lunch.md) → [285](../shelf/evacuation-test.md) → [286](../shelf/last-war-prize.md)
+- **故乡在地球 / Earth Is Home**　[281](../shelf/the-baby-at-the-stop.md) → [282](../shelf/twenty-eight-lunches.md) → [283](../shelf/bugle-in-the-freezer.md) → [284](../shelf/four-hands-for-lunch.md) → [285](../shelf/evacuation-test.md) → [286](../shelf/last-war-prize.md) → [287](../shelf/attendance-at-the-quay.md) → [288](../shelf/the-passenger-list.md) → [289](../shelf/last-flight-of-skiff.md)
 
 <a id="vol-01"></a>
 
@@ -2442,3 +2442,27 @@ In the military records every child is a weapon. The only one to grow up accordi
 伏岚同意接受审问，条件是把他的七枚铃铛放到桌上，按照大小依次敲响。
 
 Volan agrees to questioning if his seven bells can be put on the table and struck from smallest to largest.
+
+### 287 · [故乡在地球 Ⅶ · 老师，少了一个 / Earth Is Home VII · Miss, We’re One Short](../shelf/attendance-at-the-quay.md)
+
+虹港市 / Rainbow Quay　｜　学校点名 · 群像 / Roll call, ensemble
+
+虹港最老的一个幼儿班重新点名，四十七个名字，四十八个孩子。老师已经一百四十六岁了。
+
+Roll call for Rainbow Quay’s oldest preschool class. Forty-seven names. Forty-eight children. The teacher is 146.
+
+### 288 · [故乡在地球 Ⅷ · 单程票 / Earth Is Home VIII · One Way](../shelf/the-passenger-list.md)
+
+虹港市 / Rainbow Quay　｜　选择去留 · 星际交通 / Migration, interstellar passage
+
+伊娜婆婆付清船票之后，船长仍不肯开门。她要求每一名乘客说出上船时自愿舍弃的东西。
+
+Granny Ina pays in full. The captain won’t open the hatch until each passenger names the thing they willingly leave behind.
+
+### 289 · [故乡在地球 Ⅸ · 轻舟最后一班 / Earth Is Home IX · Skiff’s Last Run](../shelf/last-flight-of-skiff.md)
+
+虹港市 / Rainbow Quay　｜　空战 · 超人英雄 / Aerial battle, superhuman hero
+
+一百二十年前没写进花名册的那个人，才是军官最后一件武器。港口上空只剩一辆电车敢拦她。
+
+One name outside the roster. The officer’s last weapon. Only a tram stands in her way above the harbor.

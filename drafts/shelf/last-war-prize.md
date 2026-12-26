@@ -129,3 +129,7 @@ Across the table Abba opened his mouth at his old officer. Empty. He’d heard h
 「我想听一下，」他用一百二十年没说过的家乡话问，「你儿子说那句话的时候，管你叫爸爸还是叫长官？」
 
 “Just to be clear,” he asked in a language he hadn’t used in a hundred and twenty years, “did your son say Dad or Sir?”
+
+---
+
+[下一回 / Continue · 故乡在地球 Ⅶ · 老师，少了一个 / Earth Is Home VII · Miss, We’re One Short](../shelf/attendance-at-the-quay.md)
