@@ -1738,3 +1738,27 @@ A night worker slings her six-square-meter room under the commuter expressway. W
 班上转来一位从来不肯排在第一列的帅哥。第一次上体操课，全校六百个人同时把他看丢了。
 
 The handsome new student refuses to stand at the head of a line. One turn at morning drill and six hundred pupils lose sight of him.
+
+### 204 · [褪青 · 替你疼一下 / Verdigris · Let Me Take That](../shelf/shed-surgeon.md)
+
+绿石市 / Jade Plain　｜　蜥蜴人 · 医院悬疑 / Reptilian surgeon, hospital mystery
+
+这家医院最古怪的规定是，每天晚上十点以后，所有从身体上取下来的东西都得按时探望主人。
+
+The strangest rule at this hospital. After ten each night anything removed from a body must visit its former owner.
+
+### 205 · [红笔 · 我否决我的死刑 / Red Pen · I Veto My Execution](../shelf/red-ink.md)
+
+北阙市 / Northgate　｜　高官英雄 · 权力奇幻 / A senior official, political fantasy
+
+北阙市长在一场谋杀案里死了三次。第四次，她把负责验尸的人任命为自己的副手。
+
+Northgate’s mayor dies three times in one murder case. On the fourth attempt she makes the coroner her deputy.
+
+### 206 · [夜巡 · 早上好，昨晚的我 / Night Watch · Good Morning, Yesterday](../shelf/day-guard.md)
+
+曦田市 / Dayfield　｜　辐照变异 · 职场悬疑 / Radiation, workplace mystery
+
+保安老崔被辞退了。他按时来上夜班，却在监控里连续缺勤四年。
+
+The night guard never missed a shift. Four years of surveillance footage say he never showed up at all.
