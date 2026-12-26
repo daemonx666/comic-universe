@@ -37,7 +37,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **她总赢一点 / One Better**　[257](../shelf/debut-sentence.md) → [258](../shelf/left-of-zero.md) → [259](../shelf/the-mountain-seat.md) → [260](../shelf/the-last-centimeter.md)
 - **小小的宇宙 / Pocket Universes**　[261](../shelf/button-one.md) → [262](../shelf/button-two.md) → [263](../shelf/button-three.md) → [264](../shelf/button-four.md) → [265](../shelf/button-five.md) → [266](../shelf/button-six.md) → [267](../shelf/button-seven.md) → [268](../shelf/button-eight.md) → [269](../shelf/walking-the-regent.md) → [270](../shelf/paper-at-the-door.md)
 - **消失的周末 / The Missing Weekend**　[271](../shelf/weekend-is-late.md) → [272](../shelf/no-sugar.md) → [273](../shelf/ask-for-the-real-thing.md) → [274](../shelf/per-square-inch.md) → [275](../shelf/hold-the-line.md)
-- **故乡在地球 / Earth Is Home**　[281](../shelf/the-baby-at-the-stop.md) → [282](../shelf/twenty-eight-lunches.md) → [283](../shelf/bugle-in-the-freezer.md)
+- **故乡在地球 / Earth Is Home**　[281](../shelf/the-baby-at-the-stop.md) → [282](../shelf/twenty-eight-lunches.md) → [283](../shelf/bugle-in-the-freezer.md) → [284](../shelf/four-hands-for-lunch.md) → [285](../shelf/evacuation-test.md) → [286](../shelf/last-war-prize.md)
 
 <a id="vol-01"></a>
 
@@ -2418,3 +2418,27 @@ On her first school day an alien girl divides each time she makes a friend. The 
 街角卖冰淇淋的老伯听见第一声军号，当着排队的孩子们，一口吞掉了自己的摊子。
 
 The ice-cream man hears a bugle. In front of the waiting children he swallows his entire stand.
+
+### 284 · [故乡在地球 Ⅳ · 局长的午休 / Earth Is Home IV · The Director’s Lunch Break](../shelf/four-hands-for-lunch.md)
+
+虹港市 / Rainbow Quay　｜　超级力量 · 政坛旧友 / Superstrength, old friends in office
+
+港务局长的四只手分别去接四位老同学。到了约好的饭店，只有手到了。
+
+The port director sends four hands to collect four classmates. At the restaurant only the hands arrive.
+
+### 285 · [故乡在地球 Ⅴ · 把名字写在背上 / Earth Is Home V · Write the Name on Their Back](../shelf/evacuation-test.md)
+
+虹港市 / Rainbow Quay　｜　秘密研究 · 战时档案 / Secret research, wartime records
+
+军方档案里，每个孩子都是一件武器。唯一按照原计划长大的那一个，活到了一百二十五岁，开始研究自己。
+
+In the military records every child is a weapon. The only one to grow up according to plan is a hundred and twenty-five and studying himself.
+
+### 286 · [故乡在地球 Ⅵ · 最后一份战利品 / Earth Is Home VI · The Last Spoil of War](../shelf/last-war-prize.md)
+
+虹港市 / Rainbow Quay　｜　反派自述 · 船上听证 / Villain testimony, hearing aboard ship
+
+伏岚同意接受审问，条件是把他的七枚铃铛放到桌上，按照大小依次敲响。
+
+Volan agrees to questioning if his seven bells can be put on the table and struck from smallest to largest.

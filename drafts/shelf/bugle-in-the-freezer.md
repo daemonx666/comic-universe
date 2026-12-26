@@ -109,3 +109,7 @@ Evan put a hand over the page. “That tram driver served under you too?”
 「没上过战场。」军官抽回皮纸，朝空中吹了第二声号。「他那时候才三岁。我们招的是一整个幼儿园。」
 
 “Never saw combat.” The officer pulled back the roll and blew a second call. “He was only three. We enlisted the entire preschool.”
+
+---
+
+[下一回 / Continue · 故乡在地球 Ⅳ · 局长的午休 / Earth Is Home IV · The Director’s Lunch Break](../shelf/four-hands-for-lunch.md)
