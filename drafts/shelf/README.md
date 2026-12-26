@@ -52,7 +52,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **寂静之城 · 逐格版 / City of Silence · Panel Script**　[401](../tidehaven/silence-01.md) → [402](../tidehaven/silence-02.md) → [403](../tidehaven/silence-03.md) → [404](../tidehaven/silence-04.md) → [405](../tidehaven/silence-05.md) → [406](../tidehaven/silence-06.md) → [407](../tidehaven/silence-07.md) → [408](../tidehaven/silence-08.md) → [409](../tidehaven/silence-09.md) → [410](../tidehaven/silence-10.md)
 - **云上的地址 / Address Above the Clouds**　[411](../langu/clouds-01.md) → [412](../langu/clouds-02.md) → [413](../langu/clouds-03.md) → [414](../langu/clouds-04.md) → [415](../langu/clouds-05.md) → [416](../langu/clouds-06.md) → [417](../langu/clouds-07.md) → [418](../langu/clouds-08.md) → [419](../langu/clouds-09.md) → [420](../langu/clouds-10.md)
 - **第三张脸 / A Third Face**　[421](../shuangqiao/third-01.md) → [422](../shuangqiao/third-02.md) → [423](../shuangqiao/third-03.md) → [424](../shuangqiao/third-04.md) → [425](../shuangqiao/third-05.md) → [426](../shuangqiao/third-06.md) → [427](../shuangqiao/third-07.md) → [428](../shuangqiao/third-08.md) → [429](../shuangqiao/third-09.md) → [430](../shuangqiao/third-10.md)
-- **禁书修复室 / The Banned Book Bindery**　[431](../granville/bindery-01.md) → [432](../granville/bindery-02.md) → [433](../granville/bindery-03.md) → [434](../granville/bindery-04.md) → [435](../granville/bindery-05.md) → [436](../granville/bindery-06.md)
+- **禁书修复室 / The Banned Book Bindery**　[431](../granville/bindery-01.md) → [432](../granville/bindery-02.md) → [433](../granville/bindery-03.md) → [434](../granville/bindery-04.md) → [435](../granville/bindery-05.md) → [436](../granville/bindery-06.md) → [437](../granville/bindery-07.md) → [438](../granville/bindery-08.md) → [439](../granville/bindery-09.md)
 
 <a id="vol-01"></a>
 
@@ -3717,3 +3717,27 @@ The first copy goes to the operator. The next to the paperboy. Ada wants to know
 韦尔每年都给图书馆送一笔捐款。沿河三十七家铺子的主人，替他付了今年那一笔。
 
 Vey makes a donation to the library every year. This year thirty-seven shopkeepers on the river paid for it.
+
+### 437 · [禁书修复室 07 · 七成新 / The Banned Book Bindery 07 · Moderate Wear](../granville/bindery-07.md)
+
+格兰维尔市 / Granville　｜　格兰维尔第二案 · 午夜推理 / Granville II, midnight mystery · P21–23 · 16 格 / 16 panels
+
+明早要卖的那箱工具已经找到买主。艾妲决定亲自给这笔生意送货。
+
+Tomorrow’s tools already have a buyer. Ada volunteers to make the delivery herself.
+
+### 438 · [禁书修复室 08 · 三点以前 / The Banned Book Bindery 08 · Before Three](../granville/bindery-08.md)
+
+格兰维尔市 / Granville　｜　格兰维尔第二案 · 午夜推理 / Granville II, midnight mystery · P24–26 · 15 格 / 15 panels
+
+河边最冷的时辰，两个写进讣告的女人和一个穿雨披的调查员踩着一行湿鞋印下楼。鞋印走到墙边就没了。
+
+Coldest hour on the river. Two women with obituaries and an investigator in a rain cape follow wet footprints downstairs. The prints run out at a wall.
+
+### 439 · [禁书修复室 09 · 三点十七分 / The Banned Book Bindery 09 · Three Seventeen](../granville/bindery-09.md)
+
+格兰维尔市 / Granville　｜　格兰维尔第二案 · 午夜推理 / Granville II, midnight mystery · P27–30 · 21 格 / 21 panels
+
+书上写她会死在修复室。隔着一层楼板，艾妲听见有人一遍又一遍在叫她的名字。
+
+The book says she dies in the bindery. Through one floor of timber Ada hears her name being called again and again.

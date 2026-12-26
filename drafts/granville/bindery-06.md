@@ -97,3 +97,7 @@ Bad news in the book, a purchase, good news in the paper. The printers are paid 
 | 3 | 艾妲从她手指间取过清单。「老师，谁借了我们最小的那把刀？」 | Ada takes the list from her fingers. “Who signed for our smallest knife?” |
 | 4 | 伊芙眼睛都没睁。「谁用过谁自己签。你定的规矩。」 | Ève’s eyes stay closed. “You use it, you sign for it. Your rule.” |
 | 5 | 工具栏末尾，刚换的那套刀全画了圈。签字「多米尼克·韦尔」。最末一行还有「已打包，待交付」。 | Every knife in the new set circled. Signature. DOMINIC VEY. Last line. PACKED FOR COLLECTION. |
+
+---
+
+[下一回 / Continue · 禁书修复室 07 · 七成新 / The Banned Book Bindery 07 · Moderate Wear](../granville/bindery-07.md)
