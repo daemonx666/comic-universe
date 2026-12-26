@@ -34,7 +34,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **怪物家谱 / A Family of Monsters**　[221](../shelf/second-widow.md) → [222](../shelf/hollow-coat.md) → [223](../shelf/furnace-visiting-hour.md) → [224](../shelf/borrowed-pink.md) → [225](../shelf/stockyard-of-stags.md) → [226](../shelf/the-eleventh-negative.md) → [227](../shelf/eighty-two-answers.md) → [228](../shelf/the-last-sapling.md) → [229](../shelf/hold-still-goldrun.md) → [230](../shelf/forty-granddads.md)
 - **纸甲兵 / Paper Paladin**　[234](../shelf/keep-this-side-up.md) → [235](../shelf/rain-on-floor-nine.md) → [236](../shelf/fragile-address.md) → [237](../shelf/deliver-in-person.md)
 - **第七次黎明 / The Seventh Dawn**　[241](../shelf/two-sets-of-vows.md) → [242](../shelf/two-bad-starts.md) → [243](../shelf/one-seven-blue.md) → [244](../shelf/keep-one-eye-open.md) → [245](../shelf/a-medal-for-a-tree.md) → [246](../shelf/wrong-side-of-the-bed.md) → [247](../shelf/house-on-my-roof.md) → [248](../shelf/warm-the-lamps.md) → [249](../shelf/nobody-finished.md) → [250](../shelf/sunday-on-the-water.md)
-- **她总赢一点 / One Better**　[257](../shelf/debut-sentence.md) → [258](../shelf/left-of-zero.md) → [259](../shelf/the-mountain-seat.md)
+- **她总赢一点 / One Better**　[257](../shelf/debut-sentence.md) → [258](../shelf/left-of-zero.md) → [259](../shelf/the-mountain-seat.md) → [260](../shelf/the-last-centimeter.md)
 
 <a id="vol-01"></a>
 
@@ -2211,3 +2211,11 @@ Last year’s villain must move the same glass a millimeter to the left every da
 范澄把整座山从地上拔了出来。只有山底下坐着的十四个反派知道，她什么时候会松手。
 
 Faye uproots a mountain. Only the fourteen villains sitting under it know when she’ll let go.
+
+### 260 · [她总赢一点 Ⅳ · 最后一厘米 / One Better IV · The Last Centimeter](../shelf/the-last-centimeter.md)
+
+冠山市 / Crownpeak　｜　终局 · 反派毕业典礼 / Finale, villains’ graduation
+
+离地一厘米的时候，全场第一次看见高一等哭。她面前那个男孩问，认输有那么疼吗？
+
+One centimeter from the ground the crowd sees One Better cry for the first time. The boy asks her if losing really hurts that much.

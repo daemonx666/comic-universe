@@ -131,3 +131,7 @@ Then a second stripe. A third.
 署长拨通李雁行的耳机。「听好。今天你要是敢赢，下边十四个人一个都别想活。」
 
 The commissioner came on Finn’s headset. “Listen. You dare win today and not one of those fourteen gets out alive.”
+
+---
+
+[下一回 / Continue · 她总赢一点 Ⅳ · 最后一厘米 / One Better IV · The Last Centimeter](../shelf/the-last-centimeter.md)
