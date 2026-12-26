@@ -7,6 +7,8 @@
 
 一个从四格漫画开始的原创共享宇宙。每个角色都能独立连载，同一件事也可以从不同角色的视角讲述。当几条故事线相遇，就有了联动篇。
 
+[基础世界观草案 · 地球历 217 年](universe/README.md#zh) — 地球只有一个国家，各地仍说着不同的语言。最先登场的英雄来自人类。
+
 **第一篇从哪里写起？** 可以让一个角色在四格里遇到一件小麻烦，也可以先写下角色档案，留给下一位作者接着讲。
 
 ### 从哪里开始
@@ -35,6 +37,8 @@
 ## English
 
 Comic Universe is an original shared world that starts with four-panel comics. Each character can lead a series. Two characters might remember the same event differently. When their stories intersect, we get a crossover.
+
+[Setting draft · Earth Year 217](universe/README.md#en) — Earth has one country and many languages. The first heroes are human.
 
 **Where can the first story begin?** Give a character a small problem to solve in four panels, or sketch a character profile for another writer to pick up.
 
