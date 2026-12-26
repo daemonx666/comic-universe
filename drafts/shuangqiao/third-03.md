@@ -97,3 +97,7 @@ The child under those seats grows taller across the row. Give Elena a full turn 
 | 3 | 埃琳娜差点把布袋扔下。舞台门开了。一辆推车经过，上头整整齐齐摆着二十个录音匣。第二声「妈」从一个小匣子里传出来。 | Elena nearly drops the bag. Out of the stage door a trolley with twenty little players in neat rows. A second “Mum” comes from one of them. |
 | 4 | 第三声是个女孩。第四声带着口音。推车后面是艾达博士。「今晚有二十个人要见妈妈。」 | Third voice a girl. Fourth an accent. Behind the cart Dr. Ada. “Twenty people are seeing their mothers tonight.” |
 | 5 | 伊内丝「我辞职的时候，说过末场也不来的。」艾达看了眼露西亚的炭笔。「没关系。我们找了个替补。」 | Inés. “When I quit I said that included the last show.” Ada glances at Lucía’s charcoal. “Quite all right. We found a stand-in.” |
+
+---
+
+[下一回 / Continue · 第三张脸 04 · 请别修掉这三道线 / A Third Face 04 · Leave Those Three Lines](../shuangqiao/third-04.md)

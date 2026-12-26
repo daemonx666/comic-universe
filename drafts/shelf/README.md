@@ -51,7 +51,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md) → [394](../shelf/white-gloves.md) → [395](../shelf/west-pit.md) → [396](../shelf/pencil-on-the-door.md) → [397](../shelf/the-forty-per-cent.md) → [398](../shelf/my-name-is-ruri.md) → [399](../shelf/red-parasol-two.md) → [400](../shelf/ordinary-meal.md)
 - **寂静之城 · 逐格版 / City of Silence · Panel Script**　[401](../tidehaven/silence-01.md) → [402](../tidehaven/silence-02.md) → [403](../tidehaven/silence-03.md) → [404](../tidehaven/silence-04.md) → [405](../tidehaven/silence-05.md) → [406](../tidehaven/silence-06.md) → [407](../tidehaven/silence-07.md) → [408](../tidehaven/silence-08.md) → [409](../tidehaven/silence-09.md) → [410](../tidehaven/silence-10.md)
 - **云上的地址 / Address Above the Clouds**　[411](../langu/clouds-01.md) → [412](../langu/clouds-02.md) → [413](../langu/clouds-03.md) → [414](../langu/clouds-04.md) → [415](../langu/clouds-05.md) → [416](../langu/clouds-06.md) → [417](../langu/clouds-07.md) → [418](../langu/clouds-08.md) → [419](../langu/clouds-09.md) → [420](../langu/clouds-10.md)
-- **第三张脸 / A Third Face**　[421](../shuangqiao/third-01.md) → [422](../shuangqiao/third-02.md) → [423](../shuangqiao/third-03.md)
+- **第三张脸 / A Third Face**　[421](../shuangqiao/third-01.md) → [422](../shuangqiao/third-02.md) → [423](../shuangqiao/third-03.md) → [424](../shuangqiao/third-04.md) → [425](../shuangqiao/third-05.md) → [426](../shuangqiao/third-06.md)
 
 <a id="vol-01"></a>
 
@@ -3608,3 +3608,27 @@ The driver won’t let them photograph that face. She produces a stick of chalk 
 一张寻人启事让放映员的母亲找到了剧场的工作。她拿到第一笔报酬时，才知道自己付过完全相同的一笔钱。
 
 A missing notice leads a projectionist’s mother to a job at a theatre. Her first fee is the exact sum she paid to sit in its audience.
+
+### 424 · [第三张脸 04 · 请别修掉这三道线 / A Third Face 04 · Leave Those Three Lines](../shuangqiao/third-04.md)
+
+双桥市 / Shuangqiao　｜　双桥第二案 · 末班车悬疑 / Shuangqiao II, last bus mystery · P12–15 · 20 格 / 20 panels
+
+重逢剧场预备了一张谁都没见过的替补演员照。照片背后的履历上，连出生的那颗星球都写错了。
+
+The Reunion Theatre has a headshot of a stand-in no one has seen. The credits on the back get even the planet of birth wrong.
+
+### 425 · [第三张脸 05 · 字幕员 / A Third Face 05 · The Person Who Wrote Back](../shuangqiao/third-05.md)
+
+双桥市 / Shuangqiao　｜　双桥第二案 · 末班车悬疑 / Shuangqiao II, last bus mystery · P16–18 · 16 格 / 16 panels
+
+每场重逢只许问五个问题。第六个问题，是坐在玻璃后面的人替观众添的。
+
+Five questions to a reunion. The sixth comes courtesy of the person behind the glass.
+
+### 426 · [第三张脸 06 · 河里的一间房 / A Third Face 06 · The Room in the River](../shuangqiao/third-06.md)
+
+双桥市 / Shuangqiao　｜　双桥第二案 · 末班车悬疑 / Shuangqiao II, last bus mystery · P19–22 · 21 格 / 21 panels
+
+市立剧院只有一间放映室。今晚的走位单却要求一位放映员天黑以后退到河里去。
+
+The city theatre has one projection booth. Tonight’s call sheet asks a projectionist to step out into the river after dark.
