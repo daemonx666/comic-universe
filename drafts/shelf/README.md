@@ -47,6 +47,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **请压住我哥 / Hold My Brother Down**　[363](../shelf/shelf-stackers.md) → [364](../shelf/heavy-checkout.md)
 - **王车易位 / Castling**　[365](../shelf/black-to-move.md) → [366](../shelf/no-more-tickets.md)
 - **请牵好您的星球 / Keep Your Planet on a Lead**　[367](../shelf/on-a-lead.md) → [368](../shelf/home-planet-guru.md)
+- **猎手的心脏 / The Hunter’s Heart**　[369](../shelf/the-second-pulse.md) → [370](../shelf/the-heart-runs.md)
 
 <a id="vol-01"></a>
 
@@ -3139,3 +3140,19 @@ Yuri needs to know whether to bill for one pet or two. The offworld animal has g
 宠物妈妈说这团毛是从故乡跑掉的。古鲁用五根爪子比画了半天，尤里总算明白，跑掉的是那颗故乡。
 
 Pet Mother says the furball ran away from home. After a long pantomime with five claws Yuri realizes it was home that ran away.
+
+### 369 · [猎手的心脏 Ⅰ · 第二个脉搏 / The Hunter’s Heart I · A Second Pulse](../shelf/the-second-pulse.md)
+
+钟砂市 / Hourglass Bay　｜　实验室出逃 · 夜行追捕 / Lab escape, night hunt
+
+斜阳跑出实验室的时候没带走自己的心脏。他知道那个替他保管的人会追上来。
+
+Slant Light escaped without his heart. He knew the woman keeping it safe would come after him.
+
+### 370 · [猎手的心脏 Ⅱ · 心脏先走 / The Hunter’s Heart II · The Heart Goes First](../shelf/the-heart-runs.md)
+
+钟砂市 / Hourglass Bay　｜　光影追车 · 反向押送 / Chase by light, escort in reverse
+
+七束灯光把逃犯分成七份。守墓人要知道哪一份会带路，索性先把心脏放了出去。
+
+Seven beams divide a fugitive into seven pieces. To find the one that knows the way Liv lets the heart run first.
