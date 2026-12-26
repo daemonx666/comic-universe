@@ -117,3 +117,7 @@ The young man looked at the river, then at the old woman beside him.
 「对不起，我已经结婚了。」
 
 “I’m awfully sorry. I’m married.”
+
+---
+
+[下一回 / Continue · 怪物家谱 Ⅹ · 爷爷四十人 / A Family of Monsters X · Forty Granddads](../shelf/forty-granddads.md)
