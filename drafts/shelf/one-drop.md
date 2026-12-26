@@ -129,3 +129,7 @@ Overdeep gets seven seconds of torrential rain.
 The silver marble lands in the pail louder than thunder. Six strikes out FLOWERS and carefully enters RAIN.
 
 Final frame. A soggy purple skirt flies up. Overdeep’s oldest net mender hasn’t visited the surface in seventy years. It took her a minute to remember how the children there jump in puddles.
+
+---
+
+[同城插篇 / An interlude · 把天拍小一点 / Could You Make the Sky Smaller?](../shelf/end-of-sky.md)

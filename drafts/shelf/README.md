@@ -1065,3 +1065,19 @@ Mr. Silver threw a punch in the sky. Nine cameras on set all show him standing o
 哥哥要在一百多名小演员里抢到唯一一个挨打的角色。妹妹得让观众舍不得把眼睛从他身上移开。
 
 Dean has a hundred rivals for the one part that gets punched. Yara must make it impossible for the audience to look away from him.
+
+### 125 · [把天拍小一点 / Could You Make the Sky Smaller?](../shelf/end-of-sky.md)
+
+垂海市 / Overdeep　｜　地底人 · 两人摄影课 / Subterranean story, a photography lesson
+
+天气播报员要跟一个只会说一句地底话的摄影师，学会如何把天空装进鞋盒。
+
+A weather presenter takes lessons in fitting the sky into a shoebox. Her photographer knows one phrase of her language.
+
+### 126 · [十二只空船的船长 / Captains of Twelve Empty Boats](../shelf/loose-bells.md)
+
+垂海市 / Overdeep　｜　地底政治 · 审判剧 / Subterranean courtroom drama
+
+港防指挥送走十二条空船救了一座城。有人控告他谋杀了十二位船长。
+
+The harbor commander sacrificed twelve empty boats to save a city. Now he stands accused of killing twelve captains.
