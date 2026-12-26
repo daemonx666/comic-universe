@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11)
 
 ## 连载顺序 / Reading order
 
@@ -858,3 +858,31 @@ A hundred paper doves over the avenue. One knows which window it must find.
 最后一场实验只剩两道题。唯一安全的答案不在试卷上。
 
 Two questions remain. The one safe answer is missing from the paper.
+
+<a id="vol-11"></a>
+
+## 11　失控研究室 / Laboratory Incidents
+
+### 101 · [天花板上有一片原野 / A Prairie on the Ceiling](../shelf/ceiling.md)
+
+铅笔市 / Pencil Point　｜　秘密设施 · 首日事故 / Covert installation, first day
+
+睡在第七层的人不能仰卧。有人数过羊，羊也数出了人。
+
+Nobody sleeps face up on seven. A technician counted the sheep and the sheep counted the technicians.
+
+### 102 · [第二个人请按一 / Second Person, Press One](../shelf/voice-test.md)
+
+铅笔市 / Pencil Point　｜　研究录音 · 人格疑案 / Recorded study, identity mystery
+
+一台翻译器试图把主语换成第二人称。工作人员开始收到自己的第二份人生。
+
+A translator shifts every sentence to the second person. The staff start getting their second lives.
+
+### 103 · [白兔先跑 / Give the Rabbit a Head Start](../shelf/rabbit.md)
+
+铅笔市 / Pencil Point　｜　场地试验 · 追逐 / Field trial, pursuit
+
+一群顶尖运动员围捕实验体。它每次只领先一厘米，却没有人能从背后摸到它。
+
+Elite runners hunt a test subject with a lead of one centimeter. Nobody can touch it from behind.
