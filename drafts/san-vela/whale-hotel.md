@@ -248,3 +248,7 @@ Continue the wave across the page turn. Barefoot on a chair, Emma pulls an orang
 婚礼照占满一页。三条船上的宾客挤在一起，船头的新人正在接吻。奶奶拿一张湿透的月票挡住旁边孩子的眼睛。最远处，索托握着那两枚还没来得及给出去的戒指。所有人身后竖着同一条巨大尾鳍。
 
 A full-page wedding photograph. Guests crowded together on three boats. A kiss on the bow. Grandma covers a child’s eyes with a soaking wet bus pass. Farthest back Soto holds two rings he still hasn’t delivered. One enormous tail rises behind them all.
+
+---
+
+[圣维拉第二案 / San Vela II · 漂流旅店 01 · 我的床跑了 / Hotel Adrift 01 · There Goes My Bed](../san-vela/adrift-01.md)

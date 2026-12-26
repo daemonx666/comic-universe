@@ -123,3 +123,7 @@ In the wedding photo taken aboard the boat, a vast tail rises behind the guests.
 ---
 
 [地方传说 / Local legend · 元年异闻 · 岛今天几岁 / Year One · How Old Is the Island Today?](../san-vela/year-one.md)
+
+---
+
+[圣维拉第二案 / San Vela II · 漂流旅店 01 · 我的床跑了 / Hotel Adrift 01 · There Goes My Bed](../san-vela/adrift-01.md)

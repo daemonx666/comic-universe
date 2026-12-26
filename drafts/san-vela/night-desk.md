@@ -199,3 +199,7 @@ A couple collects the rings. The phone stays quiet that night.
 At 5:59 Oscar wakes anyway.
 
 **虚构约定 / Fiction**　这里的巨鲸与鸣螺同属故事虚构物种，潜眠、通讯和共生规律只适用于圣维拉。 / The giant whale and bell shells are fictional species. Their sleep, speech and symbiosis belong to San Vela.
+
+---
+
+[圣维拉第二案 / San Vela II · 漂流旅店 01 · 我的床跑了 / Hotel Adrift 01 · There Goes My Bed](../san-vela/adrift-01.md)
