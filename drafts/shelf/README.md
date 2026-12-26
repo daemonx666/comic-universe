@@ -2587,3 +2587,27 @@ A dog in a picture book eats chapter six. That afternoon everybody has to get ho
 两名女子前来认领同一件防弹斗篷。一个要拿走布料，另一个只要弹孔。
 
 Two women claim a bulletproof cape. One wants the cloth. One just wants the holes.
+
+### 304 · [请不要叫我妈妈 / Please Don’t Call Me Mum](../shelf/apron-for-one.md)
+
+旅星市 / Wayfarer　｜　家庭惊悚 · 代领实录 / Domestic horror, proxy claim
+
+祝桃替人领走一条碎花围裙。凌晨两点，她离家十二年的母亲打来电话，叫了她一声妈妈。
+
+Peach takes home a floral apron. At two in the morning the mother she hasn’t seen in twelve years calls and addresses her as Mum.
+
+### 305 · [一公斤胆怯 / One Kilo of Cowardice](../shelf/one-kilo-of-fear.md)
+
+旅星市 / Wayfarer　｜　黑市奇案 · 超人拳手 / Black market, superhuman boxer
+
+拳手比赛前存下一公斤胆怯，退役后带着车队来取。柜台请他自备一只空杯子。
+
+A boxer checked a kilo of cowardice before a fight. He retires and comes for it with a convoy. The clerk asks if he’s brought an empty cup.
+
+### 306 · [试用期的制服 / The Probationary Uniform](../shelf/coat-on-probation.md)
+
+旅星市 / Wayfarer　｜　都市惊悚 · 面试记录 / Urban horror, job interview
+
+卢巴在制服的第六只口袋里，摸到一只很热的手。那只手要求上一任员工回来拿走他剩下的部分。
+
+Luba finds a warm hand in pocket six. The hand wants the previous employee to come and collect the rest of him.
