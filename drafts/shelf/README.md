@@ -371,3 +371,27 @@ Fay must choose a flight path. Half the city’s pay goes left. A dead stranger 
 一名拳手只要改变主意就会碎。另一名拳手要让他亲手改变主意。
 
 One fighter will shatter if he changes his mind. The other needs him to do exactly that.
+
+### 044 · [窑骑士 · 只够打一场 / Kiln Knight · One Fight Only](../shelf/kiln.md)
+
+素川市 / Glazeford　｜　自制装甲 · 巷战 / Homemade armor, street action
+
+每挨一次打，盔甲就多一条金线。当最后两条线接起来，骑士会被自己的盔甲烧成一件瓷器。
+
+Every hit adds a gold seam. When the last two join, the knight will be fired into porcelain.
+
+### 045 · [退潮期 Ⅰ · 喉咙里的灯塔 / Low Water I · The Beacon in My Throat](../shelf/molting.md)
+
+鲸门市 / Baleengate　｜　辐照变异 · 救难怪兽 / Mutation, a monster to the rescue
+
+她救过一百零六艘船，港口仍然按每公斤十一块钱悬赏她的尸体。
+
+She has saved 106 boats. The port still offers eleven a kilo for her carcass.
+
+### 046 · [退潮期 Ⅱ · 把妈妈称轻一点 / Low Water II · Weigh My Mother Lightly](../shelf/tare.md)
+
+鲸门市 / Baleengate　｜　港口决战 · 怪兽亲情 / Harbor battle, monster family
+
+秤不肯放走一公斤鱼。尹潮得在三分钟内让六万公斤的猎物长成一艘船。
+
+The scale won’t release one kilo of fish. Joe has three minutes to turn sixty tons of catch into a ship.
