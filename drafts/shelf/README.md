@@ -17,6 +17,7 @@ Earth Year 217. One country, many local ways of life. Start anywhere. These are 
 - **一人侦探社 / One-Person Detective Agency**　[054](../shelf/twoperson.md) → [055](../shelf/sworn.md)
 - **代理家乡 / Acting Homeland**　[059](../shelf/envoy.md) → [060](../shelf/port.md)
 - **夜班特别调查 / After-Hours Investigations**　[071](../shelf/dining-car.md) → [072](../shelf/spare.md) → [073](../shelf/seconds.md) → [074](../shelf/inch.md) → [075](../shelf/hot-sugar.md) → [076](../shelf/six-thousand.md) → [077](../shelf/bells.md) → [078](../shelf/receipt.md) → [079](../shelf/return-track.md) → [080](../shelf/service.md)
+- **偏一度 / One Degree**　[097](../shelf/degree-court.md) → [098](../shelf/degree-pool.md) → [099](../shelf/degree-field.md) → [100](../shelf/degree-sky.md)
 
 <a id="vol-01"></a>
 
@@ -825,3 +826,35 @@ A man who sees every lie lends his gift to his date so she can pick a melon.
 全城人都能当巨人。麻烦的是，谁也不知道下一位接替自己的人会站在哪儿。
 
 Anybody in the city can become a giant. Nobody knows where the next one will be standing.
+
+### 097 · [偏一度 1 · 界内 / One Degree 1 · In](../shelf/degree-court.md)
+
+金浦市 / Goldwater　｜　学生异能 · 一次发球 / One serve
+
+她等了五年才有机会发一个赛点。风偏偏在今天停了。
+
+Five years waiting to serve for the match. Of all days for the wind to die.
+
+### 098 · [偏一度 2 · 跳板 / One Degree 2 · Springboard](../shelf/degree-pool.md)
+
+金浦市 / Goldwater　｜　校园双人 · 救险 / Student rescue
+
+一个人往左偏了十七厘米。另一个人的膝盖从此再也没有弯过。
+
+One person swerved seventeen centimeters. Somebody else’s knee never bent again.
+
+### 099 · [偏一度 3 · 长街 / One Degree 3 · The Long Street](../shelf/degree-field.md)
+
+金浦市 / Goldwater　｜　学生复仇 · 救援 / Revenge along a parade route
+
+一百只纸鸽同时飞过长街。只有一只知道它要飞进哪扇窗。
+
+A hundred paper doves over the avenue. One knows which window it must find.
+
+### 100 · [偏一度 4 · 无人接手 / One Degree 4 · No Takers](../shelf/degree-sky.md)
+
+金浦市 / Goldwater　｜　运动周终篇 · 选择 / Sports week finale
+
+最后一场实验只剩两道题。唯一安全的答案不在试卷上。
+
+Two questions remain. The one safe answer is missing from the paper.
