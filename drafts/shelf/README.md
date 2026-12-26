@@ -3292,3 +3292,27 @@ Earth’s assembly needs a man to be insulted in space. Other candidates bring t
 十八岁的短跑选手被取消所有室外比赛资格。气象台给她打来电话，问愿不愿意跑一场马拉松。
 
 A sprinter banned from outdoor meets gets a call from the weather service. Interested in a marathon?
+
+### 387 · [恶人外包 / Villains for Hire](../shelf/the-contractor-for-evil.md)
+
+帽峰市 / Hatpeak　｜　反派求职 · 亲子黑色喜剧 / Villain for hire, family satire
+
+一个前雇佣兵去面试反派，面试官把一张二年级课表推到他面前。周一到周五，负责当班里最坏的那个爸爸。
+
+An ex-mercenary applies to be a villain. The interviewer hands him a second-grade timetable. Weekdays, be the worst dad in the class.
+
+### 388 · [吃脸太太 · 看起来像你自己 / Madam Face-Eater · A Better Likeness](../shelf/fitting-your-scales.md)
+
+星杏市 / Starapricot　｜　蜥蜴人 · 怪物喜剧 / Reptilian, monster comedy
+
+美容院招聘一位会吃脸的店员。她带着一面镜子上门，请老板先把自己的脸吃给她看。
+
+Salon hiring a face-eater. The applicant brings a mirror and asks the owner to eat his own face first.
+
+### 389 · [广场上最后一个坏蛋 / The Last Bad Guy in the Square](../shelf/civic-centerpiece.md)
+
+麦穗市 / Wheatear　｜　公众英雄 · 反派公关 / Public hero, villain publicity
+
+市里要立一座打败坏人的铜像。还缺个能让英雄踩在脚底下、并自愿放弃肖像权的人。
+
+The city wants a statue of a hero defeating evil. Needed, someone willing to lie under a boot and sign a likeness release.
