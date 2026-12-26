@@ -119,3 +119,27 @@ Four people, three steps. The one who wants her gone is the only one who can cat
 替身接到一份演自己的工作。开场前，甲方承认喜欢的是另一个版本。
 
 A double gets hired to play themself. Before curtain, the client admits falling for a different version.
+
+### 014 · [剪下来的凶手 / The Cutout Killer](../granville/cutout.md)
+
+格兰维尔市 / Granville　｜　纸上推理 · 公平线索 / Paper mystery, fair-play clues
+
+画面里只有一个人拿刀。读者要把这页纸翻过来，才知道刀在哪里。
+
+One figure holds a blade. Turn the page to see where the blade actually is.
+
+### 015 · [请在第三秒眨眼 / Blink on Three](../neonfall/blink.md)
+
+霓光市 / Neonfall　｜　连续镜头 · 超能盗窃 / Real-time superpowered heist
+
+小偷只能藏在别人眨眼的时间里。追她的人恰好靠眨眼看见未来。
+
+A thief hides inside other people’s blinks. Her pursuer happens to blink for a glimpse of the future.
+
+### 016 · [请寄往有苹果的夏天 / Address It to the Summer With Apples](../northwick/orchard.md)
+
+诺斯维克市 / Northwick　｜　书信短篇 · 家庭 / Epistolary family story
+
+姐姐说父亲一生没吃过自己种的苹果。妹妹在遗物里找到一枚果核。
+
+Sigrid says their father never tasted his own apples. Inga finds a core among his things.

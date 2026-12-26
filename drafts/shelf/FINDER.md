@@ -8,7 +8,7 @@ Search this page for a name, alias or city. Follow a title for character designs
 
 ### 能力与身体 / Powers and bodies
 
-[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [009 逆落区，今晚下人 / People Falling Up Tonight](../shelf/upfall.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md)
+[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [009 逆落区，今晚下人 / People Falling Up Tonight](../shelf/upfall.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md) · [015 请在第三秒眨眼 / Blink on Three](../neonfall/blink.md)
 
 ### 异常与秘密研究 / Anomalies and research
 
@@ -20,15 +20,15 @@ Search this page for a name, alias or city. Follow a title for character designs
 
 ### 身份与权力 / Identity and power
 
-[002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md)
+[002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [014 剪下来的凶手 / The Cutout Killer](../granville/cutout.md)
 
 ### 家人、朋友与日常 / Friends, family and daily life
 
-[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [008 我妈退了一层皮 / My Mother Shed a Skin](../shelf/winter-coat.md) · [011 洗衣机比我先交了房租 / The Washer Paid Rent Before I Did](../tidehaven/washer.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md)
+[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [008 我妈退了一层皮 / My Mother Shed a Skin](../shelf/winter-coat.md) · [011 洗衣机比我先交了房租 / The Washer Paid Rent Before I Did](../tidehaven/washer.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md) · [016 请寄往有苹果的夏天 / Address It to the Summer With Apples](../northwick/orchard.md)
 
 ### 暗案与惊悚 / Crime and suspense
 
-[003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [007 空座合唱团 / The Empty Chair Choir](../shelf/chorus.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md)
+[003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [007 空座合唱团 / The Empty Chair Choir](../shelf/chorus.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) · [014 剪下来的凶手 / The Cutout Killer](../granville/cutout.md) · [015 请在第三秒眨眼 / Blink on Three](../neonfall/blink.md)
 
 ## 出场名单 / Cast by title
 
@@ -47,3 +47,6 @@ Search this page for a name, alias or city. Follow a title for character designs
 | [011 洗衣机比我先交了房租 / The Washer Paid Rent Before I Did](../tidehaven/washer.md) | 临潮市 / Tidehaven | 陈一舟 · 错误博士 / Evan Chen · Dr. Error<br>唐汐 / Nora Tang<br>滚滚 · ERR-218 / Tumble · ERR-218<br>何九 / June Ho |
 | [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) | 岚谷市 / Langu | 乔岚 · 踏空者 / Lan Qiao · Airwalker<br>凌岸 · 兜底 / Ari Ling · Catchment<br>白禾 / Hana Bai<br>梁卓 / Zhuo Liang |
 | [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md) | 双桥市 / Shuangqiao | 诺亚·索尔 / Noa Sol<br>露西亚·维加 · 描颜 / Lucía Vega · Traceface |
+| [014 剪下来的凶手 / The Cutout Killer](../granville/cutout.md) | 格兰维尔市 / Granville | 艾妲·贝尔 · 补纸匠 / Ada Bell · The Mender<br>伊芙·马丹 / Ève Martin<br>达米安·索尔 / Damien Sole<br>柳特·巴斯 / Lute Bass |
+| [015 请在第三秒眨眼 / Blink on Three](../neonfall/blink.md) | 霓光市 / Neonfall | 米娜·朴 · 余帧 / Mina Park · Afterframe<br>阿夏·雷 / Asha Ray<br>温妮·孙 · 眨巴 / Winnie Sun · Flicker |
+| [016 请寄往有苹果的夏天 / Address It to the Summer With Apples](../northwick/orchard.md) | 诺斯维克市 / Northwick | 西格丽·达尔 · 灯邮差 / Sigrid Dahl · Lamplighter<br>英格·达尔 / Inga Dahl<br>马茨·达尔 / Mats Dahl |
