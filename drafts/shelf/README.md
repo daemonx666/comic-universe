@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29)
 
 ## 连载顺序 / Reading order
 
@@ -37,6 +37,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **她总赢一点 / One Better**　[257](../shelf/debut-sentence.md) → [258](../shelf/left-of-zero.md) → [259](../shelf/the-mountain-seat.md) → [260](../shelf/the-last-centimeter.md)
 - **小小的宇宙 / Pocket Universes**　[261](../shelf/button-one.md) → [262](../shelf/button-two.md) → [263](../shelf/button-three.md) → [264](../shelf/button-four.md) → [265](../shelf/button-five.md) → [266](../shelf/button-six.md) → [267](../shelf/button-seven.md) → [268](../shelf/button-eight.md) → [269](../shelf/walking-the-regent.md) → [270](../shelf/paper-at-the-door.md)
 - **消失的周末 / The Missing Weekend**　[271](../shelf/weekend-is-late.md) → [272](../shelf/no-sugar.md) → [273](../shelf/ask-for-the-real-thing.md) → [274](../shelf/per-square-inch.md) → [275](../shelf/hold-the-line.md)
+- **故乡在地球 / Earth Is Home**　[281](../shelf/the-baby-at-the-stop.md) → [282](../shelf/twenty-eight-lunches.md) → [283](../shelf/bugle-in-the-freezer.md)
 
 <a id="vol-01"></a>
 
@@ -2389,3 +2390,31 @@ Mara helps her roommate move over the weekend. Two steps with the bed on Saturda
 第一次发薪，财务要五张证件照。最难拍的那一位住在水里。
 
 Five staff photos needed for payroll. The hardest one to take lives in the water.
+
+<a id="vol-29"></a>
+
+## 29　故乡在地球 / Earth Is Home
+
+### 281 · [故乡在地球 Ⅰ · 接孩子 / Earth Is Home I · School Pickup](../shelf/the-baby-at-the-stop.md)
+
+虹港市 / Rainbow Quay　｜　初到地球 · 家庭 / First landing, family
+
+七千多名居民在港口迎接返乡船。船长背着一只小坐兜，想找人问问儿子在哪个幼儿园。
+
+Seven thousand residents welcome the ferry. Carrying a toddler sling, its captain asks where to find her son’s preschool.
+
+### 282 · [故乡在地球 Ⅱ · 今天有二十八个我 / Earth Is Home II · Twenty-Eight of Me Today](../shelf/twenty-eight-lunches.md)
+
+虹港市 / Rainbow Quay　｜　插班第一天 · 校园喜剧 / New kid, school comedy
+
+外星小姑娘入学第一天，每交一个朋友就分裂一次。食堂只给了她一份午餐。
+
+On her first school day an alien girl divides each time she makes a friend. The cafeteria has one lunch for her.
+
+### 283 · [故乡在地球 Ⅲ · 冰柜里有军号 / Earth Is Home III · Bugle in the Freezer](../shelf/bugle-in-the-freezer.md)
+
+虹港市 / Rainbow Quay　｜　老兵 · 街区动作 / Veterans, street action
+
+街角卖冰淇淋的老伯听见第一声军号，当着排队的孩子们，一口吞掉了自己的摊子。
+
+The ice-cream man hears a bugle. In front of the waiting children he swallows his entire stand.
