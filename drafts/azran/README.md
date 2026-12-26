@@ -119,3 +119,7 @@ Lanky 23-year-old man with black curls, brick-red vest, carrying a rolled blue-s
 ---
 
 [地球历 242 年 · 假设未来 / Possible future · 242 · 她把太阳缝在了背面 / She Sewed the Sun on the Wrong Side](../shelf/solar-stitch.md)
+
+---
+
+[地方传说 / Local legend · 元年异闻 · 正午留一盏灯 / Year One · Leave a Lamp at Noon](../azran/year-one.md)

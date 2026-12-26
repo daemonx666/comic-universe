@@ -3232,3 +3232,11 @@ When the mine went to shifts the cook took orders from the stone. His hardest cu
 星川最早的一条机械鱼，毕生最大的梦想是学会爬树。
 
 The oldest mechanical fish anyone in Hoshikawa remembers wanted above all else to climb a tree.
+
+### 380 · [元年异闻 · 正午留一盏灯 / Year One · Leave a Lamp at Noon](../azran/year-one.md)
+
+阿兹兰市 / Azran　｜　沙漠传说 · 守井人 / Desert legend, well keeper
+
+阿兹兰最热的日子，老守井人偏要在井口点一盏灯。城里的人排队从他的灯上借一点黑。
+
+On the hottest day in Azran the old well keeper insists on lighting a lamp. People line up for a little of its darkness.

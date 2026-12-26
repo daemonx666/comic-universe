@@ -29,6 +29,25 @@ Each script runs 24 pages, totaling 240 pages and 872 panels. The Tidehaven scri
 
 The 242 column looks twenty-five years ahead. Each city’s future is an independent possibility.
 
+## 地球历元年 · Earth Year One
+
+十则传说可以独立阅读。地名用当代称呼，纪元起点与统一经过留白。旁边一栏是同一地点、年代较晚的另一段旧事。
+
+Ten independent legends under present-day city names. The origin of the calendar and the history of unification remain open. The last column visits the same places in later years.
+
+| 城市 / City | 元年传说 / Year One | 后来的旧事 / Later prequel |
+| --- | --- | --- |
+| 临潮市 / Tidehaven | [371 把水位刻在下面 / Carve It Underneath](../tidehaven/year-one.md) | [081 陀螺转了十六年 / Sixteen Years of Spin](../tidehaven/top.md) |
+| 岚谷市 / Langu | [372 七尺巷的地址 / An Address on Seven-Foot Lane](../langu/year-one.md) | [082 一楼有多高 / How High Is the Ground Floor](../langu/small-change.md) |
+| 双桥市 / Shuangqiao | [373 卖脸的人卖掉了自己 / The Mask Seller Sells Himself](../shuangqiao/year-one.md) | [083 笑的时候要露几颗牙 / How Many Teeth in a Smile](../shuangqiao/teeth.md) |
+| 格兰维尔市 / Granville | [374 一把钥匙的遗产 / The Estate of a Key](../granville/year-one.md) | [084 我只雇你修白纸 / I Only Hire You for Blank Paper](../granville/blank.md) |
+| 霓光市 / Neonfall | [375 广告位只租一滴雨 / One Raindrop of Advertising](../neonfall/year-one.md) | [085 在此停留三秒 / Hold for Three Seconds](../neonfall/sit.md) |
+| 诺斯维克市 / Northwick | [376 给一盏灯取名 / A Name for a Light](../northwick/year-one.md) | [086 雪里两只红袜子 / Red Socks in the Snow](../northwick/warm.md) |
+| 圣维拉市 / San Vela | [377 岛今天几岁 / How Old Is the Island Today?](../san-vela/year-one.md) | [087 一间朝海的房 / A Room Facing the Sea](../san-vela/landlord.md) |
+| 黑岩市 / Blackridge | [378 黑岩第一顿热饭 / The First Hot Supper](../blackridge/year-one.md) | [088 第一个下班的人 / The First One Off Shift](../blackridge/brass-tag.md) |
+| 星川市 / Hoshikawa | [379 不会过河的鱼 / A Fish That Couldn’t Cross the River](../hoshikawa/year-one.md) | [089 请把线送到河对岸 / Carry This Thread Across](../hoshikawa/line.md) |
+| 阿兹兰市 / Azran | [380 正午留一盏灯 / Leave a Lamp at Noon](../azran/year-one.md) | [090 别踩妈妈的裙边 / Don’t Step on Mama’s Hem](../azran/hem.md) |
+
 ## 回看细节 · Details to revisit
 
 ### 临潮市 / Tidehaven
