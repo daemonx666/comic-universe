@@ -41,7 +41,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **错误博士 · 最后一个普通人 / Dr. Error · The Last Ordinary Human**　[291](../tidehaven/ordinary-one.md) → [292](../tidehaven/ordinary-two.md) → [293](../tidehaven/ordinary-three.md) → [294](../tidehaven/ordinary-four.md) → [295](../tidehaven/ordinary-five.md) → [296](../tidehaven/ordinary-six.md) → [297](../tidehaven/ordinary-seven.md) → [298](../tidehaven/ordinary-eight.md) → [299](../tidehaven/ordinary-nine.md) → [300](../tidehaven/ordinary-ten.md)
 - **飞行学校 / The Flight School**　[311](../shelf/southbound-bus.md) → [312](../shelf/weigh-in-at-dusk.md) → [313](../shelf/the-test-pilot.md) → [314](../shelf/wash-the-window.md) → [315](../shelf/haircut-on-the-cliff.md) → [316](../shelf/kito-in-a-cloud.md) → [317](../shelf/stunt-double-school.md) → [318](../shelf/stand-on-the-ceiling.md) → [319](../shelf/the-north-wall.md) → [320](../shelf/thursday-service.md)
 - **雪线以下 / Below the Snow Line**　[331](../shelf/seven-in-the-snow.md) → [332](../shelf/claw-outside.md) → [333](../shelf/jam-in-the-glove.md) → [334](../shelf/salt-by-the-bed.md) → [335](../shelf/seventeen-nights.md) → [336](../shelf/hans-eight.md) → [337](../shelf/let-me-wear-you.md) → [338](../shelf/seventeen-straps.md) → [339](../shelf/turn-the-bear-around.md) → [340](../shelf/below-the-snow.md)
-- **铁雨 / Iron Rain**　[341](../shelf/the-twelfth-rail.md) → [342](../shelf/tear-it-up.md) → [343](../shelf/four-seconds-of-braking.md) → [344](../shelf/both-left-feet.md) → [345](../shelf/platform-twelve.md) → [346](../shelf/one-building-to-go.md)
+- **铁雨 / Iron Rain**　[341](../shelf/the-twelfth-rail.md) → [342](../shelf/tear-it-up.md) → [343](../shelf/four-seconds-of-braking.md) → [344](../shelf/both-left-feet.md) → [345](../shelf/platform-twelve.md) → [346](../shelf/one-building-to-go.md) → [347](../shelf/the-long-bone.md) → [348](../shelf/a-coupling-after-dark.md) → [349](../shelf/the-pilot-comes-free.md)
 
 <a id="vol-01"></a>
 
@@ -2950,3 +2950,27 @@ Car twelve comes down through the clouds and stops at the most inaccessible vaul
 脱轨者不要黄金，只要打包黄金的那栋楼。霍朔在这栋楼里发现了自己从未做出来的第十三号装甲。
 
 Derailer wants the wrapping, not the gold. Inside the moving building Sol finds the thirteenth suit he never built.
+
+### 347 · [铁雨 Ⅶ · 长骨 / Iron Rain VII · The Long Bone](../shelf/the-long-bone.md)
+
+铁栈市 / Ironreach　｜　旧日事故 · 合伙人 / Crash investigation, partners
+
+萨奇当年从事故里活着回来，左手腕里多了一根三十七公里长的骨头。
+
+Sacha walked away from the crash with an extra bone in his wrist. Thirty-seven kilometres long.
+
+### 348 · [铁雨 Ⅷ · 十二点换班 / Iron Rain VIII · Midnight Shift Change](../shelf/a-coupling-after-dark.md)
+
+铁栈市 / Ironreach　｜　空中撤离 · 改装 / Evacuation, retrofit
+
+新排的时刻表上写着，十五层高的博物馆在每站之间只有六秒钟能打开门。第一个下车的是一只狗。
+
+The schedule gives a fifteen-story museum six seconds to open its doors between stations. A dog gets off first.
+
+### 349 · [铁雨 Ⅸ · 驾驶员可以拆 / Iron Rain IX · Removable Pilot](../shelf/the-pilot-comes-free.md)
+
+铁栈市 / Ironreach　｜　轨道决斗 · 第二驾驶席 / Rail duel, second seat
+
+萨奇在午夜准时来取第一套甲。他要用霍朔的身体换掉自己的身体，让老朋友也当一回三十七公里长的铁轨。
+
+Sacha comes for suit one at midnight on the dot. Sol is to take his place. Time an old friend knew how thirty-seven kilometres of rail felt.

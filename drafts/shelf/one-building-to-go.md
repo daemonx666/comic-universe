@@ -121,3 +121,7 @@ He pointed down. “Including the really big one you’re standing on.”
 甲一剩余 10 片，两片留在闸门。甲十三不携带轨片，吸附在既有长轨上。旧图纸由三名合伙人分别绘制动力、制动与驾驶员部分。
 
 Ten sections on suit one. Two in the shutter. Suit thirteen clings to existing rail. Three founders drew the drive, brakes and pilot sections of the original plans.
+
+---
+
+[下一回 / Continue · 铁雨 Ⅶ · 长骨 / Iron Rain VII · The Long Bone](../shelf/the-long-bone.md)
