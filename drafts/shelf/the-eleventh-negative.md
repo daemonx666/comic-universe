@@ -109,3 +109,7 @@ In the first square a single word. YES.
 从脚下传来一声闷响。有人隔着两寸厚的树皮，在敲第二格。
 
 A thump underfoot. Through two inches of bark someone was knocking on square two.
+
+---
+
+[下一回 / Continue · 怪物家谱 Ⅶ · 八十二个答复 / A Family of Monsters VII · Eighty-Two Answers](../shelf/eighty-two-answers.md)

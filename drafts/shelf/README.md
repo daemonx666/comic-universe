@@ -31,7 +31,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **千人龙 / The Thousandfold Dragon**　[178](../shelf/last-scale.md) → [179](../shelf/dragon-zero.md) → [180](../shelf/dragon-dance.md)
 - **星期日大使 / The Sunday Ambassador**　[187](../shelf/foreign-post.md) → [188](../shelf/four-clocks.md) → [189](../shelf/missing-shadow.md) → [190](../shelf/home-post.md)
 - **败者专车 / A Ride for the Loser**　[211](../shelf/loser-fare.md) → [212](../shelf/fare-two.md) → [213](../shelf/home-bound.md)
-- **怪物家谱 / A Family of Monsters**　[221](../shelf/second-widow.md) → [222](../shelf/hollow-coat.md) → [223](../shelf/furnace-visiting-hour.md) → [224](../shelf/borrowed-pink.md) → [225](../shelf/stockyard-of-stags.md) → [226](../shelf/the-eleventh-negative.md)
+- **怪物家谱 / A Family of Monsters**　[221](../shelf/second-widow.md) → [222](../shelf/hollow-coat.md) → [223](../shelf/furnace-visiting-hour.md) → [224](../shelf/borrowed-pink.md) → [225](../shelf/stockyard-of-stags.md) → [226](../shelf/the-eleventh-negative.md) → [227](../shelf/eighty-two-answers.md) → [228](../shelf/the-last-sapling.md) → [229](../shelf/hold-still-goldrun.md)
 
 <a id="vol-01"></a>
 
@@ -1932,3 +1932,27 @@ There’s a timber yard under the platform. Inside each tree’s rings sits Gran
 一座车站正在被连根拔起，年轻的铁林却只肯花前两秒救人。
 
 An entire station is coming up by the roots. Young Ironwood only gives the rescue two seconds.
+
+### 227 · [怪物家谱 Ⅶ · 八十二个答复 / A Family of Monsters VII · Eighty-Two Answers](../shelf/eighty-two-answers.md)
+
+鎏河市 / Goldrun　｜　证词 · 密室营救 / Witness testimony, rescue
+
+喊一声爸爸，有人答应，有人骂人，有人想先见见律师。
+
+Call out Dad. Some answer, some swear, one wants a lawyer first.
+
+### 228 · [怪物家谱 Ⅷ · 老三，停锯 / A Family of Monsters VIII · Number Three, Cut It Out](../shelf/the-last-sapling.md)
+
+鎏河市 / Goldrun　｜　怪兽战 · 父女 / Monster fight, father and daughter
+
+伐木工把锯齿倒转，八十二棵铁树沿着他的骨头往上爬。
+
+A logger reverses the saw and eighty-two iron trees start climbing his bones.
+
+### 229 · [怪物家谱 Ⅸ · 全城看这里 / A Family of Monsters IX · Everybody Look This Way](../shelf/hold-still-goldrun.md)
+
+鎏河市 / Goldrun　｜　暗房技法 · 高架追逐 / Darkroom tricks, elevated chase
+
+最后一次快门必须同时拍下三十八个祖父，还要给一对新人留位置。
+
+One last exposure for thirty-eight grandfathers. Leave a little room for the bridal couple.
