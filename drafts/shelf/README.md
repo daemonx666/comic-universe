@@ -1160,3 +1160,27 @@ The sea is higher than the roofs. Graybay’s evacuation order sends everyone to
 阮照必须把一条比太阳系还大的死鲸拖离航道。她的绳子只剩下六米。
 
 Rona must tow a dead whale larger than the solar system out of the shipping lane. She’s got six meters of rope left.
+
+### 136 · [地球潜伏班期末试卷 / Final Examination in Earth Infiltration](../shelf/night-school-invasion.md)
+
+楔河市 / Wedgewater　｜　外星人 · 夜校讽刺喜剧 / Alien night school satire
+
+入侵地球最难的一门课，是当楼下那家面包店的合伙人。
+
+The toughest part of invading Earth is becoming a partner in the bakery downstairs.
+
+### 137 · [别动，等你爸爸入镜 / Hold Still Until Dad Gets Here](../shelf/hold-still.md)
+
+树港市 / Arbor Quay　｜　家庭录像 · 星际恐怖 / Home movies, cosmic horror
+
+一个家庭每年在同一棵树下拍全家福。出发七年的宇航员，在每一张照片里都离他们更近一点。
+
+A family poses under the same tree every year. In each photograph an astronaut seven years from home gets a little closer.
+
+### 138 · [整舰出售，买家自提 / Fleet for Sale, Collection Only](../shelf/salvage-yard.md)
+
+锡湾市 / Tin Bay　｜　太空废品站 · 一口价 / Orbital salvage, buy it now
+
+全副武装的入侵舰队被一位收废品的大爷买走了。舰长要求退货。
+
+A scrap dealer buys a fully armed invasion fleet. The admiral demands a refund.
