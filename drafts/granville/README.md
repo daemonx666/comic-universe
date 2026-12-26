@@ -123,3 +123,7 @@ Stocky 71-year-old man with rounded shoulders, white beard, faded blue dungarees
 ---
 
 [地方传说 / Local legend · 元年异闻 · 一把钥匙的遗产 / Year One · The Estate of a Key](../granville/year-one.md)
+
+---
+
+[格兰维尔第二案 / Granville II · 禁书修复室 01 · 请来认领您的遗物 / The Banned Book Bindery 01 · Please Collect Your Effects](../granville/bindery-01.md)

@@ -255,3 +255,7 @@ Full page. The whole backdrop rises to reveal seven seats and a little stage. Th
 | 1 | 散场了。节目单印错一处，小黛用铅笔改好。 | After the show Day corrects an error on the program in pencil. |
 | 2 | 特写，两行一样大的铅字。「月亮　小黛」「补纸匠　艾妲·贝尔」。 | Two lines in identical type. MOON • DAY. THE MENDER • ADA BELL. |
 | 3 | 第三行是小黛手写的。「第八位观众　也归她演。」 | A third in Day’s hand. EIGHTH AUDIENCE MEMBER • SHE PLAYS THAT TOO. |
+
+---
+
+[格兰维尔第二案 / Granville II · 禁书修复室 01 · 请来认领您的遗物 / The Banned Book Bindery 01 · Please Collect Your Effects](../granville/bindery-01.md)
