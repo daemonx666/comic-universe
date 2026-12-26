@@ -111,3 +111,7 @@ Constance had obtained the central site she’d applied for forty years ago. She
 Cora’s mother comes home with the brown bag. “Second item half price. I fought for this. What? Somebody thinks the new place is small?”
 
 Inside the clasp the mayor waits for her to turn on speakerphone.
+
+---
+
+[后续故事 / Return appearance · 请把市长从袋子里拿出来 / Please Remove the Mayor from Your Bag](../shelf/bag-check.md)

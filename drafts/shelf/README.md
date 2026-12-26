@@ -1313,3 +1313,27 @@ Junior finds her mother a job. Room and board included. Three hundred children w
 十岁的新馆主给自己安排了第一场比赛。她只要能让外公在台上抱她一下，就算赢。
 
 The ten-year-old gym owner sets the terms for her first bout. She wins if Grandpa gives her a hug in the ring.
+
+### 154 · [鹿从不还价 / A Stag Never Haggles](../shelf/velvet-exchange.md)
+
+杉火市 / Emberpine　｜　辐照变异 · 山林恐怖 / Irradiated wildlife, woodland horror
+
+山里有头会说人话的鹿，带着七副人类的嗓子下山。它想买一座电影院。
+
+A talking stag comes down the mountain with seven human voices in its antlers. It wants to buy a cinema.
+
+### 155 · [请把市长从袋子里拿出来 / Please Remove the Mayor from Your Bag](../shelf/bag-check.md)
+
+井湾市 / Wellbay　｜　空间异能 · 市政喜剧 / Impossible spaces, municipal comedy
+
+消防巡检员在手袋里救出一整座议政厅。一个月以后，她发现有人天天把它带去坐公交车。
+
+A fire inspector rescues the whole council chamber from a handbag. A month later someone is taking it to work by bus.
+
+### 156 · [第一位提问的人 / The First Question](../shelf/first-question.md)
+
+红砾市 / Redshale　｜　无能力反派 · 现场采访 / A powerless villain, live interview
+
+桥上有十九个人。英雄救了十九个。负责替他挑记者的女人又数了一遍，说他漏了一个。
+
+Nineteen people on the bridge. The hero saved nineteen. The woman choosing his first interviewer counts again and says he missed one.
