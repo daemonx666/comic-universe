@@ -91,3 +91,7 @@ Orbital salvage captain. Black gloves. A row of address plates from lost worlds 
 | 2 | 「小孩。她再走一步，就绕了朕完整的一圈。」 | “Child. One more step and she completes her circuit around me.” |
 | 3 | 银线绷紧。母亲和儿子各抓着同一只空袖子的一头。 | Thread taut. Mother and son at either end of the same empty sleeve. |
 | 4 | 诺奇说了一句艾未冬没想到的话。「圈圈，我能先订两年的报纸吗？」 | Noki says something Winter never expected. “Loops, can I get a two-year newspaper subscription first?” |
+
+---
+
+[下一回 / Continue · 小小的宇宙 10 · 晚报送到家 / Pocket Universes 10 · The Evening Paper Arrives](../shelf/paper-at-the-door.md)
