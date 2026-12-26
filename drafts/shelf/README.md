@@ -29,6 +29,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **压舱石 · 松浦离地 / Ballast · Pinewater Rises**　[171](../shelf/first-meter.md) → [172](../shelf/sky-pool.md) → [173](../shelf/thief-below.md) → [174](../shelf/last-centimeter.md)
 - **错误博士 · 退货之夜 / Dr. Error · Many Happy Returns**　[175](../shelf/return-slip.md) → [176](../shelf/empty-drawer.md) → [177](../shelf/receipt-end.md)
 - **千人龙 / The Thousandfold Dragon**　[178](../shelf/last-scale.md) → [179](../shelf/dragon-zero.md) → [180](../shelf/dragon-dance.md)
+- **星期日大使 / The Sunday Ambassador**　[187](../shelf/foreign-post.md) → [188](../shelf/four-clocks.md)
 
 <a id="vol-01"></a>
 
@@ -1593,3 +1594,19 @@ Ten years in love. One letter between them. On the day of their divorce they agr
 第九次坠海以前，装甲里最便宜的一块零件把它的遗产分给了七位驾驶员。
 
 Before its ninth crash into the sea, the cheapest part of a flight suit divides its estate among seven pilots.
+
+### 187 · [星期日大使 Ⅰ · 您的国家在哪儿 / The Sunday Ambassador I · Where Is Your Country?](../shelf/foreign-post.md)
+
+葵钟市 / Sunclock　｜　外交旧物 · 求救信 / Diplomatic relics, distress mail
+
+地球只有一个国家。每周日，杜成安有四十分钟的时间，假装自己身在国外。
+
+Earth has one country. Every Sunday Anton has forty minutes to pretend he’s abroad.
+
+### 188 · [星期日大使 Ⅱ · 四只表的司长 / The Sunday Ambassador II · The Man With Four Watches](../shelf/four-clocks.md)
+
+葵钟市 / Sunclock　｜　倒计时 · 市民外交 / Four clocks, a civilian envoy
+
+一位司长带着四块表来修伞。四块走得都准，最快那一块却已经走到了六十八年后。
+
+A director brings four watches to an umbrella mender. All keep perfect time. The fastest is sixty-eight years ahead.
