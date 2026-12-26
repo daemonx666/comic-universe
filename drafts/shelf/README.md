@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40) · [寂静之城 · 逐格版 / City of Silence · Panel script](#vol-41)
 
 ## 连载顺序 / Reading order
 
@@ -49,6 +49,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **请牵好您的星球 / Keep Your Planet on a Lead**　[367](../shelf/on-a-lead.md) → [368](../shelf/home-planet-guru.md)
 - **猎手的心脏 / The Hunter’s Heart**　[369](../shelf/the-second-pulse.md) → [370](../shelf/the-heart-runs.md)
 - **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md) → [394](../shelf/white-gloves.md) → [395](../shelf/west-pit.md) → [396](../shelf/pencil-on-the-door.md) → [397](../shelf/the-forty-per-cent.md) → [398](../shelf/my-name-is-ruri.md) → [399](../shelf/red-parasol-two.md) → [400](../shelf/ordinary-meal.md)
+- **寂静之城 · 逐格版 / City of Silence · Panel Script**　[401](../tidehaven/silence-01.md) → [402](../tidehaven/silence-02.md) → [403](../tidehaven/silence-03.md)
 
 <a id="vol-01"></a>
 
@@ -3409,3 +3410,31 @@ Eight seconds until the stage lands. Windbreak lifts his hand to remind Ruri to 
 救援结束以后，关北在门上画了最后一个圈。他还记得父亲，也记得罗蕊。谁都想不出来，这次丢的是哪件事。
 
 After the rescue Ben draws a last circle on the door. He remembers Dad. He remembers Ruri. Nobody can figure out what’s gone.
+
+<a id="vol-41"></a>
+
+## 41　寂静之城 · 逐格版 / City of Silence · Panel script
+
+### 401 · [寂静之城 · 逐格版 01 · 负三分钟 / City of Silence · Panel Script 01 · Minus Three Minutes](../tidehaven/silence-01.md)
+
+临潮市 / Tidehaven　｜　第一案逐格稿 / Case one script · P01–06 · 29 格 / 29 panels
+
+早班车开进临潮之前，一床被子已经从邻居家洗到了陈一舟头上。
+
+Before the first train is through Tidehaven a neighbor’s quilt has already finished its wash on Evan’s head.
+
+### 402 · [寂静之城 · 逐格版 02 · 十五分钟没有汽笛 / City of Silence · Panel Script 02 · Fifteen Minutes Without a Horn](../tidehaven/silence-02.md)
+
+临潮市 / Tidehaven　｜　第一案逐格稿 / Case one script · P07–12 · 30 格 / 30 panels
+
+第七码头上，一只摔碎的玻璃杯让唐汐明白，一整班人已经听不见彼此。
+
+A glass breaks on Pier Seven. Nora realizes an entire shift can’t hear one another.
+
+### 403 · [寂静之城 · 逐格版 03 · 蓝格信纸 / City of Silence · Panel Script 03 · Blue Graph Paper](../tidehaven/silence-03.md)
+
+临潮市 / Tidehaven　｜　第一案逐格稿 / Case one script · P13–17 · 27 格 / 27 panels
+
+唐汐有一张能省去半天调查的照片。带它来之前，她先把合照上自己的脸遮住了。
+
+Nora has a photograph that could save them half a day of legwork. Before she brings it in she covers her own face.

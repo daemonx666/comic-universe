@@ -145,3 +145,7 @@ Very tall slim 46-year-old man, slick silver hair visible above smooth white mou
 ---
 
 [地方传说 / Local legend · 元年异闻 · 把水位刻在下面 / Year One · Carve It Underneath](../tidehaven/year-one.md)
+
+---
+
+[逐格版 / Panel script · 寂静之城 · 逐格版 01 · 负三分钟 / City of Silence · Panel Script 01 · Minus Three Minutes](../tidehaven/silence-01.md)
