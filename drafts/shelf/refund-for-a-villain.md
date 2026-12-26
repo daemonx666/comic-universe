@@ -97,3 +97,7 @@ Thirty-two. Can block anything coming at someone from the front. Nine pockets in
 | 2 | 马文「一个走正门，一个走侧门？」 | Marvin. “One front, one side?” |
 | 3 | 两扇门后面是同一条窄走廊。两个人肩并肩挤着走。 | Doors meet in a narrow hall. They squeeze along shoulder to shoulder. |
 | 4 | 龙「第一任主任以前开婚姻介绍所。」 | Dragon. “Our first director ran a dating agency.” |
+
+---
+
+[下一组 / Continue · 会计部有条龙 04 · 本楼请勿踩踏 / A Dragon in Accounts 04 · Please Keep Off This Building](../shelf/big-broom.md)

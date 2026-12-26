@@ -42,7 +42,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **飞行学校 / The Flight School**　[311](../shelf/southbound-bus.md) → [312](../shelf/weigh-in-at-dusk.md) → [313](../shelf/the-test-pilot.md) → [314](../shelf/wash-the-window.md) → [315](../shelf/haircut-on-the-cliff.md) → [316](../shelf/kito-in-a-cloud.md) → [317](../shelf/stunt-double-school.md) → [318](../shelf/stand-on-the-ceiling.md) → [319](../shelf/the-north-wall.md) → [320](../shelf/thursday-service.md)
 - **雪线以下 / Below the Snow Line**　[331](../shelf/seven-in-the-snow.md) → [332](../shelf/claw-outside.md) → [333](../shelf/jam-in-the-glove.md) → [334](../shelf/salt-by-the-bed.md) → [335](../shelf/seventeen-nights.md) → [336](../shelf/hans-eight.md) → [337](../shelf/let-me-wear-you.md) → [338](../shelf/seventeen-straps.md) → [339](../shelf/turn-the-bear-around.md) → [340](../shelf/below-the-snow.md)
 - **铁雨 / Iron Rain**　[341](../shelf/the-twelfth-rail.md) → [342](../shelf/tear-it-up.md) → [343](../shelf/four-seconds-of-braking.md) → [344](../shelf/both-left-feet.md) → [345](../shelf/platform-twelve.md) → [346](../shelf/one-building-to-go.md) → [347](../shelf/the-long-bone.md) → [348](../shelf/a-coupling-after-dark.md) → [349](../shelf/the-pilot-comes-free.md) → [350](../shelf/change-of-driver.md)
-- **会计部有条龙 / A Dragon in Accounts**　[351](../shelf/count-the-scales.md) → [352](../shelf/cape-ten.md) → [353](../shelf/refund-for-a-villain.md)
+- **会计部有条龙 / A Dragon in Accounts**　[351](../shelf/count-the-scales.md) → [352](../shelf/cape-ten.md) → [353](../shelf/refund-for-a-villain.md) → [354](../shelf/big-broom.md) → [355](../shelf/audit-dragon.md) → [356](../shelf/three-missing-capes.md)
 
 <a id="vol-01"></a>
 
@@ -3011,3 +3011,27 @@ Nine receipts, ten claims. Stand-Up Guy insists number ten once stopped a catast
 一名反派来报销被打坏的眼镜。会计部终于知道为什么互助社会有两扇大门。
 
 A villain claims for broken glasses. Accounts learns why the mutual has two front doors.
+
+### 354 · [会计部有条龙 04 · 本楼请勿踩踏 / A Dragon in Accounts 04 · Please Keep Off This Building](../shelf/big-broom.md)
+
+千橡市 / Oakwick　｜　四格 × 6 / 6 four-panel strips
+
+退休巨兽来应聘保洁员。他把简历从十二楼递了进来，地址栏填着「本楼对面」。
+
+A retired kaiju passes his résumé through a twelfth-floor window. Address. Opposite this building.
+
+### 355 · [会计部有条龙 05 · 龙会计的体检报告 / A Dragon in Accounts 05 · The Dragon’s Checkup](../shelf/audit-dragon.md)
+
+千橡市 / Oakwick　｜　四格 × 6 / 6 four-panel strips
+
+年度体检，医生说龙会计严重缺铁。主任说请您再看一眼，财务部今年买了三吨订书钉。
+
+Annual checkup. The doctor says Penny’s short of iron. The boss insists they bought three tonnes of staples this year.
+
+### 356 · [会计部有条龙 06 · 失物招领请上天台 / A Dragon in Accounts 06 · Roof-Level Lost and Found](../shelf/three-missing-capes.md)
+
+千橡市 / Oakwick　｜　四格 × 6 / 6 four-panel strips
+
+昨晚有三件披风同时走失。找到第一件时，它已经在天台上搭了个窝。
+
+Three capes went missing overnight. By the time the first was found it had built a nest on the roof.
