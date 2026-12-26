@@ -287,3 +287,27 @@ Erase a sea from homework and a whale appears in the tub. Thirty-seven travel es
 它只往左转。上车的人都能活，后座却总有一个人不知道自己活下来了。
 
 It only turns left. Everyone aboard survives. Someone in the back never finds out.
+
+### 034 · [越位线 / Offside](../shelf/offside.md)
+
+青草港市 / Greenport　｜　异常运动器材 · 港区追逐 / Anomalous sports gear, chase
+
+一截粉线让大街变成球场。传到前方的钱会被判越位，抢钱的人也是。
+
+A chalk line turns streets into a pitch. Cash passed forward can be offside. So can a thief.
+
+### 035 · [两把银匙的决斗 / A Duel With Two Spoons](../shelf/spoon.md)
+
+铁梨市 / Ironpear　｜　餐具异常 · 奇幻决斗 / Tableware anomaly, fantasy duel
+
+两名剑客必须在一碗汤凉掉之前，替对方赢得这场决斗。
+
+Two fencers must each win a duel for the other before a bowl of soup goes cold.
+
+### 036 · [最后一把伞 / One Umbrella Left](../shelf/heist.md)
+
+烟井市 / Fluewell　｜　异常随身物 · 劫案 / Pocket anomaly, caper
+
+一名银行大盗选择自首，请求警察把他送回雨里。
+
+A bank robber turns himself in and asks the police to send him back into the rain.
