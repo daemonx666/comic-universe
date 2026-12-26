@@ -1762,3 +1762,27 @@ Northgate’s mayor dies three times in one murder case. On the fourth attempt s
 保安老崔被辞退了。他按时来上夜班，却在监控里连续缺勤四年。
 
 The night guard never missed a shift. Four years of surveillance footage say he never showed up at all.
+
+### 207 · [地鼓 · 带我去地球的外面 / Groundbeat · Take Me Outside the Earth](../shelf/tunnel-drum.md)
+
+垒石市 / Cairnwell　｜　地底英雄 · 纵向追逐 / Underworld hero, a vertical chase
+
+一位地底向导专门带游客去看地表。他从来不让游客看第三颗星。
+
+An underground guide takes tourists up to the surface. Never lets anybody see a third star.
+
+### 208 · [长膊星 · 这只手先不救人 / Atlas Palm · Keep One Hand Free](../shelf/atlas-steps.md)
+
+棕屿市 / Palm Key　｜　超人系 · 手语动作 / Superhuman action in sign language
+
+她能把两只手分别伸到海峡两岸。第一次连两只手都用上去救人时，她才想起忘了告诉大家该跑到哪儿。
+
+She can put one hand on each side of the strait. The first time she uses both in a rescue she realizes she hasn’t told anybody where to run.
+
+### 209 · [四足救援站 · 值夜的有八条腿 / Four-Paw Rescue · Eight Legs on Duty](../shelf/rescue-four.md)
+
+跳石市 / Skippingstone　｜　动物小队 · 山地冒险 / Animal team, mountain adventure
+
+救援站的最后一个人类员工退休了。站里的狗接了第一个报警电话，一小时后带回来一座出事的山。
+
+The last human at the rescue station retires. A dog takes the first call. One hour later the team brings back a mountain in distress.
