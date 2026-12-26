@@ -117,3 +117,7 @@ Billie followed her wife into the observatory. “On the seventh you move the wh
 「他们可以来买镜子。」埃拉说。
 
 “They can buy mirrors,” Ella said.
+
+---
+
+[下一回 / Continue · 第七次黎明 Ⅳ · 第二天 · 值夜生 / The Seventh Dawn IV · Day Two · Night Monitor](../shelf/keep-one-eye-open.md)

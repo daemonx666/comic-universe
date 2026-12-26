@@ -33,7 +33,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **败者专车 / A Ride for the Loser**　[211](../shelf/loser-fare.md) → [212](../shelf/fare-two.md) → [213](../shelf/home-bound.md)
 - **怪物家谱 / A Family of Monsters**　[221](../shelf/second-widow.md) → [222](../shelf/hollow-coat.md) → [223](../shelf/furnace-visiting-hour.md) → [224](../shelf/borrowed-pink.md) → [225](../shelf/stockyard-of-stags.md) → [226](../shelf/the-eleventh-negative.md) → [227](../shelf/eighty-two-answers.md) → [228](../shelf/the-last-sapling.md) → [229](../shelf/hold-still-goldrun.md) → [230](../shelf/forty-granddads.md)
 - **纸甲兵 / Paper Paladin**　[234](../shelf/keep-this-side-up.md) → [235](../shelf/rain-on-floor-nine.md) → [236](../shelf/fragile-address.md) → [237](../shelf/deliver-in-person.md)
-- **第七次黎明 / The Seventh Dawn**　[241](../shelf/two-sets-of-vows.md) → [242](../shelf/two-bad-starts.md) → [243](../shelf/one-seven-blue.md)
+- **第七次黎明 / The Seventh Dawn**　[241](../shelf/two-sets-of-vows.md) → [242](../shelf/two-bad-starts.md) → [243](../shelf/one-seven-blue.md) → [244](../shelf/keep-one-eye-open.md) → [245](../shelf/a-medal-for-a-tree.md) → [246](../shelf/wrong-side-of-the-bed.md)
 
 <a id="vol-01"></a>
 
@@ -2078,3 +2078,27 @@ Jova meets his double and wants to know one thing. Has he ever won a race down t
 午岛上空少了一块天。住在那底下的人起初只觉得今天的鸽子飞得特别快。
 
 A piece of sky goes missing. Under it, the first thing people notice is how fast the pigeons fly.
+
+### 244 · [第七次黎明 Ⅳ · 第二天 · 值夜生 / The Seventh Dawn IV · Day Two · Night Monitor](../shelf/keep-one-eye-open.md)
+
+午岛市 / Meridian Isle　｜　校园异能 · 梦境惊险 / School mystery, dangerous dreams
+
+罗拉上课睡着了。她梦见一艘真船，船长正在她的课桌里呼救。
+
+Lola falls asleep in class. There’s a real ship in her dream and a captain calling for help from her desk.
+
+### 245 · [第七次黎明 Ⅴ · 第三天 · 给树颁奖 / The Seventh Dawn V · Day Three · A Medal for a Tree](../shelf/a-medal-for-a-tree.md)
+
+午岛市 / Meridian Isle　｜　地下竞赛 · 超人对决 / Race below, superhuman duel
+
+乔瓦追到海下，想把瓦乔的奖牌从树上摘走。那棵树长在托天人的脊背上。
+
+Jova goes below to take Vajo’s medal off a tree. The tree grows on Skybearer’s back.
+
+### 246 · [第七次黎明 Ⅵ · 第四天 · 睡错了边 / The Seventh Dawn VI · Day Four · The Wrong Side of the Bed](../shelf/wrong-side-of-the-bed.md)
+
+午岛市 / Meridian Isle　｜　双人戏 · 婚后第四夜 / Two-hander, fourth night of marriage
+
+比莉让妻子把一整片天搬到床脚。她要给埃拉看看，自己已经多久没睡过一个好觉。
+
+Billie asks her wife to put a whole sky at the foot of the bed. She wants Ella to see how long it’s been since she slept.
