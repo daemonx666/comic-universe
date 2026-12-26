@@ -335,3 +335,11 @@ A couple about to divorce receives scathing reviews of their honeymoon. Their lu
 地图上两区的边界每年移动一厘米。居民对此毫无意见，直到今年多出了一支军队。
 
 A district boundary drifts a centimeter each year. Nobody objects until an army appears in the gap.
+
+### 040 · [石头禁止单独过夜 / Never Leave a Stone Alone](../shelf/cairn.md)
+
+霜橡市 / Frostoak　｜　异常自然物 · 荒野恐怖 / Wilderness horror
+
+救援队每次打包都多出一枚石头，队伍里却开始少一个人。
+
+Each time the rescue team packs there’s one extra stone. Then a person goes missing.
