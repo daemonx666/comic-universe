@@ -111,3 +111,7 @@ Lanky 23-year-old man with black curls, brick-red vest, carrying a rolled blue-s
 50 岁，修剪整齐的黑须，象牙白长衣，金边披肩，持收拢的白色长伞。靠独占阴凉路收费，试图用一家人的通行证换织工收针。
 
 50-year-old man with a groomed black beard, ivory tunic, gold-edged mantle, holding a long folded white parasol. The shade merchant offers family passes if the weaver puts her needle away.
+
+---
+
+[24 页逐格脚本 / 24-page panel script · 一城之影 / A City’s Shadow](../azran/city-shadow.md)

@@ -119,3 +119,7 @@ Balding 55-year-old man with thick brows, coal-black overcoat, gold watch chain,
 42 岁，细金属眼镜，褐色马甲，白衬衣，手提一串空挂牌钩。登记员帮费恩撤掉名牌。救援结束，她得亲手把每个名字挂回去。
 
 42-year-old woman, thin metal glasses, brown waistcoat over white shirt, carrying a ring of empty tag hooks. The registrar takes down the tags for Fenn and must restore every name after the rescue.
+
+---
+
+[24 页逐格脚本 / 24-page panel script · 第十三次交班 / The Thirteenth Shift](../blackridge/thirteen.md)

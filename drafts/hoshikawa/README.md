@@ -103,3 +103,7 @@ Below the podium the two women swap parts. The fox learns to dance.
 54 岁，棱角分明，银鬓，深黑立领礼服，胸挂金牌，双手背后。厂主要用第十一次胜利换独家合同，却从没让女儿站到领奖台上。
 
 54-year-old angular man, silver temples, formal black high-collar jacket, gold medal at chest, hands behind back. The factory owner wants an exclusive deal for his eleventh win. He has never shared the podium with his daughter.
+
+---
+
+[24 页逐格脚本 / 24-page panel script · 请替我输一次 / Lose One for Me](../hoshikawa/lose-one.md)

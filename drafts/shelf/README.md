@@ -1261,3 +1261,27 @@ Sigrid can name a door by the sound of wind under it. For six years the letters 
 新娘想从海底拍一张全家福。取景框里有个没受邀的客人，它一翻身，整座旅馆都得跟着转。
 
 The bride wants a family portrait from below the sea. One uninvited guest in the frame can roll the whole hotel over.
+
+### 148 · [第十三次交班 / The Thirteenth Shift](../blackridge/thirteen.md)
+
+黑岩市 / Blackridge　｜　24 页漫画脚本 / 24-page comic script
+
+封矿典礼上，整面墙的下井牌都翻成金色。一个女孩问，能不能把她妈妈也算进去。
+
+Every tag on the wall shows gold at the mine closing ceremony. A girl asks whether they’ve counted her mother.
+
+### 149 · [请替我输一次 / Lose One for Me](../hoshikawa/lose-one.md)
+
+星川市 / Hoshikawa　｜　24 页漫画脚本 / 24-page comic script
+
+十年不败的机械狐趁夜来找决赛对手。它带来了设计师的亲笔信，信里只有六个字。
+
+An undefeated clockwork fox visits its rival the night before the final. Its designer has written a letter of just four words.
+
+### 150 · [一城之影 / A City’s Shadow](../azran/city-shadow.md)
+
+阿兹兰市 / Azran　｜　24 页漫画脚本 / 24-page comic script
+
+水井还免费。买一张走到井边的票，却要花掉一家人三天的饭钱。
+
+Water is still free. A ticket to walk to the well costs three days of meals.
