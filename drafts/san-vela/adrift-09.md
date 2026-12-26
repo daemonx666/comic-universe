@@ -93,3 +93,7 @@ All six lines clear before the whale rises. On land the suit is unwieldy and In�
 | 3 | 黄铜大壳倒向一边，布鲁诺从里面滚出来，恰好落在萨嘉尾巴旁。这次他先把尾巴从甲壳下面拨了出去。 | The brass carapace tips. Bruno rolls out right beside Saja’s tail. First thing he does is push the tail clear of the armour. |
 | 4 | 近旁，万寿菊号的遮阳板已经放平，正好搭过一截白墙。奥斯卡费尽力气把自己八岁那年睡过的床推到出口。「这位先生，您叫的下铺。」 | Marigold alongside. Sun visor lowered onto the white wall. Óscar wrestles his childhood bed to the opening. “Your lower berth, sir.” |
 | 5 | 萨嘉把布鲁诺往床面上一丢。「叫海巡。账等他能走了再结。」 | Saja dumps Bruno on the bed. “Call the harbour patrol. We’ll settle when he can walk.” |
+
+---
+
+[下一回 / Continue · 漂流旅店 10 · 请留在酒店 / Hotel Adrift 10 · Please Leave in Room](../san-vela/adrift-10.md)

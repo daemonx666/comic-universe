@@ -55,7 +55,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **禁书修复室 / The Banned Book Bindery**　[431](../granville/bindery-01.md) → [432](../granville/bindery-02.md) → [433](../granville/bindery-03.md) → [434](../granville/bindery-04.md) → [435](../granville/bindery-05.md) → [436](../granville/bindery-06.md) → [437](../granville/bindery-07.md) → [438](../granville/bindery-08.md) → [439](../granville/bindery-09.md) → [440](../granville/bindery-10.md)
 - **夜间重播 / Late Repeat**　[441](../neonfall/repeat-01.md) → [442](../neonfall/repeat-02.md) → [443](../neonfall/repeat-03.md) → [444](../neonfall/repeat-04.md) → [445](../neonfall/repeat-05.md) → [446](../neonfall/repeat-06.md) → [447](../neonfall/repeat-07.md) → [448](../neonfall/repeat-08.md) → [449](../neonfall/repeat-09.md) → [450](../neonfall/repeat-10.md)
 - **冬日来电 / Winter Call**　[451](../northwick/winter-01.md) → [452](../northwick/winter-02.md) → [453](../northwick/winter-03.md) → [454](../northwick/winter-04.md) → [455](../northwick/winter-05.md) → [456](../northwick/winter-06.md) → [457](../northwick/winter-07.md) → [458](../northwick/winter-08.md) → [459](../northwick/winter-09.md) → [460](../northwick/winter-10.md)
-- **漂流旅店 / Hotel Adrift**　[461](../san-vela/adrift-01.md) → [462](../san-vela/adrift-02.md) → [463](../san-vela/adrift-03.md) → [464](../san-vela/adrift-04.md) → [465](../san-vela/adrift-05.md) → [466](../san-vela/adrift-06.md) → [467](../san-vela/adrift-07.md) → [468](../san-vela/adrift-08.md) → [469](../san-vela/adrift-09.md)
+- **漂流旅店 / Hotel Adrift**　[461](../san-vela/adrift-01.md) → [462](../san-vela/adrift-02.md) → [463](../san-vela/adrift-03.md) → [464](../san-vela/adrift-04.md) → [465](../san-vela/adrift-05.md) → [466](../san-vela/adrift-06.md) → [467](../san-vela/adrift-07.md) → [468](../san-vela/adrift-08.md) → [469](../san-vela/adrift-09.md) → [470](../san-vela/adrift-10.md)
 
 <a id="vol-01"></a>
 
@@ -3996,3 +3996,11 @@ When the sheets hit the water Óscar remembers the one job aboard he’s actuall
 布鲁诺的打捞甲在海里能抬起一艘沉船。它最大的毛病，在于窗底下的客人随时可以让这里变成陆地。
 
 Bruno’s suit can lift a wreck in water. Trouble is, the guest beneath the window can turn the place into dry land at will.
+
+### 470 · [漂流旅店 10 · 请留在酒店 / Hotel Adrift 10 · Please Leave in Room](../san-vela/adrift-10.md)
+
+圣维拉市 / San Vela　｜　圣维拉第二案 · 海上动作喜剧 / San Vela II, a comedy on the high seas · P37–40 · 22 格 / 22 panels
+
+夜班合影拍到一半，船长突然发现，自己背后有个赖着不肯退房的客人。
+
+Halfway through the night crew portrait the captain discovers a guest behind her who absolutely refuses to check out.
