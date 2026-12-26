@@ -33,7 +33,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **败者专车 / A Ride for the Loser**　[211](../shelf/loser-fare.md) → [212](../shelf/fare-two.md) → [213](../shelf/home-bound.md)
 - **怪物家谱 / A Family of Monsters**　[221](../shelf/second-widow.md) → [222](../shelf/hollow-coat.md) → [223](../shelf/furnace-visiting-hour.md) → [224](../shelf/borrowed-pink.md) → [225](../shelf/stockyard-of-stags.md) → [226](../shelf/the-eleventh-negative.md) → [227](../shelf/eighty-two-answers.md) → [228](../shelf/the-last-sapling.md) → [229](../shelf/hold-still-goldrun.md) → [230](../shelf/forty-granddads.md)
 - **纸甲兵 / Paper Paladin**　[234](../shelf/keep-this-side-up.md) → [235](../shelf/rain-on-floor-nine.md) → [236](../shelf/fragile-address.md) → [237](../shelf/deliver-in-person.md)
-- **第七次黎明 / The Seventh Dawn**　[241](../shelf/two-sets-of-vows.md) → [242](../shelf/two-bad-starts.md) → [243](../shelf/one-seven-blue.md) → [244](../shelf/keep-one-eye-open.md) → [245](../shelf/a-medal-for-a-tree.md) → [246](../shelf/wrong-side-of-the-bed.md)
+- **第七次黎明 / The Seventh Dawn**　[241](../shelf/two-sets-of-vows.md) → [242](../shelf/two-bad-starts.md) → [243](../shelf/one-seven-blue.md) → [244](../shelf/keep-one-eye-open.md) → [245](../shelf/a-medal-for-a-tree.md) → [246](../shelf/wrong-side-of-the-bed.md) → [247](../shelf/house-on-my-roof.md) → [248](../shelf/warm-the-lamps.md) → [249](../shelf/nobody-finished.md)
 
 <a id="vol-01"></a>
 
@@ -2102,3 +2102,27 @@ Jova goes below to take Vajo’s medal off a tree. The tree grows on Skybearer�
 比莉让妻子把一整片天搬到床脚。她要给埃拉看看，自己已经多久没睡过一个好觉。
 
 Billie asks her wife to put a whole sky at the foot of the bed. She wants Ella to see how long it’s been since she slept.
+
+### 247 · [第七次黎明 Ⅶ · 第五天 · 我家屋顶有人住 / The Seventh Dawn VII · Day Five · Someone Lives on My Roof](../shelf/house-on-my-roof.md)
+
+午岛市 / Meridian Isle　｜　城市翻转 · 超人灾难 / Inverted city, superhuman disaster
+
+午岛市民第一次见到自己的楼上邻居。两家都住一楼，都坚持对方踩坏了自家的天花板。
+
+Meridian finally meets the upstairs neighbors. Both households live on the ground floor. Both accuse the other of ruining the ceiling.
+
+### 248 · [第七次黎明 Ⅷ · 第六天 · 火炬手，预备 / The Seventh Dawn VIII · Day Six · Runners, On Your Marks](../shelf/warm-the-lamps.md)
+
+午岛市 / Meridian Isle　｜　接力战术 · 两城抢险 / Relay tactics, twin-city rescue
+
+接力赛缺了两名选手。一个只有左腿，另一个只剩右腿。两人合穿一条裤子来报到。
+
+Two runners missing. One has only a left leg, one only a right. They turn up together in a single pair of trousers.
+
+### 249 · [第七次黎明 Ⅸ · 第七天 · 无人完赛 / The Seventh Dawn IX · Day Seven · No Finishers](../shelf/nobody-finished.md)
+
+午岛市 / Meridian Isle　｜　海上决战 · 全城接力 / Sea battle, citywide relay
+
+起点有一万一千四百人。终点只有两把椅子，和一位打着瞌睡的新娘。
+
+Eleven thousand four hundred at the start. Two chairs at the finish and a bride falling asleep.

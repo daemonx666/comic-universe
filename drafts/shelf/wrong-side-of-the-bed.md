@@ -125,3 +125,7 @@ Behind her a lemon tree is rising.
 天空还没挪完。托天人已经开始搬家了。
 
 Not all the sky has moved. Skybearer has started moving house.
+
+---
+
+[下一回 / Continue · 第七次黎明 Ⅶ · 第五天 · 我家屋顶有人住 / The Seventh Dawn VII · Day Five · Someone Lives on My Roof](../shelf/house-on-my-roof.md)
