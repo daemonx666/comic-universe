@@ -3268,3 +3268,27 @@ An archives applicant gets a blank page to copy. She transcribes the seven peopl
 失业保镖给自己做了一身能挤进儿童座椅的机甲。第一位雇主只有六岁，要求他不要在同学面前叫自己老板。
 
 An unemployed bodyguard builds armor that folds into a child seat. His first client is six. Please don’t call her Boss in front of her class.
+
+### 384 · [白噪 · 会醒的闹钟 / Hiss · An Alarm Clock That Wakes Up](../shelf/alarm-clock-trainee.md)
+
+白砂市 / Chalkbank　｜　异常研究 · 睡眠悬疑 / Anomalous research, sleep mystery
+
+研究所招一个值班员，要求入睡快、鼾声大。面试当天，二十七位研究员坐在床边紧张地等他打出第一声呼噜。
+
+A watchman wanted. Must fall asleep quickly and snore loudly. Twenty-seven scientists sit by the bed, waiting for his first snore.
+
+### 385 · [替人挨骂的部长 / The Minister Who Takes the Blame](../shelf/the-absent-chairman.md)
+
+朗山城 / Mount Clarion　｜　高级官员 · 异星翻译 / Cabinet official, alien interpreter
+
+地球议会招一位去太空挨骂的人。其他应聘者都带了翻译机，他带了十六颗不同颜色的纽扣。
+
+Earth’s assembly needs a man to be insulted in space. Other candidates bring translators. He brings sixteen buttons of different colors.
+
+### 386 · [十厘米的暴雪 / Ten Centimetres of Blizzard](../shelf/a-seat-for-snow.md)
+
+栗原市 / Chestnut Field　｜　学生变异 · 运动竞技 / Student mutant, athletics
+
+十八岁的短跑选手被取消所有室外比赛资格。气象台给她打来电话，问愿不愿意跑一场马拉松。
+
+A sprinter banned from outdoor meets gets a call from the weather service. Interested in a marathon?
