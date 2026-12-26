@@ -193,3 +193,7 @@ Noa pulls out the other chair.
 The west bridge finally sees two entirely different faces. There’s a thermos under the table.
 
 “Lu, have some while it’s hot.”
+
+---
+
+[双桥第二案 / Shuangqiao II · 第三张脸 01 · 两张夜票 / A Third Face 01 · Two Night Tickets](../shuangqiao/third-01.md)

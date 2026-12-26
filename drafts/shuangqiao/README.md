@@ -131,3 +131,7 @@ Tall 36-year-old with long black braid, scarlet shawl and ring of brass keys on 
 ---
 
 [地方传说 / Local legend · 元年异闻 · 卖脸的人卖掉了自己 / Year One · The Mask Seller Sells Himself](../shuangqiao/year-one.md)
+
+---
+
+[双桥第二案 / Shuangqiao II · 第三张脸 01 · 两张夜票 / A Third Face 01 · Two Night Tickets](../shuangqiao/third-01.md)

@@ -257,3 +257,7 @@ Full vertical panel. Lucía on the screen lifts her veil to the lens. The real L
 | 2 | 诺亚从画框后面探出头。「今天我能坐在这儿吗？」 | Noa peers around the frame. “Can I sit here today?” |
 | 3 | 「行。不过这张你买不走。」 | “Sure. But you can’t have this one.” |
 | 4 | 桥风把画翻过来。背面两行手写字。NO SE VENDE. NOT FOR SALE. | Wind flips the frame. Two handwritten lines on the back. NO SE VENDE. NOT FOR SALE. |
+
+---
+
+[双桥第二案 / Shuangqiao II · 第三张脸 01 · 两张夜票 / A Third Face 01 · Two Night Tickets](../shuangqiao/third-01.md)
