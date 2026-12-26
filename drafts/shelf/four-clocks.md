@@ -197,3 +197,7 @@ And please tell Flora I’m her cousin’s daughter. She still can’t get that 
 **南歌，收信地址，您右手掌心。**
 
 **Nam Song. Mailing address, the palm of your right hand.**
+
+---
+
+[下一回 / Next letter · 星期日大使 Ⅲ · 给我一小块地球 / The Sunday Ambassador III · A Small Piece of Earth](../shelf/missing-shadow.md)

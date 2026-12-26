@@ -29,7 +29,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **压舱石 · 松浦离地 / Ballast · Pinewater Rises**　[171](../shelf/first-meter.md) → [172](../shelf/sky-pool.md) → [173](../shelf/thief-below.md) → [174](../shelf/last-centimeter.md)
 - **错误博士 · 退货之夜 / Dr. Error · Many Happy Returns**　[175](../shelf/return-slip.md) → [176](../shelf/empty-drawer.md) → [177](../shelf/receipt-end.md)
 - **千人龙 / The Thousandfold Dragon**　[178](../shelf/last-scale.md) → [179](../shelf/dragon-zero.md) → [180](../shelf/dragon-dance.md)
-- **星期日大使 / The Sunday Ambassador**　[187](../shelf/foreign-post.md) → [188](../shelf/four-clocks.md)
+- **星期日大使 / The Sunday Ambassador**　[187](../shelf/foreign-post.md) → [188](../shelf/four-clocks.md) → [189](../shelf/missing-shadow.md) → [190](../shelf/home-post.md)
 
 <a id="vol-01"></a>
 
@@ -1610,3 +1610,19 @@ Earth has one country. Every Sunday Anton has forty minutes to pretend he’s ab
 一位司长带着四块表来修伞。四块走得都准，最快那一块却已经走到了六十八年后。
 
 A director brings four watches to an umbrella mender. All keep perfect time. The fastest is sixty-eight years ahead.
+
+### 189 · [星期日大使 Ⅲ · 给我一小块地球 / The Sunday Ambassador III · A Small Piece of Earth](../shelf/missing-shadow.md)
+
+葵钟市 / Sunclock　｜　深空求生 · 邮件往返 / Survival in deep space, return mail
+
+小螃蟹能把一只手送到星际之间。超过手腕再往前一厘米，邮费就是这只手。
+
+The crab can deliver a hand between stars. One centimeter beyond the wrist and the hand itself becomes the postage.
+
+### 190 · [星期日大使 Ⅳ · 今天算哪一天 / The Sunday Ambassador IV · What Day Is It Today?](../shelf/home-post.md)
+
+葵钟市 / Sunclock　｜　远航救援 · 四封信的结尾 / Deep-space rescue, four letters
+
+一百二十九个人，三十二个座位。大使要做的最后一个决定，是谁也不派上去。
+
+A hundred and twenty-nine people. Thirty-two seats. The ambassador’s last decision is to send nobody aboard.
