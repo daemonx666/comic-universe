@@ -16,7 +16,7 @@ Earth Year 217. One country, many local ways of life. Start anywhere. These are 
 - **末班小队 / The Late Shift**　[047](../shelf/rush.md) → [048](../shelf/last-seat.md) → [049](../shelf/slow-lift.md) → [050](../shelf/round-trip.md)
 - **一人侦探社 / One-Person Detective Agency**　[054](../shelf/twoperson.md) → [055](../shelf/sworn.md)
 - **代理家乡 / Acting Homeland**　[059](../shelf/envoy.md) → [060](../shelf/port.md)
-- **夜班特别调查 / After-Hours Investigations**　[071](../shelf/dining-car.md) → [072](../shelf/spare.md) → [073](../shelf/seconds.md) → [074](../shelf/inch.md) → [075](../shelf/hot-sugar.md)
+- **夜班特别调查 / After-Hours Investigations**　[071](../shelf/dining-car.md) → [072](../shelf/spare.md) → [073](../shelf/seconds.md) → [074](../shelf/inch.md) → [075](../shelf/hot-sugar.md) → [076](../shelf/six-thousand.md) → [077](../shelf/bells.md) → [078](../shelf/receipt.md)
 
 <a id="vol-01"></a>
 
@@ -649,3 +649,27 @@ He stopped landslides and falling cranes. For seven years he dreaded a boy askin
 研究所保留了七年前的最后八秒钟。每次有人打开它，就有一位乘客来得及眨一下眼。
 
 A lab saved the final eight seconds. Each time it opens the case, a passenger gets one blink.
+
+### 076 · [夜班特别调查 06 · 六千零十四只左脚 / After Hours 06 · Six Thousand and Fourteen Left Feet](../shelf/six-thousand.md)
+
+晴湖市 / Clearwell　｜　家庭对质 · 现场复盘 / Family inquest
+
+整个晴湖市最先察觉要出事的，是修鞋摊上那个从来不穿鞋的人。
+
+The first person to see trouble coming has spent a lifetime mending shoes without wearing any.
+
+### 077 · [夜班特别调查 07 · 全市抬脚 / After Hours 07 · Feet Up, Clearwell](../shelf/bells.md)
+
+晴湖市 / Clearwell　｜　城市群戏 · 破局 / A city improvises
+
+六千多人要在同一时刻把左脚抬离地面。负责告诉他们的人已经七年没走出地下室了。
+
+Six thousand people need to lift a foot together. The one person they’ll believe hasn’t walked out into daylight in years.
+
+### 078 · [夜班特别调查 08 · 我签过一张收条 / After Hours 08 · I Signed a Receipt](../shelf/receipt.md)
+
+晴湖市 / Clearwell　｜　少年证词 · 返回现场 / A passenger goes back
+
+梁豆一直以为自己活下来是因为有人替他让了座，直到他想起那张坐垫原来有多重。
+
+Bean thought someone gave up a seat to save him. Then he remembers what his cushion used to weigh.
