@@ -741,3 +741,27 @@ Mina first sees the future and blames the assistant for misplacing a shot.
 地图上有两条完全一样的路。西格丽走上左边那条，十五年后才知道谁画了右边那条。
 
 Two identical paths cross the map. Sigrid takes the left. Fifteen years later she learns who drew the right.
+
+### 087 · [一间朝海的房 / A Room Facing the Sea](../san-vela/landlord.md)
+
+圣维拉市 / San Vela　｜　海岛前史 · 航海日志 / An island in a ship’s log
+
+酒店的第一条客诉来自房间底下。客人说，这扇窗开错方向了。
+
+The hotel’s first complaint came from under the room. The window faced the wrong way.
+
+### 088 · [第一个下班的人 / The First One Off Shift](../blackridge/brass-tag.md)
+
+黑岩市 / Blackridge　｜　城市前史 · 矿区群像 / A mining town’s oral history
+
+最早那一块铜牌没有名字。只有两个字，「再数」。
+
+The first brass tag carried no name. Only two words. Count again.
+
+### 089 · [请把线送到河对岸 / Carry This Thread Across](../hoshikawa/line.md)
+
+星川市 / Hoshikawa　｜　星川往事 · 技艺起源 / The first river race
+
+星川第一位金齿奖得主，没有参加过一场正式比赛。他连河对岸的人都不认识。
+
+The first Golden Tooth winner never entered a race. He didn’t even know the people on the other bank.
