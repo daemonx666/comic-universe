@@ -39,7 +39,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **消失的周末 / The Missing Weekend**　[271](../shelf/weekend-is-late.md) → [272](../shelf/no-sugar.md) → [273](../shelf/ask-for-the-real-thing.md) → [274](../shelf/per-square-inch.md) → [275](../shelf/hold-the-line.md)
 - **故乡在地球 / Earth Is Home**　[281](../shelf/the-baby-at-the-stop.md) → [282](../shelf/twenty-eight-lunches.md) → [283](../shelf/bugle-in-the-freezer.md) → [284](../shelf/four-hands-for-lunch.md) → [285](../shelf/evacuation-test.md) → [286](../shelf/last-war-prize.md) → [287](../shelf/attendance-at-the-quay.md) → [288](../shelf/the-passenger-list.md) → [289](../shelf/last-flight-of-skiff.md) → [290](../shelf/bring-some-thread.md)
 - **错误博士 · 最后一个普通人 / Dr. Error · The Last Ordinary Human**　[291](../tidehaven/ordinary-one.md) → [292](../tidehaven/ordinary-two.md) → [293](../tidehaven/ordinary-three.md) → [294](../tidehaven/ordinary-four.md) → [295](../tidehaven/ordinary-five.md) → [296](../tidehaven/ordinary-six.md) → [297](../tidehaven/ordinary-seven.md) → [298](../tidehaven/ordinary-eight.md) → [299](../tidehaven/ordinary-nine.md) → [300](../tidehaven/ordinary-ten.md)
-- **飞行学校 / The Flight School**　[311](../shelf/southbound-bus.md) → [312](../shelf/weigh-in-at-dusk.md) → [313](../shelf/the-test-pilot.md) → [314](../shelf/wash-the-window.md) → [315](../shelf/haircut-on-the-cliff.md) → [316](../shelf/kito-in-a-cloud.md)
+- **飞行学校 / The Flight School**　[311](../shelf/southbound-bus.md) → [312](../shelf/weigh-in-at-dusk.md) → [313](../shelf/the-test-pilot.md) → [314](../shelf/wash-the-window.md) → [315](../shelf/haircut-on-the-cliff.md) → [316](../shelf/kito-in-a-cloud.md) → [317](../shelf/stunt-double-school.md) → [318](../shelf/stand-on-the-ceiling.md) → [319](../shelf/the-north-wall.md)
 
 <a id="vol-01"></a>
 
@@ -2696,3 +2696,27 @@ Ryan’s first mountain haircut. He holds the scissors. The man in the chair ask
 吉多终于找到了一个够深的游泳池。游到一半，他听见自己那两根拐杖在云里喊救命。
 
 Kito finally finds a pool deep enough. Halfway across he hears his crutches calling for help in the cloud.
+
+### 317 · [飞行学校 Ⅶ · 替我儿子摔一跤 / The Flight School VII · Take a Fall for My Son](../shelf/stunt-double-school.md)
+
+风脊市 / Galecrest　｜　工厂潜入 · 队友 / Infiltration, teammates
+
+厂里的新玩具能替人挨第一次摔。瑞安在仓库里找到了六千多个替身，却一次也没轮到自己。
+
+The new toys can take a child’s first fall. Ryan finds six thousand doubles in storage. He never got to use one.
+
+### 318 · [飞行学校 Ⅷ · 朝着天花板站好 / The Flight School VIII · Feet on the Ceiling](../shelf/stand-on-the-ceiling.md)
+
+风脊市 / Galecrest　｜　高空追逐 · 临时同盟 / High-altitude chase, uneasy allies
+
+工厂正在往太空飞。井老师抓起粉笔，在天花板上画了一道起跑线。
+
+The factory is headed for space. Miss Jing draws a start line on the ceiling.
+
+### 319 · [飞行学校 Ⅸ · 把北边搬过来 / The Flight School IX · Bring North Over Here](../shelf/the-north-wall.md)
+
+风脊市 / Galecrest　｜　群体空战 · 四人接力 / Team aerial action, four flyers
+
+剪断巨网的刀在南边，唯一够快的人只能往北。阿南说没关系，把整座工厂转过来不就好了。
+
+The blade that cuts the net is south. The fastest boy only flies north. Easy, says Anan. Turn the factory around.

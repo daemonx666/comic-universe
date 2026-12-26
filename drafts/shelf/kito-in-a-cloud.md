@@ -115,3 +115,7 @@ Two crutches. Another pair. Another.
 第一批从车间里出来的小孩，长着我的脸。身上印着的价格，是我爸两个月的工资。
 
 The first kids out of the workshop wore my face. Two months of Dad’s wages printed on each chest.
+
+---
+
+[下一回 / Continue · 飞行学校 Ⅶ · 替我儿子摔一跤 / The Flight School VII · Take a Fall for My Son](../shelf/stunt-double-school.md)
