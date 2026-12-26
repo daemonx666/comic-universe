@@ -1,6 +1,6 @@
 # 新作书架 · Story shelf
 
-[十城阅读表 / First ten issues](ISSUES.md) · [百篇选读 / Editor’s picks](PICKS.md) · [按题材和人物查找 / Theme and cast index](FINDER.md) · [十城草稿 / City drafts](../README.md) · [《寂静之城》分镜 / City of Silence](../tidehaven/city-of-silence.md) · [群像 / Art](../CAST.md)
+[十城阅读表 / First ten issues](ISSUES.md) · [选读 / Picks 001–100](PICKS.md) · [选读 / Picks 101–200](PICKS2.md) · [按题材和人物查找 / Theme and cast index](FINDER.md) · [十城草稿 / City drafts](../README.md) · [《寂静之城》分镜 / City of Silence](../tidehaven/city-of-silence.md) · [群像 / Art](../CAST.md)
 
 主线从地球历 217 年开始，前传和假设未来另标年份。地球只有一个国家，各地有自己的生活。编号方便找稿，连载按下方顺序阅读。全为创作备选，部分包含恐怖情节与结局。
 

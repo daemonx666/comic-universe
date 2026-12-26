@@ -1,6 +1,6 @@
 # 从哪一篇开始画 · Choosing a first adaptation
 
-[故事书架 / Story shelf](README.md) · [人物索引 / Find a character](FINDER.md) · [群像 / Lineups](../CAST.md)
+[故事书架 / Story shelf](README.md) · [第 101–200 篇 / Picks 101–200](PICKS2.md) · [人物索引 / Find a character](FINDER.md) · [群像 / Lineups](../CAST.md)
 
 **第一部依然是[《寂静之城》](../tidehaven/city-of-silence.md)。** 这里挑的是前 100 篇里最有用的搭配。下列顺序、篇幅和改编建议都可以调整。没有一篇凭此进入正史。
 
