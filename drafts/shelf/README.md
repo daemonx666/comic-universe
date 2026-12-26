@@ -51,7 +51,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md) → [394](../shelf/white-gloves.md) → [395](../shelf/west-pit.md) → [396](../shelf/pencil-on-the-door.md) → [397](../shelf/the-forty-per-cent.md) → [398](../shelf/my-name-is-ruri.md) → [399](../shelf/red-parasol-two.md) → [400](../shelf/ordinary-meal.md)
 - **寂静之城 · 逐格版 / City of Silence · Panel Script**　[401](../tidehaven/silence-01.md) → [402](../tidehaven/silence-02.md) → [403](../tidehaven/silence-03.md) → [404](../tidehaven/silence-04.md) → [405](../tidehaven/silence-05.md) → [406](../tidehaven/silence-06.md) → [407](../tidehaven/silence-07.md) → [408](../tidehaven/silence-08.md) → [409](../tidehaven/silence-09.md) → [410](../tidehaven/silence-10.md)
 - **云上的地址 / Address Above the Clouds**　[411](../langu/clouds-01.md) → [412](../langu/clouds-02.md) → [413](../langu/clouds-03.md) → [414](../langu/clouds-04.md) → [415](../langu/clouds-05.md) → [416](../langu/clouds-06.md) → [417](../langu/clouds-07.md) → [418](../langu/clouds-08.md) → [419](../langu/clouds-09.md) → [420](../langu/clouds-10.md)
-- **第三张脸 / A Third Face**　[421](../shuangqiao/third-01.md) → [422](../shuangqiao/third-02.md) → [423](../shuangqiao/third-03.md) → [424](../shuangqiao/third-04.md) → [425](../shuangqiao/third-05.md) → [426](../shuangqiao/third-06.md)
+- **第三张脸 / A Third Face**　[421](../shuangqiao/third-01.md) → [422](../shuangqiao/third-02.md) → [423](../shuangqiao/third-03.md) → [424](../shuangqiao/third-04.md) → [425](../shuangqiao/third-05.md) → [426](../shuangqiao/third-06.md) → [427](../shuangqiao/third-07.md) → [428](../shuangqiao/third-08.md) → [429](../shuangqiao/third-09.md)
 
 <a id="vol-01"></a>
 
@@ -3632,3 +3632,27 @@ Five questions to a reunion. The sixth comes courtesy of the person behind the g
 市立剧院只有一间放映室。今晚的走位单却要求一位放映员天黑以后退到河里去。
 
 The city theatre has one projection booth. Tonight’s call sheet asks a projectionist to step out into the river after dark.
+
+### 427 · [第三张脸 07 · 坐在另一边 / A Third Face 07 · Sit on the Other Side](../shuangqiao/third-07.md)
+
+双桥市 / Shuangqiao　｜　双桥第二案 · 末班车悬疑 / Shuangqiao II, last bus mystery · P23–26 · 20 格 / 20 panels
+
+一张免费的重逢券，条件是先替别人的亲人说一句话。埃琳娜在一排金漆椅子背后，看见了自己座位的编号。
+
+A free reunion if you’ll first put words in somebody else’s mouth. Elena finds her seat number on the back of a gilded chair.
+
+### 428 · [第三张脸 08 · 今天到这儿 / A Third Face 08 · Last Stop](../shuangqiao/third-08.md)
+
+双桥市 / Shuangqiao　｜　双桥第二案 · 末班车悬疑 / Shuangqiao II, last bus mystery · P27–30 · 20 格 / 20 panels
+
+舞台上多出来一位演员。两张一样的脸，一张是画家临时借的，另一张主人已经三十多年没在生人面前用过。
+
+An extra performer onstage. Of two identical faces one is on short loan. The other hasn’t been out in public in over thirty years.
+
+### 429 · [第三张脸 09 · 他又喊了一次 / A Third Face 09 · He Calls Again](../shuangqiao/third-09.md)
+
+双桥市 / Shuangqiao　｜　双桥第二案 · 末班车悬疑 / Shuangqiao II, last bus mystery · P31–33 · 17 格 / 17 panels
+
+埃琳娜花掉两个月退休金买来的十分钟，贝尼当时隔着一面墙，听完了每一秒。
+
+On the far side of a wall Beni heard every second of the ten minutes that cost Elena two months of her pension.

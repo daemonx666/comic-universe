@@ -98,3 +98,7 @@ Measure the eight and a half steps along the old pier. Let the rising water show
 | 3 | 警员呼叫水上救援。诺亚指着走位单。「这个是你给我们的？」 | Officer calls for river rescue. Noa holds up the sheet. “Did you send this out?” |
 | 4 | 「早上塞在今晚的节目单里。轮到换衣服，总有人给送过去。我中午跟罗曼说要上台，她把老机房的外梯收了。」 | “Slipped it into tonight’s programmes this morning. Somebody always brings them round when you change. I told Román at noon I was going onstage. She pulled the steps up outside the old booth.” |
 | 5 | 波浪盖住房间最下面一格玻璃。上方小厅开演钟响了。贝尼「她要把那二十个人也变成我。快去。看他们领了什么。」 | A wave takes the lowest pane. Opening bell in the little hall. Beni. “She wants twenty more of me. Go. See what she’s handing out.” |
+
+---
+
+[下一回 / Continue · 第三张脸 07 · 坐在另一边 / A Third Face 07 · Sit on the Other Side](../shuangqiao/third-07.md)
