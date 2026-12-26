@@ -395,3 +395,27 @@ She has saved 106 boats. The port still offers eleven a kilo for her carcass.
 秤不肯放走一公斤鱼。尹潮得在三分钟内让六万公斤的猎物长成一艘船。
 
 The scale won’t release one kilo of fish. Joe has three minutes to turn sixty tons of catch into a ship.
+
+### 047 · [末班小队 Ⅰ · 放学铃响了一公里 / The Late Shift I · A Bell a Kilometer Long](../shelf/rush.md)
+
+弯轨市 / Switchback　｜　少年极速 · 小队起源 / Speedster, team origin
+
+她在一声放学铃里跑完一公里。第二天，一千个人向学校索要迟到证明。
+
+She runs a kilometer in one school bell. Next day a thousand people ask the school for late slips.
+
+### 048 · [末班小队 Ⅱ · 禁止睡过终点 / The Late Shift II · No Sleeping Past the Terminus](../shelf/last-seat.md)
+
+弯轨市 / Switchback　｜　街头搭档 · 地图推理 / Street partners, map mystery
+
+一个失去住所的人每晚能回家四分钟，条件是永远不下车。
+
+A man without a home gets four minutes in his own living room every night, provided he stays on the tram.
+
+### 049 · [末班小队 Ⅲ · 总裁的电梯 / The Late Shift III · The Executive Lift](../shelf/slow-lift.md)
+
+弯轨市 / Switchback　｜　高管视角 · 秘密试验 / Executive thriller, secret trial
+
+一双不配对的鞋，替两个弯轨市的白锦过着同一天。
+
+Two versions of Pearl Bai share a working day through a pair of mismatched shoes.
