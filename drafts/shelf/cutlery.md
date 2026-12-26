@@ -106,3 +106,7 @@ Downstairs beside the balloon stall a boy gazes up at the kitchen window. A chil
 
 - **黑色喜剧。** 摄影师知道三人一定不会带孩子，索性让自家儿子在楼下替每位来客代领一份儿童餐。揭发三人罪行的材料早给记者了。儿子吃一份，今晚她只想凑齐母亲预付过的三套亲子餐，把多出来的两份带给值夜班的编辑。秦静一直在替她接送孩子，两人在合伙做戏。 / **Black comedy.** The photographer knows no Qin will bring a child and has her son collect the kids’ meals downstairs. A reporter already has the evidence. After the boy has eaten his share she means to claim the rest of the three prepaid parent-and-child meals and feed the night editors. June has been driving her boy to school. They staged the evening together.
 - **家庭惊悚。** 孩子是当晚唯一能认出三个人的目击者。秦静接他放学时教过他怎样在相片里认人。今晚三张脸恰好都被气球挡住。她要让孩子的证词作废。第一张没有气球的照片还在厨房里慢慢显影。 / **Family thriller.** The boy is the sole witness who can identify all three. On school runs June coached him to use photographs. In tonight’s official portrait all faces are hidden by balloons. She means to spoil his identification. The unblocked first exposure is still developing in the kitchen.
+
+---
+
+[家庭惊悚线 / Family thriller · 栗港饭局 · 第二张相纸 / Chestnut Bay Supper · The Second Print](../shelf/the-second-print.md)

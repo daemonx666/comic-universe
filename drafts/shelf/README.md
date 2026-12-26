@@ -2162,3 +2162,27 @@ One last lesson from a retired perfumer. Sell the same father to two brides, bot
 一个靠打喷嚏活下来的观众，决定把自己的出生地改成市议会。
 
 A spectator kept alive by a sneeze decides his birthplace should be the city council.
+
+### 254 · [栗港饭局 · 第二张相纸 / Chestnut Bay Supper · The Second Print](../shelf/the-second-print.md)
+
+栗港市 / Chestnut Bay　｜　无异能 · 家庭惊悚 / Unpowered family thriller
+
+秦静接男孩放学接了三个月。她终于考他怎样认一个坏人。
+
+June drove a boy home from school for three months. Then she tested him on how to recognize a criminal.
+
+### 255 · [星期二大帝 / The Emperor of Tuesdays](../shelf/tuesday-emperor.md)
+
+七街市 / Sevenstreets　｜　异能犯罪 · 师徒决斗 / Powered crime, master and pupil
+
+一周只能统治城市一天的男人，收了个星期二从来不上班的徒弟。
+
+A man who rules the city one day a week takes an apprentice who always has Tuesdays off.
+
+### 256 · [哑火师傅 / The Misfire Chef](../shelf/the-white-apron.md)
+
+滚雷市 / Thunderhead　｜　火焰变异 · 街头对决 / Fire mutation, street duel
+
+全城最凶的纵火犯收了个浇不灭的徒弟，教她的第一件事是怎样端一碗汤。
+
+The most feared firebug in town takes on a girl who can’t go out. Lesson one, carry a bowl of soup.
