@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20)
 
 ## 连载顺序 / Reading order
 
@@ -1626,3 +1626,31 @@ The crab can deliver a hand between stars. One centimeter beyond the wrist and t
 一百二十九个人，三十二个座位。大使要做的最后一个决定，是谁也不派上去。
 
 A hundred and twenty-nine people. Thirty-two seats. The ambassador’s last decision is to send nobody aboard.
+
+<a id="vol-20"></a>
+
+## 20　未来的证词 / Future Witnesses
+
+### 191 · [计时结束 / Stop the Clock](../shelf/forty-one.md)
+
+临潮市 / Tidehaven　｜　未来听证 · 科学传承 / Future testimony, a school science fair
+
+错误博士的第一件发明已经转了四十一年。一个十二岁的学生坚持说，它上星期五停过整整一节课。
+
+Dr. Error’s first invention has spun for forty-one years. A twelve-year-old insists it stopped for a whole class last Friday.
+
+### 192 · [出售踏空者的最后三步 / Airwalker’s Last Three Steps for Sale](../shelf/stairs-for-sale.md)
+
+岚谷市 / Langu　｜　街头奇迹 · 旧友重逢 / Street magic, an old rival
+
+一位白发工头花了二十五年，把乔岚早就走完的三步路留了下来。如今他要卖掉第一步。
+
+A white-haired foreman spent twenty-five years keeping the three steps Lan left behind. Now he’s selling the first.
+
+### 193 · [请闭上眼睛 / Please Close Your Eyes](../shelf/portrait-asleep.md)
+
+双桥市 / Shuangqiao　｜　伴侣口述 · 一幅肖像 / Two partners remember a portrait
+
+四十九岁的描颜第一次知道，自己睡着了是个什么样子。画这幅画的人，从来没学过拿笔。
+
+At forty-nine Traceface finally sees how she looks asleep. The artist has never held a pencil.

@@ -123,3 +123,7 @@ Tall 36-year-old with long black braid, scarlet shawl and ring of brass keys on 
 ---
 
 [24 页逐格脚本 / 24-page panel script · 借来的脸 / A Borrowed Face](../shuangqiao/borrowed-face.md)
+
+---
+
+[地球历 242 年 · 假设未来 / Possible future · 242 · 请闭上眼睛 / Please Close Your Eyes](../shelf/portrait-asleep.md)

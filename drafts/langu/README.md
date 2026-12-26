@@ -115,3 +115,7 @@ Lanky 32-year-old man, long face, gray engineering jacket, orange hard hat, grip
 ---
 
 [24 页逐格脚本 / 24-page panel script · 没有底层的电梯 / The Lift With No Ground Floor](../langu/ground-floor.md)
+
+---
+
+[地球历 242 年 · 假设未来 / Possible future · 242 · 出售踏空者的最后三步 / Airwalker’s Last Three Steps for Sale](../shelf/stairs-for-sale.md)

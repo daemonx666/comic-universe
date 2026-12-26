@@ -127,3 +127,7 @@ Very tall slim 46-year-old man, slick silver hair visible above smooth white mou
 ---
 
 [书信外传 / Letters · 顾博士，请把那封信还给我 / Dr. Gu, Please Return My Letter](../shelf/return-my-letter.md)
+
+---
+
+[地球历 242 年 · 假设未来 / Possible future · 242 · 计时结束 / Stop the Clock](../shelf/forty-one.md)
