@@ -6,7 +6,7 @@
 
 Start in Tidehaven in Earth Year 217. Pick any of the other nine cities next. Each story stands alone. Come back for the prequels and companion pieces when you know the ending. Numbers follow the shelf. All material here is bilingual and non-canon.
 
-**首篇 / First issue**　[《寂静之城》 / City of Silence](../tidehaven/city-of-silence.md) · 56 页文字分镜 / 56-page treatment
+**首篇 / First issue**　[《寂静之城》 / City of Silence](../tidehaven/city-of-silence.md) · 56 页文字分镜 / 56-page treatment · [逐格版 56 页、303 格 / Panel script, 56 pages and 303 panels](../tidehaven/silence-01.md) · [两种结局与逐回页码 / Both cuts and page guide](../tidehaven/CASES.md)
 
 **十份逐格脚本 / Ten panel scripts**　每份 24 页，共 240 页、872 格。临潮市这份是同期外传，其他九份展开各城首篇。表中的格数按脚本标明的分格计算，整页画面计一格。
 

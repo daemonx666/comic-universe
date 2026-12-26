@@ -133,3 +133,7 @@ Once the bag is lost at the door it stays lost. Nora calls time on page 47. Drip
 | 4 | 救援员招手，林桥上前。这次画面中那两只手终于握住。两种颜色交接的地方有了一点绿。 | A rescuer beckons. Kit comes forward. This time the two hands meet. A touch of green where the colours cross. |
 | 5 | 银白面具旁，传输仍在进行。顾把还来得及按下去的手指抬起来，轻轻关好护盖。 | Transfer still in progress beside the silver mask. With time still left to press, Gu lifts his finger and gently shuts the cover. |
 | 6 | 费扑过去。保护盖下的小窗刚变成「已接收」。 | Celia dives for it. In the little window under the cover. RECEIVED. |
+
+---
+
+[下一回 / Continue · 寂静之城 · 逐格版 10 · 还是有点吵 / City of Silence · Panel Script 10 · Still a Little Loud](../tidehaven/silence-10.md)

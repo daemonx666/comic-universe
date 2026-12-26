@@ -49,7 +49,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **请牵好您的星球 / Keep Your Planet on a Lead**　[367](../shelf/on-a-lead.md) → [368](../shelf/home-planet-guru.md)
 - **猎手的心脏 / The Hunter’s Heart**　[369](../shelf/the-second-pulse.md) → [370](../shelf/the-heart-runs.md)
 - **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md) → [394](../shelf/white-gloves.md) → [395](../shelf/west-pit.md) → [396](../shelf/pencil-on-the-door.md) → [397](../shelf/the-forty-per-cent.md) → [398](../shelf/my-name-is-ruri.md) → [399](../shelf/red-parasol-two.md) → [400](../shelf/ordinary-meal.md)
-- **寂静之城 · 逐格版 / City of Silence · Panel Script**　[401](../tidehaven/silence-01.md) → [402](../tidehaven/silence-02.md) → [403](../tidehaven/silence-03.md) → [404](../tidehaven/silence-04.md) → [405](../tidehaven/silence-05.md) → [406](../tidehaven/silence-06.md) → [407](../tidehaven/silence-07.md) → [408](../tidehaven/silence-08.md) → [409](../tidehaven/silence-09.md)
+- **寂静之城 · 逐格版 / City of Silence · Panel Script**　[401](../tidehaven/silence-01.md) → [402](../tidehaven/silence-02.md) → [403](../tidehaven/silence-03.md) → [404](../tidehaven/silence-04.md) → [405](../tidehaven/silence-05.md) → [406](../tidehaven/silence-06.md) → [407](../tidehaven/silence-07.md) → [408](../tidehaven/silence-08.md) → [409](../tidehaven/silence-09.md) → [410](../tidehaven/silence-10.md)
 
 <a id="vol-01"></a>
 
@@ -3486,3 +3486,11 @@ Evan puts the worst that could happen in writing and waits for volunteers. One m
 陈一舟要等一个连他也说不准的声音。他和唐汐约好，时间一到，听没听见都要走。
 
 Evan is waiting for a sound he can’t predict. He has promised Nora to leave on time, whether he hears it or not.
+
+### 410 · [寂静之城 · 逐格版 10 · 还是有点吵 / City of Silence · Panel Script 10 · Still a Little Loud](../tidehaven/silence-10.md)
+
+临潮市 / Tidehaven　｜　第一案逐格稿 / Case one script · P51–56 · 35 格 / 35 panels
+
+临潮恢复了声音。陈一舟原以为，报纸上登出自己的住址，最多只会招来几个想修洗衣机的人。
+
+Tidehaven has its noise back. When the paper prints his address, Evan imagines the worst it can bring is a queue of washing machines.
