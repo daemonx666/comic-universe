@@ -141,3 +141,7 @@ Jo recognizes her own company crest.
 ---
 
 [全系列目录 / Episode list](README.md#vol-08)
+
+---
+
+[下一回 / Continue · 夜班特别调查 09 · 请勿离开座位 / After Hours 09 · Please Remain Seated](../shelf/return-track.md)

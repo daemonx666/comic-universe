@@ -16,7 +16,7 @@ Earth Year 217. One country, many local ways of life. Start anywhere. These are 
 - **末班小队 / The Late Shift**　[047](../shelf/rush.md) → [048](../shelf/last-seat.md) → [049](../shelf/slow-lift.md) → [050](../shelf/round-trip.md)
 - **一人侦探社 / One-Person Detective Agency**　[054](../shelf/twoperson.md) → [055](../shelf/sworn.md)
 - **代理家乡 / Acting Homeland**　[059](../shelf/envoy.md) → [060](../shelf/port.md)
-- **夜班特别调查 / After-Hours Investigations**　[071](../shelf/dining-car.md) → [072](../shelf/spare.md) → [073](../shelf/seconds.md) → [074](../shelf/inch.md) → [075](../shelf/hot-sugar.md) → [076](../shelf/six-thousand.md) → [077](../shelf/bells.md) → [078](../shelf/receipt.md)
+- **夜班特别调查 / After-Hours Investigations**　[071](../shelf/dining-car.md) → [072](../shelf/spare.md) → [073](../shelf/seconds.md) → [074](../shelf/inch.md) → [075](../shelf/hot-sugar.md) → [076](../shelf/six-thousand.md) → [077](../shelf/bells.md) → [078](../shelf/receipt.md) → [079](../shelf/return-track.md) → [080](../shelf/service.md)
 
 <a id="vol-01"></a>
 
@@ -673,3 +673,19 @@ Six thousand people need to lift a foot together. The one person they’ll belie
 梁豆一直以为自己活下来是因为有人替他让了座，直到他想起那张坐垫原来有多重。
 
 Bean thought someone gave up a seat to save him. Then he remembers what his cushion used to weigh.
+
+### 079 · [夜班特别调查 09 · 请勿离开座位 / After Hours 09 · Please Remain Seated](../shelf/return-track.md)
+
+晴湖市 / Clearwell　｜　水下动作 · 倒计时 / Underwater rescue
+
+一个人想让列车撞上去，另一个人拦了七年。这一次，拦车的人先收回了手。
+
+One man wants a collision. Another has held it back for seven years. The second man lowers his hands first.
+
+### 080 · [夜班特别调查 10 · 本次列车终点站 / After Hours 10 · End of the Line](../shelf/service.md)
+
+晴湖市 / Clearwell　｜　终篇 · 一顿迟到的早饭 / Finale, a late breakfast
+
+八份炒蛋，九张旧车票，十只落在桌上的手。请最后一位旅客自己决定要不要下车。
+
+Eight portions of eggs, nine old tickets and ten hands on a table. One passenger must decide whether to get off.

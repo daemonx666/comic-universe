@@ -191,3 +191,7 @@ An announcement, beautifully clear.
 ---
 
 [全系列目录 / Episode list](README.md#vol-08)
+
+---
+
+[下一回 / Continue · 夜班特别调查 03 · 买一次山崩 / After Hours 03 · A Landslide to Go](../shelf/seconds.md)

@@ -173,3 +173,7 @@ Jo could see it too.
 ---
 
 [全系列目录 / Episode list](README.md#vol-08)
+
+---
+
+[下一回 / Continue · 夜班特别调查 02 · 球瓶没倒 / After Hours 02 · The Pin Stayed Up](../shelf/spare.md)

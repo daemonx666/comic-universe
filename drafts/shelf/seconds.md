@@ -161,3 +161,7 @@ Lou kicks back the felt and lifts a hatch. Two feet have burst the toes out of a
 ---
 
 [全系列目录 / Episode list](README.md#vol-08)
+
+---
+
+[下一回 / Continue · 夜班特别调查 04 · 没有人愿意被救两次 / After Hours 04 · Nobody Wants Rescuing Twice](../shelf/inch.md)

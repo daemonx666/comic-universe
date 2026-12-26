@@ -155,3 +155,7 @@ A viewing slit lights up across the room. Car Nine. Rufus’s wife moves a bowl 
 ---
 
 [全系列目录 / Episode list](README.md#vol-08)
+
+---
+
+[下一回 / Continue · 夜班特别调查 06 · 六千零十四只左脚 / After Hours 06 · Six Thousand and Fourteen Left Feet](../shelf/six-thousand.md)

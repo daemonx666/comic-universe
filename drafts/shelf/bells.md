@@ -147,3 +147,7 @@ Shay turns his palm up. Eight frost-white fingertips have left impressions in it
 ---
 
 [全系列目录 / Episode list](README.md#vol-08)
+
+---
+
+[下一回 / Continue · 夜班特别调查 08 · 我签过一张收条 / After Hours 08 · I Signed a Receipt](../shelf/receipt.md)

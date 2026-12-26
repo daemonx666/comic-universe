@@ -161,3 +161,7 @@ The readings drop to zero one by one. Helen shouts.
 ---
 
 [全系列目录 / Episode list](README.md#vol-08)
+
+---
+
+[下一回 / Continue · 夜班特别调查 07 · 全市抬脚 / After Hours 07 · Feet Up, Clearwell](../shelf/bells.md)

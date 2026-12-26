@@ -171,3 +171,7 @@ Silverwater Institute. A white-haired woman removes a pair of moldy hollow boots
 ---
 
 [全系列目录 / Episode list](README.md#vol-08)
+
+---
+
+[下一回 / Continue · 夜班特别调查 05 · 温度没变的那一口 / After Hours 05 · Still Warm](../shelf/hot-sugar.md)
