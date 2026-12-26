@@ -97,3 +97,7 @@ Retired kaiju in a grey RETIRED vest. On janitorial relief. Two tiny wings, enou
 | 2 | 三件披风各蘸了一下印泥，按出三个小角。 | Three capes dip into ink and print three corners. |
 | 3 | 「还差一位。」 | “One missing.” |
 | 4 | 包谷弯腰，在最后一个角盖上整只爪印。「我负责孵的。」 | A giant paw print in the last corner. Pop. “Incubator.” |
+
+---
+
+[下一组 / Continue · 会计部有条龙 07 · 数字请排好队 / A Dragon in Accounts 07 · Numbers, Form a Line](../shelf/walking-numbers.md)

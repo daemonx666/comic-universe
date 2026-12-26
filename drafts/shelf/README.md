@@ -42,7 +42,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **飞行学校 / The Flight School**　[311](../shelf/southbound-bus.md) → [312](../shelf/weigh-in-at-dusk.md) → [313](../shelf/the-test-pilot.md) → [314](../shelf/wash-the-window.md) → [315](../shelf/haircut-on-the-cliff.md) → [316](../shelf/kito-in-a-cloud.md) → [317](../shelf/stunt-double-school.md) → [318](../shelf/stand-on-the-ceiling.md) → [319](../shelf/the-north-wall.md) → [320](../shelf/thursday-service.md)
 - **雪线以下 / Below the Snow Line**　[331](../shelf/seven-in-the-snow.md) → [332](../shelf/claw-outside.md) → [333](../shelf/jam-in-the-glove.md) → [334](../shelf/salt-by-the-bed.md) → [335](../shelf/seventeen-nights.md) → [336](../shelf/hans-eight.md) → [337](../shelf/let-me-wear-you.md) → [338](../shelf/seventeen-straps.md) → [339](../shelf/turn-the-bear-around.md) → [340](../shelf/below-the-snow.md)
 - **铁雨 / Iron Rain**　[341](../shelf/the-twelfth-rail.md) → [342](../shelf/tear-it-up.md) → [343](../shelf/four-seconds-of-braking.md) → [344](../shelf/both-left-feet.md) → [345](../shelf/platform-twelve.md) → [346](../shelf/one-building-to-go.md) → [347](../shelf/the-long-bone.md) → [348](../shelf/a-coupling-after-dark.md) → [349](../shelf/the-pilot-comes-free.md) → [350](../shelf/change-of-driver.md)
-- **会计部有条龙 / A Dragon in Accounts**　[351](../shelf/count-the-scales.md) → [352](../shelf/cape-ten.md) → [353](../shelf/refund-for-a-villain.md) → [354](../shelf/big-broom.md) → [355](../shelf/audit-dragon.md) → [356](../shelf/three-missing-capes.md)
+- **会计部有条龙 / A Dragon in Accounts**　[351](../shelf/count-the-scales.md) → [352](../shelf/cape-ten.md) → [353](../shelf/refund-for-a-villain.md) → [354](../shelf/big-broom.md) → [355](../shelf/audit-dragon.md) → [356](../shelf/three-missing-capes.md) → [357](../shelf/walking-numbers.md) → [358](../shelf/the-cape-on-night-shift.md) → [359](../shelf/every-last-cent.md)
 
 <a id="vol-01"></a>
 
@@ -3035,3 +3035,27 @@ Annual checkup. The doctor says Penny’s short of iron. The boss insists they b
 昨晚有三件披风同时走失。找到第一件时，它已经在天台上搭了个窝。
 
 Three capes went missing overnight. By the time the first was found it had built a nest on the roof.
+
+### 357 · [会计部有条龙 07 · 数字请排好队 / A Dragon in Accounts 07 · Numbers, Form a Line](../shelf/walking-numbers.md)
+
+千橡市 / Oakwick　｜　四格 × 6 / 6 four-panel strips
+
+审计员一到，账本里的零就开始往门外跑。最后一个零坐在传达室，等着有人来接它放学。
+
+The auditor arrives. Zeros flee the books. The last one waits by reception for someone to pick it up after school.
+
+### 358 · [会计部有条龙 08 · 角角上夜班 / A Dragon in Accounts 08 · Corner Works Nights](../shelf/the-cape-on-night-shift.md)
+
+千橡市 / Oakwick　｜　四格 × 6 / 6 four-panel strips
+
+半夜加班，办公室的东西一样接一样往下掉。小披风以为老板终于给它安排了正式工作。
+
+Overtime. Things keep falling. A little cape thinks the boss has finally given it a proper job.
+
+### 359 · [会计部有条龙 09 · 少了一块 / A Dragon in Accounts 09 · One Coin Short](../shelf/every-last-cent.md)
+
+千橡市 / Oakwick　｜　四格 × 6 / 6 four-panel strips
+
+差一块钱，整条龙没法缩回咖啡杯。英雄、反派和审计员出动，准备把嫌犯捉拿归案。
+
+One coin keeps a whole dragon out of her mug. Hero, villain and auditor set off in pursuit.
