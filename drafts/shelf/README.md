@@ -1847,3 +1847,19 @@ Heroes always escape the killing blow at the last instant. Warehouse Nine stores
 整条街都能把手变成刀。只有那个刚丢了饭碗的厨师，带来了一块比刀更有用的砧板。
 
 Everybody on the street can turn a hand into a knife. A cook between jobs brings the one thing more useful. A chopping board.
+
+### 217 · [这一站，请用自己的话说 / Next Stop in Your Own Words](../shelf/number-217.md)
+
+叠泉市 / Wellspring　｜　地球历特篇 · 列车群像 / Earth Year special, a trainful of people
+
+从东澜区开往西岭省的摄制组准备拍一部纪录片。他们原计划拍遍沿途二百一十七种语言。第三站，摄影师就不干了。
+
+A crew traveling from Donglan Region to Xiling Province plans to film 217 languages along the way. At the third stop the camera operator quits.
+
+### 218 · [滚滚出差 · 第四只袜子 / Tumble on the Road · The Fourth Sock](../shelf/the-fourth-sock.md)
+
+临潮市 / Tidehaven　｜　四格 × 12 / 12 four-panel strips
+
+洗衣店挂出新招牌「单只袜子免费寻找另一半」。今天老板自己遇上了职业生涯最大的难题。
+
+A new sign at the laundry. LOST A SOCK? WE’LL FIND ITS MATE FOR FREE. Today the boss meets the toughest case of its career.

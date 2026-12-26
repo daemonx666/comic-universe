@@ -131,3 +131,7 @@ Very tall slim 46-year-old man, slick silver hair visible above smooth white mou
 ---
 
 [地球历 242 年 · 假设未来 / Possible future · 242 · 计时结束 / Stop the Clock](../shelf/forty-one.md)
+
+---
+
+[滚滚专篇 / Tumble special · 滚滚出差 · 第四只袜子 / Tumble on the Road · The Fourth Sock](../shelf/the-fourth-sock.md)
