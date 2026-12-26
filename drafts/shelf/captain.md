@@ -101,3 +101,7 @@ Tilt down. The nurse listens through the ceiling. He calls off practice and sets
 每次只能释放给一个人。合影坠落始于领飞者失控，后排为了拉住前排才跟着掉下去。恐惧必须来自一位真实存在的人，不能凭空制造。每次送走以后，卢夕会短暂感到孤单，听不见别人的安慰。
 
 One recipient per release. The lead flier panicked during the photograph and the others fell trying to catch the front row. The fear must come from a real person. Each time Lucy sends it away she briefly feels utterly alone, unable to hear anyone offering comfort.
+
+---
+
+[备选走向 / A possible sequel · 每个人都要有个队长 / Everybody Needs a Captain](../shelf/spare-captain.md)

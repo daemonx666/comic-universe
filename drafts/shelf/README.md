@@ -1353,3 +1353,19 @@ The new suit comes with a warranty. Full replacement in case of damage, wearer i
 他们在没有语言的生物身上发现了人类的字幕。影片播到第七分钟，字幕开始纠正研究员的台词。
 
 They found human subtitles under an animal without language. Seven minutes into the film, the captions start correcting the scientists.
+
+### 159 · [每个人都要有个队长 / Everybody Needs a Captain](../shelf/spare-captain.md)
+
+风阶市 / Windstairs　｜　校园反派 · 自白双人戏 / School villain, two confessions
+
+宫梁把队长的秘密告诉了全校。第二天中午，报名请她吃饭的队伍一直排到了校门外。
+
+Ren tells the whole school his captain’s secret. At lunch the next day the line of kids wanting to take her out stretches past the school gates.
+
+### 160 · [那一小口月亮 / One Bite of the Moon](../shelf/lunar-chip.md)
+
+落环市 / Ringfall　｜　宇宙反派 · 父亲的礼物 / Cosmic villain, a father’s gift
+
+爸爸说月亮是天上的一只夜灯。诺奇八岁那年，爸爸把灯卖了。
+
+Dad said the Moon was a night-light. The year Noki turned eight, Dad sold it.

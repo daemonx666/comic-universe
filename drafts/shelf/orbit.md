@@ -97,3 +97,7 @@ Broken Surf teaches the boy a path that never closes. Tie the box to a kite and 
 The father knows exactly what it is. He was the last keeper of the lighthouse. To make Broken Surf whole he will trade a new moon. Take the fight from bedroom to low orbit. End on a tiny nick in Earth’s moon. If selected, carry that nick through night scenes in this branch alone.
 
 **本地首篇可止于第三页。** 七个远方世界是真是假，仍可留给下一次读者打开牙盒时再作回答。 / A local debut can stop on page three. The nature of the seven worlds can wait until a reader opens the box again.
+
+---
+
+[备选走向 / A possible sequel · 那一小口月亮 / One Bite of the Moon](../shelf/lunar-chip.md)
