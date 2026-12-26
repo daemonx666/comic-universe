@@ -18,6 +18,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **代理家乡 / Acting Homeland**　[059](../shelf/envoy.md) → [060](../shelf/port.md)
 - **夜班特别调查 / After-Hours Investigations**　[071](../shelf/dining-car.md) → [072](../shelf/spare.md) → [073](../shelf/seconds.md) → [074](../shelf/inch.md) → [075](../shelf/hot-sugar.md) → [076](../shelf/six-thousand.md) → [077](../shelf/bells.md) → [078](../shelf/receipt.md) → [079](../shelf/return-track.md) → [080](../shelf/service.md)
 - **偏一度 / One Degree**　[097](../shelf/degree-court.md) → [098](../shelf/degree-pool.md) → [099](../shelf/degree-field.md) → [100](../shelf/degree-sky.md)
+- **白线研究所 / White Line Institute**　[101](../shelf/ceiling.md) → [102](../shelf/voice-test.md) → [103](../shelf/rabbit.md) → [104](../shelf/vacancy.md) → [105](../shelf/canteen.md) → [106](../shelf/shoebox.md)
 
 <a id="vol-01"></a>
 
@@ -886,3 +887,27 @@ A translator shifts every sentence to the second person. The staff start getting
 一群顶尖运动员围捕实验体。它每次只领先一厘米，却没有人能从背后摸到它。
 
 Elite runners hunt a test subject with a lead of one centimeter. Nobody can touch it from behind.
+
+### 104 · [所长今天请假 / The Director Is Away](../shelf/vacancy.md)
+
+铅笔市 / Pencil Point　｜　群像序章 · 内部调查 / Ensemble prologue
+
+九公里长的研究所要选一位新所长。每间屋子只推荐了同一个人，连扫帚间也一样。
+
+Every room in a nine-kilometer institute nominates the same person for director. Even the broom closet.
+
+### 105 · [今天的菜单没有人 / Nobody Is on the Menu](../shelf/canteen.md)
+
+铅笔市 / Pencil Point　｜　密室推理 · 食堂安保 / Locked room, canteen watch
+
+十二点整，研究所把三千人的午饭送错了房间。厨师说，一份都没送错。
+
+At noon three thousand lunches go to the wrong rooms. The cook can account for every one.
+
+### 106 · [三十六码半 / Size Thirty-Six and a Half](../shelf/shoebox.md)
+
+铅笔市 / Pencil Point　｜　救援短剧 · 接力 / Rescue in dialogue
+
+一个号码从没有半码的鞋盒里多出来，一位失去名字的教练终于有机会重新落脚。
+
+Half a size appears in a box of whole sizes. A forgotten coach finally has somewhere to set her feet.
