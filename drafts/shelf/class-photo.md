@@ -157,3 +157,7 @@ She checked her watch. One minute past six. One minute late. At last she put a d
 Two buckets, two students. Neither notices the two fingers still sticking out from behind the tree.
 
 **留给读者 / Reader’s clue**　复写纸没有真正赋予签字者权力。丁墨能让全班忘记他的功劳，不能让全班忘了他这个人。毛真的点名册记的是第二天早晨的迟到。那两根手指留给学校下一桩怪谈。 / Carbon paper cannot make outsiders members of the class. Mo can make a class forget what he did, not that he exists. Jan’s tardy mark is for the following morning. Save those fingers for the next school legend.
+
+---
+
+[学徒篇 / Apprentices · 缺考之王 · 这两根手指是谁的 / King of Absence · Who Made the Bunny Ears?](../shelf/rabbit-ears.md)

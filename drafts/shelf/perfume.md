@@ -113,3 +113,7 @@ Beneath the glass a long queue waited. A man in white trousers held a child, che
 顾客们以为自己的意识回来了。探访另一季生活留下的那一份副本也在继续过日子。下次可以让两份人生同时要求同一个人兑现一次家庭承诺。爱达不能替他们选择，倒有办法向双方收两份钱。
 
 Customers presume their minds came home whole. The copies left behind are still living. Next time both lives might call in one family promise on the same day. Aida cannot choose between them. She can charge both.
+
+---
+
+[学徒篇 / Apprentices · 归人 · 新娘有两位父亲 / Homecoming · Two Fathers of the Bride](../shelf/two-walks-down-the-aisle.md)

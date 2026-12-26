@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26)
 
 ## 连载顺序 / Reading order
 
@@ -2134,3 +2134,31 @@ Eleven thousand four hundred at the start. Two chairs at the finish and a bride 
 埃拉连睡了三十六小时。醒来时，妻子已经在她的鱼汤里等得有点不耐烦了。
 
 Ella sleeps for thirty-six hours. By the time she wakes her wife is getting impatient in the fish soup.
+
+<a id="vol-26"></a>
+
+## 26　反派的学徒 / Villains’ Apprentices
+
+### 251 · [缺考之王 · 这两根手指是谁的 / King of Absence · Who Made the Bunny Ears?](../shelf/rabbit-ears.md)
+
+南榆市 / South Elm　｜　校园怪谈 · 拜师帖 / School legend, letter of application
+
+每学期最后一张集体照里都有一只手在比耶。六十年来，那只手的主人一直在读高一。
+
+A hand flashes a V in the last group photo of every term. Its owner has been a first-year student for sixty years.
+
+### 252 · [归人 · 新娘有两位父亲 / Homecoming · Two Fathers of the Bride](../shelf/two-walks-down-the-aisle.md)
+
+香樟市 / Camphor　｜　外星记忆 · 婚礼骗局 / Alien memory, wedding swindle
+
+退休调香师教徒弟做的最后一笔生意，是把同一位父亲卖给两个都叫他爸爸的新娘。
+
+One last lesson from a retired perfumer. Sell the same father to two brides, both of whom call him Dad.
+
+### 253 · [场面人 · 第五十九秒出生 / The House · Born at Fifty-Nine](../shelf/fifty-nine.md)
+
+棱镜市 / Prism City　｜　反派创业 · 选举讽刺 / Villains in business, election satire
+
+一个靠打喷嚏活下来的观众，决定把自己的出生地改成市议会。
+
+A spectator kept alive by a sneeze decides his birthplace should be the city council.

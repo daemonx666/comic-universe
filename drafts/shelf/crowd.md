@@ -142,3 +142,7 @@ He starts the car. “We slept next to each other then. Why didn’t you tell me
 Meg collects in full. She buys the east stand and turns it into a recording studio with room for a hundred thousand.
 
 **Last panel.** The knitter finishes. The sweater is only big enough for a hand. Bodie slips it over the left hand she hasn’t worn a glove on in thirteen years. Orange. A perfect fit.
+
+---
+
+[学徒篇 / Apprentices · 场面人 · 第五十九秒出生 / The House · Born at Fifty-Nine](../shelf/fifty-nine.md)
