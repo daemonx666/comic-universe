@@ -111,3 +111,7 @@ In the wedding photo taken aboard the boat, a vast tail rises behind the guests.
 48 岁，鬓角斑白，海军蓝开领衬衣，米白西裤，紧握破旧航海日志。为还债隐瞒巨鲸会下潜的秘密。最后解开缆绳，交出日志。
 
 48-year-old man with graying temples, open-collar navy shirt, ivory slacks, gripping a battered dive log. Hides the whale’s dives to pay a debt. In the end he releases the lines and hands over the log.
+
+---
+
+[24 页逐格脚本 / 24-page panel script · 鲸背上的旅馆 / The Hotel on the Whale’s Back](../san-vela/whale-hotel.md)

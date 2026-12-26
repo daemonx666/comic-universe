@@ -1245,3 +1245,19 @@ Granville’s most expensive gift is a free theater. There’s a little hand on 
 米娜卖掉了整整三年的积蓄，只为让世界少看一秒钟。第二天，她拼了命要让人看完。
 
 Mina spends three years of savings to keep the world from seeing one second. The next day she risks everything to make sure it plays out.
+
+### 146 · [极夜来信 / Letters in the Polar Night](../northwick/polar-night.md)
+
+诺斯维克市 / Northwick　｜　24 页漫画脚本 / 24-page comic script
+
+西格丽能听出风正穿过哪一户人家的门缝。六年里，她写给妹妹的信都没能走出自己的衣袋。
+
+Sigrid can name a door by the sound of wind under it. For six years the letters she wrote her sister never left her pocket.
+
+### 147 · [鲸背上的旅馆 / The Hotel on the Whale’s Back](../san-vela/whale-hotel.md)
+
+圣维拉市 / San Vela　｜　24 页漫画脚本 / 24-page comic script
+
+新娘想从海底拍一张全家福。取景框里有个没受邀的客人，它一翻身，整座旅馆都得跟着转。
+
+The bride wants a family portrait from below the sea. One uninvited guest in the frame can roll the whole hotel over.

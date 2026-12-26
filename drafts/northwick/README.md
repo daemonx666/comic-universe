@@ -103,3 +103,7 @@ At her sister’s door Sigrid remembers the line she rehearsed for six years. �
 66 岁，白色大胡子，藏蓝邮政制服，皮毛帽，双臂抱紧扎好的信。老站长害怕再次失去同事，扣下请愿信。最后亲手点亮总站的灯。
 
 66-year-old man with white beard, navy postal uniform and fur hat, clutching bundled envelopes. Haunted by a lost colleague, the postmaster withholds appeals but finally lights the depot beacon.
+
+---
+
+[24 页逐格脚本 / 24-page panel script · 极夜来信 / Letters in the Polar Night](../northwick/polar-night.md)
