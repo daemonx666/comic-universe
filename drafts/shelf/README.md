@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40) · [寂静之城 · 逐格版 / City of Silence · Panel script](#vol-41)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40) · [寂静之城 · 逐格版 / City of Silence · Panel script](#vol-41) · [岚谷 · 云上的地址 / Langu · Address Above the Clouds](#vol-42)
 
 ## 连载顺序 / Reading order
 
@@ -50,6 +50,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **猎手的心脏 / The Hunter’s Heart**　[369](../shelf/the-second-pulse.md) → [370](../shelf/the-heart-runs.md)
 - **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md) → [394](../shelf/white-gloves.md) → [395](../shelf/west-pit.md) → [396](../shelf/pencil-on-the-door.md) → [397](../shelf/the-forty-per-cent.md) → [398](../shelf/my-name-is-ruri.md) → [399](../shelf/red-parasol-two.md) → [400](../shelf/ordinary-meal.md)
 - **寂静之城 · 逐格版 / City of Silence · Panel Script**　[401](../tidehaven/silence-01.md) → [402](../tidehaven/silence-02.md) → [403](../tidehaven/silence-03.md) → [404](../tidehaven/silence-04.md) → [405](../tidehaven/silence-05.md) → [406](../tidehaven/silence-06.md) → [407](../tidehaven/silence-07.md) → [408](../tidehaven/silence-08.md) → [409](../tidehaven/silence-09.md) → [410](../tidehaven/silence-10.md)
+- **云上的地址 / Address Above the Clouds**　[411](../langu/clouds-01.md) → [412](../langu/clouds-02.md) → [413](../langu/clouds-03.md)
 
 <a id="vol-01"></a>
 
@@ -3494,3 +3495,31 @@ Evan is waiting for a sound he can’t predict. He has promised Nora to leave on
 临潮恢复了声音。陈一舟原以为，报纸上登出自己的住址，最多只会招来几个想修洗衣机的人。
 
 Tidehaven has its noise back. When the paper prints his address, Evan imagines the worst it can bring is a queue of washing machines.
+
+<a id="vol-42"></a>
+
+## 42　岚谷 · 云上的地址 / Langu · Address Above the Clouds
+
+### 411 · [云上的地址 01 · 高度八百一十二 / Address Above the Clouds 01 · Eight Hundred and Twelve](../langu/clouds-01.md)
+
+岚谷市 / Langu　｜　岚谷第二案 · 空中奇盗 / Langu II, an aerial caper · P01–04 · 20 格 / 20 panels
+
+乔岚把皱巴巴的地址抻平。一份早餐算一趟楼钱的话，她送完这单能在山腰租间房。
+
+Lan smooths the address flat. At the going rate per floor per breakfast, this job could pay for a place halfway up the canyon.
+
+### 412 · [云上的地址 02 · 门内第六个人 / Address Above the Clouds 02 · The Sixth Person Inside](../langu/clouds-02.md)
+
+岚谷市 / Langu　｜　岚谷第二案 · 空中奇盗 / Langu II, an aerial caper · P05–08 · 20 格 / 20 panels
+
+一把钳子够不着门外的锁。能穿楼而下的凌岸决定把一只脚送去探路。
+
+Pliers won’t reach the lock outside. Ari can drop through a building. He decides to send one foot down ahead of him.
+
+### 413 · [云上的地址 03 · 带走一扇窗 / Address Above the Clouds 03 · Take a Window Home](../langu/clouds-03.md)
+
+岚谷市 / Langu　｜　岚谷第二案 · 空中奇盗 / Langu II, an aerial caper · P09–12 · 19 格 / 19 panels
+
+魔术师卖给贵宾的第一件东西，是一间早已死在大火里的小照相馆。还有十间屋子在等人出价。
+
+The magician’s first lot is a portrait studio that perished in a fire years ago. Ten more rooms are waiting for bids.

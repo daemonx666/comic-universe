@@ -258,3 +258,7 @@ A vertical page. The lift car no bigger than a fingernail. Rim road above. Schoo
 | 1 | 新来的送餐员进电梯，问「稻米街。第一次来，不知道多高。」 | A new courier enters the lift. “Rice Street. First time. Don’t know the height.” |
 | 2 | 乔岚按下最底下那个按钮。按钮上贴了一张乔昆写的小纸片。 | Lan presses the lowest button. Ken has taped a handwritten label over it. |
 | 3 | 「回家」。 | HOME. |
+
+---
+
+[岚谷第二案 / Langu II · 云上的地址 01 · 高度八百一十二 / Address Above the Clouds 01 · Eight Hundred and Twelve](../langu/clouds-01.md)

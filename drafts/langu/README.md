@@ -123,3 +123,7 @@ Lanky 32-year-old man, long face, gray engineering jacket, orange hard hat, grip
 ---
 
 [地方传说 / Local legend · 元年异闻 · 七尺巷的地址 / Year One · An Address on Seven-Foot Lane](../langu/year-one.md)
+
+---
+
+[岚谷第二案 / Langu II · 云上的地址 01 · 高度八百一十二 / Address Above the Clouds 01 · Eight Hundred and Twelve](../langu/clouds-01.md)

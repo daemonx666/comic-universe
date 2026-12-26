@@ -141,3 +141,7 @@ Lan helps him to his feet. Once he’s steady, she punches him.
 **Last panel.** Four notices at the stall. Three seek sheets. One seeks people. A man in a white helmet sits holding a sign inviting anyone he hurt to find him. Ari watches a long while, then adds another name on the back.
 
 **表演提示 / Acting**　横幅拧过来的那格只给凌岸的手一个特写，留出误读空间。最后他加的是自己的名字。 / Show only Ari’s hands twisting the banner. The audience can misread it until the admission. The name he adds is his own.
+
+---
+
+[岚谷第二案 / Langu II · 云上的地址 01 · 高度八百一十二 / Address Above the Clouds 01 · Eight Hundred and Twelve](../langu/clouds-01.md)
