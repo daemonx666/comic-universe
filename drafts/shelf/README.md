@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17)
 
 ## 连载顺序 / Reading order
 
@@ -25,6 +25,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **牙签与大磕巴 / Toothpick and Chatter**　[129](../shelf/loose-tooth.md) → [130](../shelf/full-set.md)
 - **拖星人 / Starhauler**　[131](../shelf/parking-ticket.md) → [132](../shelf/bead-seat.md) → [133](../shelf/mile-minus-one.md) → [134](../shelf/call-the-yard.md) → [135](../shelf/deep-water.md)
 - **眼底枪手 / The Gun Behind Your Eye**　[139](../shelf/first-look.md) → [140](../shelf/photo-finish.md)
+- **两面营业 / Double Shift**　[161](../shelf/always-open.md) → [162](../shelf/folding-door.md) → [163](../shelf/freezer-b.md)
 
 <a id="vol-01"></a>
 
@@ -1369,3 +1370,31 @@ Ren tells the whole school his captain’s secret. At lunch the next day the lin
 爸爸说月亮是天上的一只夜灯。诺奇八岁那年，爸爸把灯卖了。
 
 Dad said the Moon was a night-light. The year Noki turned eight, Dad sold it.
+
+<a id="vol-17"></a>
+
+## 17　城市里的另一层 / The Other Side of Town
+
+### 161 · [两面营业 01 · 请晚七分钟开门 / Double Shift 01 · Seven Minutes Late](../shelf/always-open.md)
+
+双眠市 / Twinwake　｜　地底人 · 午夜奇遇 / Subterranean encounters
+
+荀露拿到第一份夜班工资的条件，是整夜不许翻门口的牌子。后墙上有人敲门，说一个孩子正等她打烊才肯出生。
+
+Lou gets paid if she leaves the shop sign alone all night. Somebody at the back wall says a baby is waiting for her to close before it can be born.
+
+### 162 · [两面营业 02 · 今晚睡布景里 / Double Shift 02 · Sleeping on the Set](../shelf/folding-door.md)
+
+双眠市 / Twinwake　｜　街头英雄 · 夜宿 / A street hero finds a bed
+
+胡葵有一扇自己的门，换到第几条街都带着。今天她发现有人在门背后装了一把锁。
+
+Holly takes her own door from street to street. Tonight somebody has fitted a lock on the other side.
+
+### 163 · [两面营业 03 · 十七只冰柜的合唱 / Double Shift 03 · Choir of Seventeen Freezers](../shelf/freezer-b.md)
+
+双眠市 / Twinwake　｜　职校侦探 · 声音谜题 / Trade-school mystery
+
+市制冷技能大赛第一名贝朔，连一只通电的冰柜都没能找出来。
+
+Beck won the city refrigeration challenge. He can’t find a single freezer that’s plugged in.
