@@ -479,3 +479,27 @@ The detective is accused of murder. His left hand, the only eyewitness, applies 
 证人举手宣誓。法官数到六才发现，有人混进了陪审团。
 
 The witness raises a hand to swear. The judge counts to six and finds a stranger in the jury.
+
+### 056 · [体检报告上有两颗心 / Two Hearts on the Form](../shelf/checkup.md)
+
+芦川市 / Rushwater　｜　外星身份 · 家庭现实 / Hidden identity, family drama
+
+护士问她是不是带错了报告。她说没有，只是今天本来该由丈夫带另一颗来。
+
+The nurse asks if this is the wrong report. It was her husband’s turn to bring the other heart.
+
+### 057 · [我们生活在鱼缸外面 / We Live Outside the Tank](../shelf/wrong-side.md)
+
+弛港市 / Stillharbor　｜　倒置视角 · 海洋科幻 / Inverted perspective, marine SF
+
+游客敲了敲玻璃。隔着玻璃，另一边的游客也把这件事拍了下来。
+
+A tourist taps on the glass. A tourist on the other side films it.
+
+### 058 · [折翼冠军 / Foldwing Champion](../shelf/fold.md)
+
+砂泉市 / Sandwell　｜　身份暴露 · 地下格斗 / Exposure, underground combat
+
+一位伪装成人类的女拳手参加专收外星人的比赛，报名时却因「长得太假」被拒绝。
+
+An alien passing as human tries to enter an aliens-only bout. The promoter calls her disguise unconvincing.
