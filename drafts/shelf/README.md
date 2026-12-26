@@ -6,7 +6,7 @@
 
 Earth Year 217. One country, many local ways of life. Start anywhere. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09)
 
 ## 连载顺序 / Reading order
 
@@ -689,3 +689,31 @@ One man wants a collision. Another has held it back for seven years. The second 
 八份炒蛋，九张旧车票，十只落在桌上的手。请最后一位旅客自己决定要不要下车。
 
 Eight portions of eggs, nine old tickets and ten hands on a table. One passenger must decide whether to get off.
+
+<a id="vol-09"></a>
+
+## 09　大事发生以前 / Before It All Happened
+
+### 081 · [陀螺转了十六年 / Sixteen Years of Spin](../tidehaven/top.md)
+
+临潮市 / Tidehaven　｜　错误博士前传 · 科学竞赛 / Dr. Error prequel, school fair
+
+被裁判请出赛场的十二岁男孩，在楼梯上等自己的作品停下来。一等就等到博士毕业。
+
+A disqualified twelve-year-old waits on the stairs for his entry to stop spinning. By graduation it still hasn’t.
+
+### 082 · [一楼有多高 / How High Is the Ground Floor](../langu/small-change.md)
+
+岚谷市 / Langu　｜　异能初现 · 少年成长 / First powers, coming of age
+
+十七岁的乔岚第一次站到半空里，是为了找回一枚借来的硬币。
+
+Seventeen-year-old Lan first stands in midair while chasing a borrowed coin.
+
+### 083 · [笑的时候要露几颗牙 / How Many Teeth in a Smile](../shuangqiao/teeth.md)
+
+双桥市 / Shuangqiao　｜　变异初现 · 父女 / First mutation, father and daughter
+
+同一天有五位爸爸来接露西亚放学。只有一个记得带她讨厌吃的苹果。
+
+Five fathers show up after school. Only one brings the apple Lucía hates.
