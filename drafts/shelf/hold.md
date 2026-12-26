@@ -223,3 +223,7 @@ On the field below, wind has bellied foam, balloons and trampoline cloth into a 
 The dressing room opens. In steps a man of forty-five with glossy hair, without a wrinkle. In profile he is hollow. The ring lights shine through him onto the gloves.
 
 “Hello. I’m Otis Zhu. Your mother once asked me to teach you to box.”
+
+---
+
+[下一篇 / Continue → 天穹拳手 Ⅲ · 谁先挨那一拳 · Skyboxer III · First to Take a Hit](../shelf/one-hit.md)

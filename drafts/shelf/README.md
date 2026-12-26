@@ -8,6 +8,13 @@ Earth Year 217. One country, many local ways of life. Start anywhere. These are 
 
 [普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05)
 
+## 连载顺序 / Reading order
+
+- **错误博士 / Dr. Error**　[《寂静之城》City of Silence](../tidehaven/city-of-silence.md) → [011](../tidehaven/washer.md)
+- **天穹拳手 / Skyboxer**　[041](../shelf/altitude.md) → [042](../shelf/hold.md) → [043](../shelf/one-hit.md)
+- **退潮期 / Low Water**　[045](../shelf/molting.md) → [046](../shelf/tare.md)
+- **末班小队 / The Late Shift**　[047](../shelf/rush.md) → [048](../shelf/last-seat.md) → [049](../shelf/slow-lift.md) → [050](../shelf/round-trip.md)
+
 <a id="vol-01"></a>
 
 ## 01　普通人的另一面 / Unusual Lives

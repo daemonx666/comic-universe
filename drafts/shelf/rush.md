@@ -193,3 +193,7 @@ He wore army green.
 “Catch the last tram this Friday at eleven thirty. Once it leaves, don’t let anybody bring it back.”
 
 **能力标尺 / Rule for later**　白棒连接当时同一辆电车的乘客。它读取接棒时看到的计时目标，每人少掉同样一段可自由行动的时间。外界仍在走，他们仍占据原处。四十三秒足够错过最后一次进门的机会。 / The baton links passengers on one tram. It reads a timing target at handoff. Each loses the same interval of voluntary action. The world moves on around them. Forty-three seconds can cost someone the last chance to get through a door.
+
+---
+
+[下一篇 / Continue → 末班小队 Ⅱ · 禁止睡过终点 · The Late Shift II · No Sleeping Past the Terminus](../shelf/last-seat.md)

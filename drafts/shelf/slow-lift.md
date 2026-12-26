@@ -164,3 +164,7 @@ She slips off her cloth shoes and passes them to Sean.
 Both women have it wrong. Pearl wasn’t in the first trial. The machine projected two futures for her that afternoon as her mother stepped out. Each world raised a future. Neither asked if the twenty-two-year-old who boarded ever got off.
 
 **Last page.** June holds one daughter in each arm but looks straight into the carriage. In the front row sits a young passenger in knitted slippers, a fat coin purse in her lap. Mud on both feet.
+
+---
+
+[下一篇 / Continue → 末班小队 Ⅳ · 一张往返票 · The Late Shift IV · A Return Ticket](../shelf/round-trip.md)

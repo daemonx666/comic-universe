@@ -251,3 +251,7 @@ Fay turns her clipboard. It’s the compensation convoy roll. All ninety-six ret
 Last panel. Fay, coat off in an empty office, pins a half ticket under four fingers. She bought ninety bets on Sunny. Not a single one on herself.
 
 **连载备忘 / Continuity**　黎珊在地表也能用普通方式下落。她做不到的是向下加速追击。保护同伴时需要连续缓冲，不能把所有重物都当成一只不怕摔的集装箱。 / Sunny can fall naturally. She cannot accelerate downward on command. Saving a passenger takes repeated deceleration. People cannot be treated like freight.
+
+---
+
+[下一篇 / Continue → 天穹拳手 Ⅱ · 第九十七人 · Skyboxer II · Employee 97](../shelf/hold.md)

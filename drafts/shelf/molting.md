@@ -149,3 +149,7 @@ The Assessor rolls up a sleeve. A gold dial has grown into his wrist. Its needle
 “I paid you your mother’s share up front. Did you think a cannery paid that much for recipes?”
 
 **Last panel.** Red rests her jaw against the pan. This time she addresses the calf instead of her son. “Little one. Do you know how to subtract?”
+
+---
+
+[下一篇 / Continue → 退潮期 Ⅱ · 把妈妈称轻一点 · Low Water II · Weigh My Mother Lightly](../shelf/tare.md)

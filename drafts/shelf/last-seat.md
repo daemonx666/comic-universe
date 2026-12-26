@@ -173,3 +173,7 @@ June opens the doors. A thousand people surge in under brilliant light, bags and
 He recognizes Jo immediately and waves.
 
 “Thank you. Those extra forty-three seconds yesterday got me on the last train.”
+
+---
+
+[下一篇 / Continue → 末班小队 Ⅲ · 总裁的电梯 · The Late Shift III · The Executive Lift](../shelf/slow-lift.md)
