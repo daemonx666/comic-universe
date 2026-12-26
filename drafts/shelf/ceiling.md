@@ -119,3 +119,7 @@ The doctor opens its eyes to grass below. Grass overhead too. Between the pastur
 One window in the institute now lights up only after everybody goes to sleep. Iris divides the payroll into two envelopes. On the smaller she writes *Wellbottom, Repairs*.
 
 **场景复用 / Return visit**　每次点灯，楼下过一夜，井底镇过一代。新主角若想回去找同一个人，必须先想好是用一晚道别，还是用这晚救她的孙女。 / A night below is a generation in Wellbottom. A visitor can spend one night saying goodbye or spend it saving a granddaughter.
+
+---
+
+[继续阅读 / Continue · 所长今天请假 / The Director Is Away](../shelf/vacancy.md)

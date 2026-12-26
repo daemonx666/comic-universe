@@ -157,3 +157,7 @@ Quinn opens the translator. Empty. The second self who frightened the whole staf
 “Before I leave work today I will buy Zhu a new umbrella nobody has ever used.”
 
 One very small key clicks in the hold music.
+
+---
+
+[继续阅读 / Continue · 所长今天请假 / The Director Is Away](../shelf/vacancy.md)

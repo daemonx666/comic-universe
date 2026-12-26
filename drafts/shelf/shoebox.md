@@ -157,3 +157,7 @@ Fran eats half a cake in one bite and asks about the white-lined bays under the 
 Warm fingers trace both watch faces. The hands stop together. The whole building advances one centimeter.
 
 From outside, for the first time in years, somebody notices how far the building’s tail has traveled from the old pencil line.
+
+---
+
+[继续阅读 / Continue · 九分钟以后的祖母 / Grandmother in Nine Minutes](../shelf/hillside.md)

@@ -115,3 +115,7 @@ In the morning the athletics director comes down to pay overtime for the tricycl
 He hands over a signed consent form. The signature belongs to Winter’s first coach.
 
 **Next assignment**　Leave the wheel for the mannequin. Get the runner out. Open with Cloud putting a size 36½ shoe in the spare box. Would the mannequin tolerate half a size? Winter wants to ask the occupant first.
+
+---
+
+[继续阅读 / Continue · 所长今天请假 / The Director Is Away](../shelf/vacancy.md)

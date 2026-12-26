@@ -18,7 +18,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **代理家乡 / Acting Homeland**　[059](../shelf/envoy.md) → [060](../shelf/port.md)
 - **夜班特别调查 / After-Hours Investigations**　[071](../shelf/dining-car.md) → [072](../shelf/spare.md) → [073](../shelf/seconds.md) → [074](../shelf/inch.md) → [075](../shelf/hot-sugar.md) → [076](../shelf/six-thousand.md) → [077](../shelf/bells.md) → [078](../shelf/receipt.md) → [079](../shelf/return-track.md) → [080](../shelf/service.md)
 - **偏一度 / One Degree**　[097](../shelf/degree-court.md) → [098](../shelf/degree-pool.md) → [099](../shelf/degree-field.md) → [100](../shelf/degree-sky.md)
-- **白线研究所 / White Line Institute**　[101](../shelf/ceiling.md) → [102](../shelf/voice-test.md) → [103](../shelf/rabbit.md) → [104](../shelf/vacancy.md) → [105](../shelf/canteen.md) → [106](../shelf/shoebox.md) → [107](../shelf/hillside.md) → [108](../shelf/fourth-person.md)
+- **白线研究所 / White Line Institute**　[101](../shelf/ceiling.md) → [102](../shelf/voice-test.md) → [103](../shelf/rabbit.md) → [104](../shelf/vacancy.md) → [105](../shelf/canteen.md) → [106](../shelf/shoebox.md) → [107](../shelf/hillside.md) → [108](../shelf/fourth-person.md) → [109](../shelf/first-person.md) → [110](../shelf/lunch-break.md)
 
 <a id="vol-01"></a>
 
@@ -927,3 +927,19 @@ Half a meter from the bed to the floor. The first person to crawl inside spent a
 三个人都声称画过同一条线。第四个人说，她亲眼看见那条线画出了他们。
 
 Three men claim to have painted the line. A fourth person watched the line draw them.
+
+### 109 · [第一人称 / First Person Singular](../shelf/first-person.md)
+
+铅笔市 / Pencil Point　｜　身份揭晓 · 追车 / Family secret, pursuit
+
+先有一辆为人画路的车。后来，车里那个人亲手把路画进了他的家。
+
+A man painted roads. One afternoon he painted one straight through his home.
+
+### 110 · [午休结束以后 / When Lunch Is Over](../shelf/lunch-break.md)
+
+铅笔市 / Pencil Point　｜　研究所终篇 · 归还 / Institute finale
+
+九公里长的楼房到达车站。下车的第一位乘客只有十四岁，已在这里上班二十一年。
+
+A building arrives at the station. Its first passenger is fourteen and has worked here for twenty-one years.

@@ -121,3 +121,7 @@ Held in trust, Roma Lau.**
 “You boys take after your mum. Never could stick to one job. Think a lady in her position can stand up in front of seventeen thousand people and call all three sons?”
 
 First close-up of Roma’s seal. Cut from the handle of a paint cart. Its perfect negative is the shape of a large hand that gripped the handle for twenty-one years.
+
+---
+
+[继续阅读 / Continue · 第一人称 / First Person Singular](../shelf/first-person.md)
