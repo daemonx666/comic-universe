@@ -1863,3 +1863,19 @@ A crew traveling from Donglan Region to Xiling Province plans to film 217 langua
 洗衣店挂出新招牌「单只袜子免费寻找另一半」。今天老板自己遇上了职业生涯最大的难题。
 
 A new sign at the laundry. LOST A SOCK? WE’LL FIND ITS MATE FOR FREE. Today the boss meets the toughest case of its career.
+
+### 219 · [怪兽最好星期五来 / Bring the Monster on Friday](../shelf/casual-friday.md)
+
+花河市 / Bloomriver　｜　办公室讽刺 · 怪兽灾害 / Office satire, monster alert
+
+巨兽有规律地袭击写字楼，专挑星期五下午三点。有人在调查，是谁喂它吃了半年的公司日历。
+
+A monster attacks the office tower at three every Friday. Somebody’s been feeding it corporate calendars for six months.
+
+### 220 · [请把肩膀做窄一点 / A Little Narrower at the Shoulders](../shelf/tailoring.md)
+
+荆湖市 / Thornlake　｜　市井英雄 · 裁缝手记 / A tailor’s notebook
+
+替全城最有名的蒙面人改衣服，最麻烦的地方是不能让她离开试衣间。她一开门，就有六家电视台问她为什么不去救人。
+
+The difficult part of fitting the city’s most famous masked rescuer is getting her out of the changing booth. Six news crews at the door want to know why she isn’t saving anyone.
