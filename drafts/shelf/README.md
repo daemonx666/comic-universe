@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13)
 
 ## 连载顺序 / Reading order
 
@@ -20,6 +20,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **偏一度 / One Degree**　[097](../shelf/degree-court.md) → [098](../shelf/degree-pool.md) → [099](../shelf/degree-field.md) → [100](../shelf/degree-sky.md)
 - **白线研究所 / White Line Institute**　[101](../shelf/ceiling.md) → [102](../shelf/voice-test.md) → [103](../shelf/rabbit.md) → [104](../shelf/vacancy.md) → [105](../shelf/canteen.md) → [106](../shelf/shoebox.md) → [107](../shelf/hillside.md) → [108](../shelf/fourth-person.md) → [109](../shelf/first-person.md) → [110](../shelf/lunch-break.md)
 - **英雄下班后 · 六十则四格 / Off-Duty Heroes · Sixty strips**　[111](../shelf/warranty.md) → [112](../shelf/onboarding.md) → [113](../shelf/night-school.md) → [114](../shelf/leftovers.md) → [115](../shelf/shoreleave.md) → [116](../shelf/ceiling-fan.md) → [117](../shelf/family-size.md) → [118](../shelf/borrow-a-pencil.md) → [119](../shelf/test-run.md) → [120](../shelf/another-bowl.md)
+- **后坐力 / Recoil**　[121](../shelf/kickback-one.md) → [122](../shelf/kickback-two.md) → [123](../shelf/kickback-three.md)
 
 <a id="vol-01"></a>
 
@@ -1028,3 +1029,31 @@ When dating a bus, do you buy one bouquet or forty-seven? Laner would like to kn
 小甘掌控过一座城市的饭局。她妈要教她怎么和别人分一盘饺子。
 
 Junior once had the city eating out of her hand. Her mother teaches her to share a plate of dumplings.
+
+<a id="vol-13"></a>
+
+## 13　搭档招募中 / Partners Wanted
+
+### 121 · [后坐力 Ⅰ · 请先问过挨打的人 / Recoil I · Ask the Man Who Takes the Punch](../shelf/kickback-one.md)
+
+影港市 / Silverharbor　｜　科技英雄 · 再会 / Powered armor, a reunion
+
+新装甲首秀，陆遥一拳打穿了半米厚的道具墙。六公里外，正在泡脚的哥哥飞出了澡堂。
+
+Yara punches through half a meter of prop wall at her armor launch. Six kilometers away, her brother flies out of a bathhouse halfway through a foot soak.
+
+### 122 · [后坐力 Ⅱ · 替身的替身 / Recoil II · The Double’s Double](../shelf/kickback-two.md)
+
+影港市 / Silverharbor　｜　片场黑幕 · 兄妹疑案 / A studio cover-up
+
+陆铎死过一次。每年纪念日，另一个家庭都会在他的墓前摆上他最讨厌吃的芹菜。
+
+Dean died once. Every year another family visits his grave with celery, the food he hates most.
+
+### 123 · [后坐力 Ⅲ · 转过来的海 / Recoil III · Turn the Sea Around](../shelf/kickback-three.md)
+
+影港市 / Silverharbor　｜　双视角动作悬疑 / Action mystery in two views
+
+银幕先生在天上挥了一拳。片场里有九部摄影机，九部都拍见他站在地上。
+
+Mr. Silver threw a punch in the sky. Nine cameras on set all show him standing on the ground.
