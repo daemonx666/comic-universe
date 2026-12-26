@@ -801,3 +801,27 @@ The winner can take anyone’s nightmare. Last year’s champion hasn’t closed
 祖父把遗产留给会削出一整条苹果皮的人。七个孙子都考了厨师证，海却挑中了街边的流浪汉。
 
 Seven grandchildren trained as chefs. The sea went to the man sleeping under the arcade.
+
+### 094 · [不当神的申请书 / Application to Decline Divinity](../shelf/refusal.md)
+
+铜穗市 / Copperfield　｜　神话职业 · 反向英雄 / Mythic vocation, reluctant hero
+
+丰收神第六次下凡选人。她把自己借来的两条好腿放在门外，规规矩矩来退货。
+
+On the harvest god’s sixth visit she leaves the borrowed pair of strong legs outside and asks for a refund.
+
+### 095 · [借来的好眼光 / Borrowed Good Taste](../shelf/blind-date.md)
+
+针叶市 / Needlepoint　｜　超感官 · 相亲动作喜剧 / Extraordinary senses, romantic action
+
+一个能一眼看穿所有谎言的人，临时把能力借给相亲对象去挑西瓜。
+
+A man who sees every lie lends his gift to his date so she can pick a melon.
+
+### 096 · [十三分钟的巨人 / The Thirteen-Minute Giant](../shelf/thirteen.md)
+
+桂岬市 / Cape Cassia　｜　灾难动作 · 巨人接力 / Disaster action, giant relay
+
+全城人都能当巨人。麻烦的是，谁也不知道下一位接替自己的人会站在哪儿。
+
+Anybody in the city can become a giant. Nobody knows where the next one will be standing.
