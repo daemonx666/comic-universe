@@ -548,3 +548,27 @@ Grandad wants his iron dinosaur to see the sea. The folding seat will take the t
 救助站只让他在猫和风暴之间选一个留下。季冬说，这事得先问问猫。
 
 The shelter will take his cat or his storm. Don says they need to ask the cat first.
+
+### 064 · [拆船人也有年假 / Shipbreakers Get Holidays Too](../shelf/inherited.md)
+
+铆江市 / Rivermark　｜　重装驾驶 · 劳工喜剧 / Powered machinery, workplace farce
+
+工会把四米高的机器借给幼儿园一天，归还时管理员说少了一块月亮。
+
+A nursery borrows a four-meter rig for the day. It comes back short of one moon.
+
+### 065 · [看我，不许眨眼 / Watch Me, Don’t Blink](../shelf/watch-me.md)
+
+钴岬市 / Cobalt Head　｜　姐妹冒险 · 36 格短片 / Sisters, 36-frame short
+
+留在取景框里的女孩攒了一整天的动作，准备在家长会上替妹妹出头。
+
+A girl living in a viewfinder saves a day’s movements for her little sister’s parent conference.
+
+### 066 · [十一分钟的市长 / Mayor for Eleven Minutes](../shelf/interim.md)
+
+盐冠市 / Saltcrown　｜　普通人 · 政治闹剧 / An ordinary official, political farce
+
+在十二位市长同时消失以后，市里最先需要解决的是一条因公滞留在喷泉里的鳄鱼。
+
+When twelve mayors expire at once, the first order of business is an alligator stranded on official duty in a fountain.
