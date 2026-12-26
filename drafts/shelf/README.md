@@ -6,7 +6,7 @@
 
 Earth Year 217. One country, many local ways of life. Start anywhere. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04)
 
 <a id="vol-01"></a>
 
@@ -259,3 +259,31 @@ She always rescues you at the moment of greatest danger. Think back. She picked 
 它包围过三颗行星。现在它被困在一只八岁男孩的乳牙盒里，统治着七粒纽扣。
 
 It has besieged three planets. Now it rules seven buttons from an eight-year-old’s tooth box.
+
+<a id="vol-04"></a>
+
+## 04　民间异常物目录 / Curiosities in Circulation
+
+### 031 · [一枚缺席的钉子 / The Missing Nail](../shelf/eyelet.md)
+
+苔城 / Mossgate　｜　民间异常物 · 建筑悬疑 / Household anomaly, architectural mystery
+
+谁拔掉那颗钉子，谁就得亲手扶住整栋楼。
+
+Pull out the nail and you must hold the building up yourself.
+
+### 032 · [浮云牌海绵 / Cloudbrand Sponges](../shelf/sponge.md)
+
+梨湾市 / Pear Bay　｜　民间异常物 · 儿童冒险 / Anomalous object, children’s adventure
+
+擦掉作业里的海，浴缸里就多了一头鲸。老师今晚要批三十七篇游记。
+
+Erase a sea from homework and a whale appears in the tub. Thirty-seven travel essays are due for marking tonight.
+
+### 033 · [向左转的急救车 / An Ambulance That Turns Left](../shelf/stage-left.md)
+
+白桦市 / Whitebirch　｜　民间异常物 · 城市救援 / Street anomaly, rescue drama
+
+它只往左转。上车的人都能活，后座却总有一个人不知道自己活下来了。
+
+It only turns left. Everyone aboard survives. Someone in the back never finds out.
