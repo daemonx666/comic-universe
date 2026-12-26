@@ -32,7 +32,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **星期日大使 / The Sunday Ambassador**　[187](../shelf/foreign-post.md) → [188](../shelf/four-clocks.md) → [189](../shelf/missing-shadow.md) → [190](../shelf/home-post.md)
 - **败者专车 / A Ride for the Loser**　[211](../shelf/loser-fare.md) → [212](../shelf/fare-two.md) → [213](../shelf/home-bound.md)
 - **怪物家谱 / A Family of Monsters**　[221](../shelf/second-widow.md) → [222](../shelf/hollow-coat.md) → [223](../shelf/furnace-visiting-hour.md) → [224](../shelf/borrowed-pink.md) → [225](../shelf/stockyard-of-stags.md) → [226](../shelf/the-eleventh-negative.md) → [227](../shelf/eighty-two-answers.md) → [228](../shelf/the-last-sapling.md) → [229](../shelf/hold-still-goldrun.md) → [230](../shelf/forty-granddads.md)
-- **纸甲兵 / Paper Paladin**　[234](../shelf/keep-this-side-up.md) → [235](../shelf/rain-on-floor-nine.md) → [236](../shelf/fragile-address.md)
+- **纸甲兵 / Paper Paladin**　[234](../shelf/keep-this-side-up.md) → [235](../shelf/rain-on-floor-nine.md) → [236](../shelf/fragile-address.md) → [237](../shelf/deliver-in-person.md)
 
 <a id="vol-01"></a>
 
@@ -2017,3 +2017,27 @@ People in the cloud shower three times. Before going out, coming back in and onc
 为让两百吨房子在观众面前消失，魔术师得先让一个穷人离开自己的座位。
 
 To vanish two hundred tons of housing in front of an audience, a magician must first get a poor man out of his seat.
+
+### 237 · [纸甲兵 Ⅳ · 本人签收 / Paper Paladin IV · Signature Required](../shelf/deliver-in-person.md)
+
+伞湾市 / Parasol Bay　｜　空中救援 · 父女重逢 / Air rescue, family reunion
+
+纸做的英雄只有一条飞行禁令。天要下雨，赶紧回家。
+
+The paper hero has one flight restriction. Come home at the first sign of rain.
+
+### 238 · [维修单甲 · 七号童鞋 / Service Ticket A · Children’s Size Seven](../shelf/monster-size-seven.md)
+
+牵牛市 / Morningbell　｜　辐射变异 · 儿童口述 / Radiation mutation, a child’s testimony
+
+小栗要求师傅把鞋底的尖刺磨掉。她不喜欢自己跑过的地方长出一排排小墓碑。
+
+Kit wants the spikes filed off her shoes. She doesn’t like the rows of little tombstones that grow wherever she runs.
+
+### 239 · [维修单乙 · 十二楼那只兽 / Service Ticket B · The Beast on Twelve](../shelf/beast-at-twelve.md)
+
+澄丘市 / Clearhill　｜　异星住客 · 公寓怪谈 / Alien tenant, apartment horror
+
+整栋楼只有一位住客申请维修门锁。他要求从走廊这边把自己锁在屋里。
+
+One tenant in the building puts in a lock request. Bolt him in, he says, from the hall.

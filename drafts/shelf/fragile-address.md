@@ -101,3 +101,7 @@ Miles flung off the quilt and pulled the handle. The clear umbrella opened at la
 在公寓和家具上头，还有一个人正被风往云上卷。池婶。左手提一只皮箱，右手抓着三十六根拴在一起的行李带。
 
 Above the apartments and the furniture a woman spiralled up toward the cloud. Auntie Chi, suitcase in her left hand, thirty-six knotted luggage straps in her right.
+
+---
+
+[下一回 / Continue · 纸甲兵 Ⅳ · 本人签收 / Paper Paladin IV · Signature Required](../shelf/deliver-in-person.md)
