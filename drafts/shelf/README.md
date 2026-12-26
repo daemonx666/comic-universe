@@ -16,7 +16,7 @@ Earth Year 217. One country, many local ways of life. Start anywhere. These are 
 - **末班小队 / The Late Shift**　[047](../shelf/rush.md) → [048](../shelf/last-seat.md) → [049](../shelf/slow-lift.md) → [050](../shelf/round-trip.md)
 - **一人侦探社 / One-Person Detective Agency**　[054](../shelf/twoperson.md) → [055](../shelf/sworn.md)
 - **代理家乡 / Acting Homeland**　[059](../shelf/envoy.md) → [060](../shelf/port.md)
-- **夜班特别调查 / After-Hours Investigations**　[071](../shelf/dining-car.md) → [072](../shelf/spare.md) → [073](../shelf/seconds.md)
+- **夜班特别调查 / After-Hours Investigations**　[071](../shelf/dining-car.md) → [072](../shelf/spare.md) → [073](../shelf/seconds.md) → [074](../shelf/inch.md) → [075](../shelf/hot-sugar.md)
 
 <a id="vol-01"></a>
 
@@ -633,3 +633,19 @@ A man hires all twelve lanes for the pleasure of seeing one pin stand.
 拍卖场里最贵的一件货物，标价牌上只印着一把餐叉。
 
 The most expensive lot at the auction has a single dinner fork on its price tag.
+
+### 074 · [夜班特别调查 04 · 没有人愿意被救两次 / After Hours 04 · Nobody Wants Rescuing Twice](../shelf/inch.md)
+
+晴湖市 / Clearwell　｜　英雄口述 · 旧案 / A retired hero’s testimony
+
+他挡过山崩和坠楼的起重机。七年里最怕的，是一个十三岁小孩问他要鞋。
+
+He stopped landslides and falling cranes. For seven years he dreaded a boy asking for his shoes back.
+
+### 075 · [夜班特别调查 05 · 温度没变的那一口 / After Hours 05 · Still Warm](../shelf/hot-sugar.md)
+
+晴湖市 / Clearwell　｜　秘密研究 · 会议记录 / Secret research, minutes
+
+研究所保留了七年前的最后八秒钟。每次有人打开它，就有一位乘客来得及眨一下眼。
+
+A lab saved the final eight seconds. Each time it opens the case, a passenger gets one blink.
