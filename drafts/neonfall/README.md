@@ -1,5 +1,7 @@
 # 05 · 霓光市 / Neonfall
 
+[群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
+
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon
 
 # 《请勿跳过明天》
@@ -63,3 +65,55 @@ Mina switches the feed to an uncropped wide shot. As the platform tips she pushe
 ## Last panel
 
 Mina turns off previews and watches a whole movie with the child.
+
+---
+
+<a id="cast"></a>
+
+## 霓光市群像 · Neonfall Cast
+
+[十城图册 / Gallery](../CAST.md#neonfall) · [查看原图 / Full size](cast.png)
+
+![霓光市 / Neonfall · 米娜·朴 Mina Park、阿夏·雷 Asha Ray、小麦·辛 Mai Singh、罗伊·凯德 Roy Cade、薇克·周 Vic Zhou](cast.png)
+
+**从左至右 / From left to right**
+
+### 1 · 米娜·朴 · 余帧 / Mina Park · Afterframe
+
+**主角 / Lead**
+
+26 岁，黑色齐耳发挑染青色，紫色防雨夹克，挂颈耳机，单眼微闭。剪辑师能看见三秒后的一帧画面，学会去看镜头外的部分。
+
+26-year-old woman, black bob with teal streak, purple rain shell, headphones around neck, squinting one eye. An editor sees one frame three seconds ahead and learns to look beyond the crop.
+
+### 2 · 阿夏·雷 / Asha Ray
+
+**搭档 / Ally**
+
+33 岁，深棕皮肤，长卷发束起，橙色摄影背心，相机斜挂在腰间。掌镜人。她顶住导播的切镜指令，一直拍到孩子获救。
+
+33-year-old woman with dark brown skin, tied curls, orange utility vest and camera slung at her hip. The camera operator defies the order to cut and holds the shot through the rescue.
+
+### 3 · 小麦·辛 / Mai Singh
+
+**当事人 / Witness**
+
+10 岁，齐刘海，亮黄色雨衣，红色雨靴，抱着场记板。以为自己在拍电影的童星。问了一句「为什么没有人喊停？」
+
+Ten-year-old child with straight bangs, bright yellow raincoat and red rain boots, hugging a blank film slate. A child actor who thinks this is a film shoot asks why nobody called cut.
+
+### 4 · 罗伊·凯德 · 预告人 / Roy Cade · The Forecaster
+
+**主谋 / Antagonist**
+
+44 岁，金发高梳，纯白西服，洋红领带，笑着递出麦克风。主持人靠卖撤播权赚钱，直播间里的笑容从来不变。
+
+44-year-old man, blond pompadour, white suit, magenta tie, offering a microphone with a polished grin. The host sells cancellations with the very same smile he uses on air.
+
+### 5 · 薇克·周 / Vic Zhou
+
+**共谋 / Accomplice**
+
+39 岁，寸头，石墨色马甲，红色耳麦，手持监看屏。导播把事故裁成预言，最怕镜头多留两秒。
+
+39-year-old man, buzz cut, graphite vest, red headset and handheld monitor. The director cuts incidents into prophecies. Two extra seconds can ruin him.

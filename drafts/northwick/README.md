@@ -1,5 +1,7 @@
 # 06 · 诺斯维克市 / Northwick
 
+[群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
+
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon
 
 # 《极夜来信》
@@ -63,3 +65,39 @@ Sigrid abandons her solo run and lays out the mail in the waiting room. Resident
 ## Last panel
 
 At her sister’s door Sigrid remembers the line she rehearsed for six years. “I need a signature.”
+
+---
+
+<a id="cast"></a>
+
+## 诺斯维克市群像 · Northwick Cast
+
+[十城图册 / Gallery](../CAST.md#northwick) · [查看原图 / Full size](cast.png)
+
+![诺斯维克市 / Northwick · 西格丽·达尔 Sigrid Dahl、英格·达尔 Inga Dahl、埃里克·霍尔姆 Erik Holm](cast.png)
+
+**从左至右 / From left to right**
+
+### 1 · 西格丽·达尔 · 灯邮差 / Sigrid Dahl · Lamplighter
+
+**主角 / Lead**
+
+52 岁，方下巴，灰金长辫，赤红邮政大衣，厚雪靴，旧邮包。前测绘员记得每户人家的门牌，唯独不敢敲妹妹的门。
+
+52-year-old woman with square jaw and ash-blond braid, red postal parka, snow boots, worn leather mailbag. A former surveyor knows every address but fears knocking on her sister’s door.
+
+### 2 · 英格·达尔 / Inga Dahl
+
+**共同主角 / Co-lead**
+
+47 岁，浅金短卷发，墨绿棉服，芥黄围巾，捧一盏温室灯。东岸园艺师。她把回家的路分画在十二封信里，等姐姐把它们拼起来。
+
+47-year-old woman, short blond curls, deep green winter coat, mustard scarf, cupping a greenhouse lantern. The younger sister tends East Bank greenhouses. Twelve letters carry pieces of her map home.
+
+### 3 · 埃里克·霍尔姆 · 守冬人 / Erik Holm · Winterkeeper
+
+**阻挠者转为援手 / Opponent turned ally**
+
+66 岁，白色大胡子，藏蓝邮政制服，皮毛帽，双臂抱紧扎好的信。老站长害怕再次失去同事，扣下请愿信。最后亲手点亮总站的灯。
+
+66-year-old man with white beard, navy postal uniform and fur hat, clutching bundled envelopes. Haunted by a lost colleague, the postmaster withholds appeals but finally lights the depot beacon.

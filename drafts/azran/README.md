@@ -1,5 +1,7 @@
 # 10 · 阿兹兰市 / Azran
 
+[群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
+
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon
 
 # 《一城之影》
@@ -63,3 +65,47 @@ Layla returns the clinic’s shade and borrows just one window bar’s shadow fr
 ## Last panel
 
 Next morning Samir joins the queue at the well. Layla shifts half a step to give him shade.
+
+---
+
+<a id="cast"></a>
+
+## 阿兹兰市群像 · Azran Cast
+
+[十城图册 / Gallery](../CAST.md#azran) · [查看原图 / Full size](cast.png)
+
+![阿兹兰市 / Azran · 莱拉·纳赛尔 Layla Nasser、努尔·法里斯 Noor Faris、尤素福·阿明 Yusuf Amin、萨米尔·拉希德 Samir Rashid](cast.png)
+
+**从左至右 / From left to right**
+
+### 1 · 莱拉·纳赛尔 · 织影人 / Layla Nasser · Shadeweaver
+
+**主角 / Lead**
+
+40 岁，深棕皮肤，靛蓝头巾，赭黄长袍，手执大针和一缕黑影。修篷织工，借来的影子只能用到落日。她先把诊所的阴凉还了回去。
+
+40-year-old dark brown-skinned woman, indigo headscarf, ochre robe, large sewing needle trailing a ribbon of black shadow. The awning mender can borrow shadows until sunset. She returns the clinic’s shade first.
+
+### 2 · 努尔·法里斯 / Noor Faris
+
+**搭档 / Ally**
+
+58 岁，银色短卷发，松石色长衫，白色医护外套，手拎医药箱。露天诊所医生。她提醒莱拉，一条看似无人的影子下也躺着病人。
+
+58-year-old woman with cropped silver curls, turquoise tunic, white medical coat and a doctor’s bag. The open-air clinic doctor shows Layla the patients resting in apparently empty shade.
+
+### 3 · 尤素福·阿明 / Yusuf Amin
+
+**搭档 / Ally**
+
+23 岁，瘦长，黑色卷发，砖红短背心，肩扛卷起的蓝条旧篷布。曾替商人拆篷的搬运工，知道所有旧布堆在哪里。
+
+Lanky 23-year-old man with black curls, brick-red vest, carrying a rolled blue-striped awning on his shoulder. The porter once removed the canopies and knows exactly where they were stacked.
+
+### 4 · 萨米尔·拉希德 · 正午王 / Samir Rashid · The Noon King
+
+**主谋 / Antagonist**
+
+50 岁，修剪整齐的黑须，象牙白长衣，金边披肩，持收拢的白色长伞。靠独占阴凉路收费，试图用一家人的通行证换织工收针。
+
+50-year-old man with a groomed black beard, ivory tunic, gold-edged mantle, holding a long folded white parasol. The shade merchant offers family passes if the weaver puts her needle away.

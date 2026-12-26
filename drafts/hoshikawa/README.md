@@ -1,5 +1,7 @@
 # 09 · 星川市 / Hoshikawa
 
+[群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
+
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon
 
 # 《请替我输一次》
@@ -63,3 +65,39 @@ Kanda forced everyone to fit identical escapement wheels. The same flaw stops th
 ## Last panel
 
 Below the podium the two women swap parts. The fox learns to dance.
+
+---
+
+<a id="cast"></a>
+
+## 星川市群像 · Hoshikawa Cast
+
+[十城图册 / Gallery](../CAST.md#hoshikawa) · [查看原图 / Full size](cast.png)
+
+![星川市 / Hoshikawa · 森灯里 Akari Mori、神田澪 Mio Kanda、神田胜 Masaru Kanda](cast.png)
+
+**从左至右 / From left to right**
+
+### 1 · 森灯里 · 偏针 / Akari Mori · Offbeat
+
+**主角 / Lead**
+
+22 岁，黑色短发，红发夹，靛蓝短褂，有黄铜配件的皮工具袋，左掌托机械雀。钟表学徒。轻颤的手造出了会跳舞的雀，她却让它在胜利之前停下。
+
+22-year-old woman, short black hair, red hair clip, indigo workshop jacket, brass-trimmed leather tool pouch, tiny mechanical sparrow on left palm. An apprentice whose trembling hand built a dancing bird stops it just short of victory.
+
+### 2 · 神田澪 / Mio Kanda
+
+**竞争者兼盟友 / Rival and ally**
+
+24 岁，黑色长直发，白色高领衫，朱红工作围裙，双手捧铜制机械狐。冠军的女儿，机械狐的设计者。她想让自己的名字出现在报名表上。
+
+24-year-old woman, long straight black hair, white turtleneck, vermilion work apron, small clockwork copper fox in her hands. The champion’s daughter designed the fox and wants to enter it under her own name.
+
+### 3 · 神田胜 · 常胜 / Masaru Kanda · Unbeaten
+
+**对手 / Opponent**
+
+54 岁，棱角分明，银鬓，深黑立领礼服，胸挂金牌，双手背后。厂主要用第十一次胜利换独家合同，却从没让女儿站到领奖台上。
+
+54-year-old angular man, silver temples, formal black high-collar jacket, gold medal at chest, hands behind back. The factory owner wants an exclusive deal for his eleventh win. He has never shared the podium with his daughter.

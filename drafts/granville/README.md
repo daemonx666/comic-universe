@@ -1,5 +1,7 @@
 # 04 · 格兰维尔市 / Granville
 
+[群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
+
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon
 
 # 《遗嘱的背面》
@@ -63,3 +65,47 @@ Ada refuses to paste the page down again. With retired stagehands she follows th
 ## Last panel
 
 On the program the conservator’s name is as large as that of the child playing the moon.
+
+---
+
+<a id="cast"></a>
+
+## 格兰维尔市群像 · Granville Cast
+
+[十城图册 / Gallery](../CAST.md#granville) · [查看原图 / Full size](cast.png)
+
+![格兰维尔市 / Granville · 艾妲·贝尔 Ada Bell、朱尔·鲁 Jules Roux、伊芙·马丹 Ève Martin、吕西安·莫罗 Lucien Moreau](cast.png)
+
+**从左至右 / From left to right**
+
+### 1 · 艾妲·贝尔 · 补纸匠 / Ada Bell · The Mender
+
+**主角 / Lead**
+
+37 岁，棕色卷发挽起，苔绿罩衫，窄框眼镜，双手托旧纸。纸本修复师，习惯抹去自己的痕迹。这次决定署名公开修复记录。
+
+37-year-old woman, pinned curly brown hair, moss green smock, narrow glasses, holding an old paper sheet. A paper conservator accustomed to leaving no trace finally signs her findings.
+
+### 2 · 朱尔·鲁 / Jules Roux
+
+**搭档 / Ally**
+
+71 岁，圆肩，白色络腮胡，褪色蓝背带裤，肩搭粗绳。退休舞台工，认得孩子们画的绳结，知道哪一根能升起整面幕墙。
+
+Stocky 71-year-old man with rounded shoulders, white beard, faded blue dungarees and a heavy rope over his shoulder. A retired stagehand reads the children’s knots and knows which rope lifts the backdrop.
+
+### 3 · 伊芙·马丹 / Ève Martin
+
+**隐瞒者 / Concealer**
+
+65 岁，白发低髻，高领黑裙，深紫手套，抱紧米白色纸夹。艾妲的导师。当年封住了图纸，如今担心学生毁掉自己的声誉。
+
+65-year-old woman, low white bun, black high-neck dress, plum gloves and an ivory-colored document folder. Ada’s mentor buried the plan and fears her pupil will undo her reputation.
+
+### 4 · 吕西安·莫罗 · 白手套 / Lucien Moreau · White Glove
+
+**主谋 / Antagonist**
+
+53 岁，瘦长脸，酒红燕尾服，白手套，捏着剧院长钥匙。收藏家愿意送出整座剧院，却要独占谁能在这里被记住的权力。
+
+53-year-old man, long narrow face, wine-red tailcoat, white gloves, holding a long theater key. The collector will give away the theater if he can control whose history survives.

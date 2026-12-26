@@ -1,5 +1,7 @@
 # 07 · 圣维拉市 / San Vela
 
+[群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
+
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon
 
 # 《鲸背上的旅馆》
@@ -63,3 +65,47 @@ She connects her camera to the wedding projector and shows everyone a single bre
 ## Last panel
 
 In the wedding photo taken aboard the boat, a vast tail rises behind the guests.
+
+---
+
+<a id="cast"></a>
+
+## 圣维拉市群像 · San Vela Cast
+
+[十城图册 / Gallery](../CAST.md#san-vela) · [查看原图 / Full size](cast.png)
+
+![圣维拉市 / San Vela · 伊内斯·克鲁兹 Inés Cruz、艾玛·杜阿尔特 Emma Duarte、路易斯·贝尔 Luis Bel、奥斯卡·索托 Óscar Soto](cast.png)
+
+**从左至右 / From left to right**
+
+### 1 · 伊内斯·克鲁兹 · 潮肺 / Inés Cruz · Tidebreath
+
+**主角 / Lead**
+
+31 岁，棕色皮肤，湿卷发，青绿潜水服，颈挂面镜，双手端防水相机。能在水下呼吸，上岸暂时失声。她用镜头让宾客亲眼看见危险。
+
+31-year-old brown-skinned woman with wet curls, teal wetsuit, dive mask at neck, waterproof camera in both hands. Breathes underwater but loses her voice on land. Her camera makes the danger visible.
+
+### 2 · 艾玛·杜阿尔特 / Emma Duarte
+
+**救援搭档 / Rescue partner**
+
+29 岁，新娘，黑色卷发盘起，象牙白及踝婚裙，橙色救生衣，赤脚。水上巴士调度员，用婚宴桌号把宾客分成几船。
+
+29-year-old bride, black curly updo, ankle-length ivory wedding dress, orange life vest, barefoot. A water-bus dispatcher uses table numbers to assign wedding guests to boats.
+
+### 3 · 路易斯·贝尔 / Luis Bel
+
+**救援搭档 / Rescue partner**
+
+32 岁，新郎，络腮胡，沙色亚麻西装，珊瑚胸花，手持登船名册。守在接亲船边逐个点名，最后仍给岛主留了一个位置。
+
+32-year-old bearded groom in a sand linen suit with coral boutonniere, holding a passenger ledger. Checks off every guest and keeps one last place for the hotel owner.
+
+### 4 · 奥斯卡·索托 · 岛主 / Óscar Soto · The Islander
+
+**隐瞒者 / Concealer**
+
+48 岁，鬓角斑白，海军蓝开领衬衣，米白西裤，紧握破旧航海日志。为还债隐瞒巨鲸会下潜的秘密。最后解开缆绳，交出日志。
+
+48-year-old man with graying temples, open-collar navy shirt, ivory slacks, gripping a battered dive log. Hides the whale’s dives to pay a debt. In the end he releases the lines and hands over the log.

@@ -1,5 +1,7 @@
 # 01 · 临潮市 / Tidehaven
 
+[群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
+
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon
 
 [错误博士 / Dr. Error](dr-error.md) · [消音师 / Silencer](silencer.md)
@@ -65,3 +67,47 @@ Evan realizes that each replay briefly knocks a node out of sync. He writes down
 ## Last panel
 
 At the laundromat the cube says, “A hundred and three, thank you.” Evan writes “Still thinking” on blank label 218.
+
+---
+
+<a id="cast"></a>
+
+## 临潮市群像 · Tidehaven Cast
+
+[十城图册 / Gallery](../CAST.md#tidehaven) · [查看原图 / Full size](cast.png)
+
+![临潮市 / Tidehaven · 陈一舟 Evan Chen、唐汐 Nora Tang、顾闻声 Adrian Gu、费岑 Celia Fei](cast.png)
+
+**从左至右 / From left to right**
+
+### 1 · 陈一舟 · 错误博士 / Evan Chen · Dr. Error
+
+**主角 / Lead**
+
+28 岁的瘦高青年，黑色卷发，圆护目镜推到额头，橙色连帽衫外罩卷袖短白实验服，灰工装裤，异色手套，背工具包，掌心托蓝光方块。把失败品 ERR-021 带进无声大厅，第一次在动手前等别人点头。
+
+Lean 28-year-old man, tousled black curls, round mechanical goggles on forehead, orange hoodie under short white lab coat with rolled sleeves, charcoal cargo pants, mismatched gloves, tool backpack, eager forward lean with small cyan-lit cube in palm. Brings failed prototype ERR-021 into the Silent Hall and waits for consent before using it.
+
+### 2 · 唐汐 / Nora Tang
+
+**搭档 / Ally**
+
+38 岁的女班长，结实，短黑发，海蓝连体工作服配黄救生背心，腰挂扳手，竖起手掌叫停。渡口维修班长。她坚持先写清风险，带愿意参加的班员进入大厅。
+
+Sturdy 38-year-old woman, cropped black hair, petrol blue ferry mechanic coveralls, yellow life vest, belt wrench, one palm raised to halt the crew. The ferry crew chief insists on a written warning and leads volunteers into the hall.
+
+### 3 · 顾闻声 · 消音师 / Adrian Gu · Silencer
+
+**主谋 / Antagonist**
+
+46 岁，高挑笔直，银发后梳，无嘴瓷白面具，耳部装置呈冰蓝圆环，银灰长风衣，黑手套，手持音叉杖。想替全城决定谁能被听见。听见求救得到回应时，松开重启开关。
+
+Very tall slim 46-year-old man, slick silver hair visible above smooth white mouthless full face mask, icy blue ear rings, pale gray long tailored coat over white high neck, black gloves and a black tuning-fork cane, perfectly upright. Wants to decide who can be heard. He releases the restart switch when a call for help is answered.
+
+### 4 · 费岑 / Celia Fei
+
+**共谋 / Accomplice**
+
+43 岁，黑色齐下巴直发，暗红长西装，几何银耳钉，怀抱两卷图纸。前项目主管，想抹去旧事故的责任。她隐瞒了节点还在工作，催顾重启时遭到拒绝。
+
+43-year-old woman, sharp black chin-length bob, long burgundy suit jacket, geometric silver studs, clutching two rolled plans. The former director hid the live nodes to bury her part in the old accident. Gu refuses her order to restart.

@@ -1,5 +1,7 @@
 # 十城故事草稿 · Ten Cities, Ten Stories
 
+**[十城群像 · Ten City Lineups](CAST.md)**　10 张设定图 · 41 位角色 / 10 illustrations · 41 characters
+
 **地球历 217 年 · 非正史**　[English](#en)
 
 同一个国家，十座城市，十个独立完结的故事。第一部选定临潮市（Tidehaven）。其余九篇为候选，编号方便讨论，不代表时间线或连载顺序。没有跨城救场、共同幕后主使或必读前篇。

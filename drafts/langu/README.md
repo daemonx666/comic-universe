@@ -1,5 +1,7 @@
 # 02 · 岚谷市 / Langu
 
+[群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
+
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon
 
 # 《没有底层的电梯》
@@ -63,3 +65,47 @@ Lan leads the residents up gap by gap, waiting for the last child before taking 
 ## Last panel
 
 A handwritten button in the lift reads “Home.”
+
+---
+
+<a id="cast"></a>
+
+## 岚谷市群像 · Langu Cast
+
+[十城图册 / Gallery](../CAST.md#langu) · [查看原图 / Full size](cast.png)
+
+![岚谷市 / Langu · 乔岚 Lan Qiao、白禾 Hana Bai、邵廷 Ting Shao、梁卓 Zhuo Liang](cast.png)
+
+**从左至右 / From left to right**
+
+### 1 · 乔岚 · 踏空者 / Lan Qiao · Airwalker
+
+**主角 / Lead**
+
+19 岁，黑发高马尾，珊瑚色短风衣，黑色骑行短裤，方形送餐包，低头试探着迈步。恐高的送餐员，能留下三步空中踏板。她得等最后一个孩子站稳。
+
+19-year-old woman, high black ponytail, coral windbreaker, black cycling shorts, square insulated delivery backpack, cautiously looking down at a lifted sneaker. A courier afraid of heights can leave three solid steps in the air. She waits until the last child is safe.
+
+### 2 · 白禾 / Hana Bai
+
+**同伴 / Ally**
+
+62 岁，个子矮小，银辫盘发，翠绿围裙，袖套，双手提着一摞铁饭盒。早餐摊主。饭盒底下压着十二年的收费票，她决定替谷底的人出席听证。
+
+Short 62-year-old woman, silver braided bun, emerald market apron, sleeve protectors, carrying stacked steel lunch tins. The breakfast vendor keeps twelve years of receipts beneath her tins and speaks for the valley at the hearing.
+
+### 3 · 邵廷 · 梯主 / Ting Shao · The Liftmaster
+
+**主谋 / Antagonist**
+
+51 岁，宽肩，黑发抹得油亮，藏蓝大衣，黄铜领夹，拎着皮公文包。升降公司老板，想用一纸搬迁证明换下一整层商铺。
+
+Broad-shouldered 51-year-old man, glossy slick black hair, tailored navy overcoat, brass tie clip, leather briefcase. The lift owner wants to turn a false relocation certificate into an entire floor of shops.
+
+### 4 · 梁卓 / Zhuo Liang
+
+**执行者 / Enforcer**
+
+32 岁，瘦长脸，灰色工程夹克，橙色安全帽，手里攥着拆下的电梯面板。封路工头，靠拆掉谷底按钮赶工，听证时面板成了实物证据。
+
+Lanky 32-year-old man, long face, gray engineering jacket, orange hard hat, gripping a detached panel of round elevator buttons. The foreman removes the bottom button to meet his deadline. The panel becomes evidence at the hearing.

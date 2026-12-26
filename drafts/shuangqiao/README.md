@@ -1,5 +1,7 @@
 # 03 · 双桥市 / Shuangqiao
 
+[群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
+
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon
 
 # 《借来的脸》
@@ -63,3 +65,55 @@ With permission Lucía wears three vendors’ faces on stage and draws the same 
 ## Last panel
 
 Her first unveiled self-portrait hangs at her stall. Both languages on the back say “Not for sale.”
+
+---
+
+<a id="cast"></a>
+
+## 双桥市群像 · Shuangqiao Cast
+
+[十城图册 / Gallery](../CAST.md#shuangqiao) · [查看原图 / Full size](cast.png)
+
+![双桥市 / Shuangqiao · 露西亚·维加 Lucía Vega、拉斐尔·维加 Rafael Vega、诺亚·索尔 Noa Sol、马特奥·里奥斯 Mateo Ríos、薇拉·莱昂 Vera León](cast.png)
+
+**从左至右 / From left to right**
+
+### 1 · 露西亚·维加 · 描颜 / Lucía Vega · Traceface
+
+**主角 / Lead**
+
+24 岁，深色卷发，薄紫面纱向后掀起，赭色画裙，左手握炭笔。能复制脸，却改不了落笔的习惯。靠这点推翻冒名指控。
+
+24-year-old portraitist, dark curls, sheer violet veil swept back, ochre painter’s smock, charcoal pencil in left hand. Can borrow faces but keeps her drawing habits. That distinction clears her name.
+
+### 2 · 拉斐尔·维加 / Rafael Vega
+
+**受害者 / Victim**
+
+56 岁，花白胡子，条纹衬衣，绿围裙，粗大的手上没有戒指。露西亚的父亲。录像里的他转了转一枚从不佩戴的戒指。
+
+56-year-old man, salt-and-pepper mustache, striped shirt, green market apron, large bare ringless hands. Lucía’s father. His filmed likeness turns a ring he never wears.
+
+### 3 · 诺亚·索尔 / Noa Sol
+
+**替身兼证人 / Double and witness**
+
+27 岁，铜色短发，白色背带裤，手持肉色戏剧面具，惯用手藏在口袋里，签约戏要补画转戒指的动作。怕失业，起初不敢作证。最后自己揭下面具，交出欠薪单。
+
+27-year-old androgynous adult, cropped copper hair, cream overalls, holding a flesh-colored theater mask, one hand in a pocket. Show the ring turn in the signing scene. Fears losing work but unmasks on stage and hands over unpaid invoices.
+
+### 4 · 马特奥·里奥斯 · 经纪人 / Mateo Ríos · The Agent
+
+**主谋 / Antagonist**
+
+41 岁，细胡须，墨绿丝绒西装，金镜框，夹着成摞合同。靠替身合同谋取摊位，把罪名推给最显眼的变异人。
+
+41-year-old man with pencil mustache, dark green velvet suit, gold glasses, stack of contracts. Uses a double to acquire stalls and frames the most visible mutant.
+
+### 5 · 薇拉·莱昂 / Vera León
+
+**共谋 / Accomplice**
+
+36 岁，高挑，黑色长辫，猩红披肩，腰挂一串黄铜钥匙。市场租务主管。收走摊主钥匙后，急着让接手的人先交租。
+
+Tall 36-year-old with long black braid, scarlet shawl and ring of brass keys on belt. The leasing chief takes the keys and demands rent from incoming tenants before the dispute is settled.

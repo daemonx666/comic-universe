@@ -1,5 +1,7 @@
 # 08 · 黑岩市 / Blackridge
 
+[群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
+
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon
 
 # 《第十三次交班》
@@ -63,3 +65,55 @@ She completes the rhythm at different entrances. At just one, her mother answers
 ## Last panel
 
 The girl flips her mother’s new tag. Half a little hand is engraved on the back.
+
+---
+
+<a id="cast"></a>
+
+## 黑岩市群像 · Blackridge Cast
+
+[十城图册 / Gallery](../CAST.md#blackridge) · [查看原图 / Full size](cast.png)
+
+![黑岩市 / Blackridge · 姚砾 Leo Yao、麦穗 Maisie Mai、麦青 Qing Mai、康拉德·费恩 Konrad Fenn、罗蔓 Mara Luo](cast.png)
+
+**从左至右 / From left to right**
+
+### 1 · 姚砾 · 岩针 / Leo Yao · Stone Needle
+
+**主角 / Lead**
+
+34 岁，壮实，剃短发，铁锈红救护服，腰挂头盔，一只手裸露张开。救护员靠手指感知岩石里的敲击。手麻之后，他把寻找母亲的机会交给孩子。
+
+Powerfully built 34-year-old man, shaved hair, rust-red mine rescue uniform, helmet at hip, one bare hand spread open. A rescuer senses knocks through rock. When his hands go numb, he lets a child lead the search.
+
+### 2 · 麦穗 / Maisie Mai
+
+**关键证人 / Key witness**
+
+9 岁，两条短辫，芥黄大毛衣，褪色背带裤，双手停在拍掌前。认出妈妈的拍手游戏。她知道最后一拍要留给另一个人。
+
+Nine-year-old girl with two short braids, oversized mustard sweater and faded dungarees, palms poised to clap. Recognizes her mother’s game and knows who must play the missing beat.
+
+### 3 · 麦青 / Qing Mai
+
+**井下领队 / Underground lead**
+
+36 岁，肩宽，短发，蓝灰矿服，戴矿灯，手捏黄铜名牌。临时工班长。用女儿最熟悉的节奏回应，把同伴带到旧运矿道。
+
+Broad-shouldered 36-year-old woman, short hair, blue-gray mining suit, headlamp, brass tag in hand. The shift leader answers with her daughter’s rhythm and guides her crew to the haulage route.
+
+### 4 · 康拉德·费恩 · 铁算盘 / Konrad Fenn · The Tallyman
+
+**主谋 / Antagonist**
+
+55 岁，秃顶，粗黑眉，煤黑羊毛大衣，金表链，腋下夹工资册。承包人要拿零事故奖金，账上少掉一班人，口袋里多了一张支票。
+
+Balding 55-year-old man with thick brows, coal-black overcoat, gold watch chain, payroll book under arm. The contractor erases a shift from payroll to collect a safety bonus.
+
+### 5 · 罗蔓 / Mara Luo
+
+**共谋 / Accomplice**
+
+42 岁，细金属眼镜，褐色马甲，白衬衣，手提一串空挂牌钩。登记员帮费恩撤掉名牌。救援结束，她得亲手把每个名字挂回去。
+
+42-year-old woman, thin metal glasses, brown waistcoat over white shirt, carrying a ring of empty tag hooks. The registrar takes down the tags for Fenn and must restore every name after the rescue.
