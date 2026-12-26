@@ -48,7 +48,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **王车易位 / Castling**　[365](../shelf/black-to-move.md) → [366](../shelf/no-more-tickets.md)
 - **请牵好您的星球 / Keep Your Planet on a Lead**　[367](../shelf/on-a-lead.md) → [368](../shelf/home-planet-guru.md)
 - **猎手的心脏 / The Hunter’s Heart**　[369](../shelf/the-second-pulse.md) → [370](../shelf/the-heart-runs.md)
-- **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md) → [394](../shelf/white-gloves.md) → [395](../shelf/west-pit.md) → [396](../shelf/pencil-on-the-door.md) → [397](../shelf/the-forty-per-cent.md) → [398](../shelf/my-name-is-ruri.md) → [399](../shelf/red-parasol-two.md)
+- **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md) → [394](../shelf/white-gloves.md) → [395](../shelf/west-pit.md) → [396](../shelf/pencil-on-the-door.md) → [397](../shelf/the-forty-per-cent.md) → [398](../shelf/my-name-is-ruri.md) → [399](../shelf/red-parasol-two.md) → [400](../shelf/ordinary-meal.md)
 
 <a id="vol-01"></a>
 
@@ -3401,3 +3401,11 @@ Ruri writes her name on her arm. She never thought that trick would work. Today 
 离展台落地还有八秒。挡风人忽然举起手来，提醒她看一看自己的掌心。
 
 Eight seconds until the stage lands. Windbreak lifts his hand to remind Ruri to look at her own palm.
+
+### 400 · [向老朋友开火 Ⅹ · 多一副碗筷 / Friendly Fire X · A Place at the Table](../shelf/ordinary-meal.md)
+
+铜原市 / Bronze Plain　｜　终章 · 普通人的晚饭 / Finale, supper for ordinary people
+
+救援结束以后，关北在门上画了最后一个圈。他还记得父亲，也记得罗蕊。谁都想不出来，这次丢的是哪件事。
+
+After the rescue Ben draws a last circle on the door. He remembers Dad. He remembers Ruri. Nobody can figure out what’s gone.

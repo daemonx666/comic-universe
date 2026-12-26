@@ -143,3 +143,7 @@ No passenger could make it through. Only a film of orange paint left upon each s
 燕铭终于在一堆一模一样的断墙上看清楚，自己该把手伸向哪一块。
 
 At last, amid identical bits of wall, Yann saw exactly where to reach.
+
+---
+
+[下一回 / Continue · 向老朋友开火 Ⅹ · 多一副碗筷 / Friendly Fire X · A Place at the Table](../shelf/ordinary-meal.md)
