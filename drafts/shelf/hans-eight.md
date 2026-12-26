@@ -117,3 +117,7 @@ Kitten onto the console. The hem caught the lift switch.
 「就是你不让我进的这间屋。」
 
 “This room. The one you never let me in.”
+
+---
+
+[下一回 / Continue · 雪线以下 Ⅶ · 穿上我 / Below the Snow Line VII · Put Me On](../shelf/let-me-wear-you.md)

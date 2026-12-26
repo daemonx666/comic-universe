@@ -40,7 +40,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **故乡在地球 / Earth Is Home**　[281](../shelf/the-baby-at-the-stop.md) → [282](../shelf/twenty-eight-lunches.md) → [283](../shelf/bugle-in-the-freezer.md) → [284](../shelf/four-hands-for-lunch.md) → [285](../shelf/evacuation-test.md) → [286](../shelf/last-war-prize.md) → [287](../shelf/attendance-at-the-quay.md) → [288](../shelf/the-passenger-list.md) → [289](../shelf/last-flight-of-skiff.md) → [290](../shelf/bring-some-thread.md)
 - **错误博士 · 最后一个普通人 / Dr. Error · The Last Ordinary Human**　[291](../tidehaven/ordinary-one.md) → [292](../tidehaven/ordinary-two.md) → [293](../tidehaven/ordinary-three.md) → [294](../tidehaven/ordinary-four.md) → [295](../tidehaven/ordinary-five.md) → [296](../tidehaven/ordinary-six.md) → [297](../tidehaven/ordinary-seven.md) → [298](../tidehaven/ordinary-eight.md) → [299](../tidehaven/ordinary-nine.md) → [300](../tidehaven/ordinary-ten.md)
 - **飞行学校 / The Flight School**　[311](../shelf/southbound-bus.md) → [312](../shelf/weigh-in-at-dusk.md) → [313](../shelf/the-test-pilot.md) → [314](../shelf/wash-the-window.md) → [315](../shelf/haircut-on-the-cliff.md) → [316](../shelf/kito-in-a-cloud.md) → [317](../shelf/stunt-double-school.md) → [318](../shelf/stand-on-the-ceiling.md) → [319](../shelf/the-north-wall.md) → [320](../shelf/thursday-service.md)
-- **雪线以下 / Below the Snow Line**　[331](../shelf/seven-in-the-snow.md) → [332](../shelf/claw-outside.md) → [333](../shelf/jam-in-the-glove.md) → [334](../shelf/salt-by-the-bed.md) → [335](../shelf/seventeen-nights.md) → [336](../shelf/hans-eight.md)
+- **雪线以下 / Below the Snow Line**　[331](../shelf/seven-in-the-snow.md) → [332](../shelf/claw-outside.md) → [333](../shelf/jam-in-the-glove.md) → [334](../shelf/salt-by-the-bed.md) → [335](../shelf/seventeen-nights.md) → [336](../shelf/hans-eight.md) → [337](../shelf/let-me-wear-you.md) → [338](../shelf/seventeen-straps.md) → [339](../shelf/turn-the-bear-around.md)
 
 <a id="vol-01"></a>
 
@@ -2865,3 +2865,27 @@ A rescuer declared dead reads the contract she signed three years ago to the par
 两个韩循都记得八岁那天的矿难。一个说自己爬出了矿井，一个说自己从来没有掉下去过。
 
 Two versions of Hans remember the cave-in at eight. One says he climbed out. The other says he never fell in.
+
+### 337 · [雪线以下 Ⅶ · 穿上我 / Below the Snow Line VII · Put Me On](../shelf/let-me-wear-you.md)
+
+乌穹市 / Blackvault　｜　变异英雄起源 · 雪下逃生 / Mutant origin, snowbound escape
+
+石雾花了三个冬天想回家。今晚她第一次想去另一个地方，自己的身体里面。
+
+Three winters wanting to get home. Tonight, for the first time, Mist wants to go somewhere else. Inside her own skin.
+
+### 338 · [雪线以下 Ⅷ · 十七条腕带 / Below the Snow Line VIII · Seventeen Straps](../shelf/seventeen-straps.md)
+
+乌穹市 / Blackvault　｜　失踪人员 · 身份核对 / Missing persons, identities
+
+救援队长在半山腰排开十七条红色腕带。十六副骨架各取一条。最后一条，没有人敢碰。
+
+A captain lays seventeen red straps across the mountainside. Sixteen skeletons take one each. Nobody touches the last.
+
+### 339 · [雪线以下 Ⅸ · 把熊倒过来开 / Below the Snow Line IX · Back the Bear Out](../shelf/turn-the-bear-around.md)
+
+乌穹市 / Blackvault　｜　矿井动作 · 生存选择 / Mine rescue, hard choices
+
+出口被几十米厚的积雪压实。山上的救援队要从外往里挖，石雾决定试一次倒车。
+
+Dozens of metres of packed snow over the exit. The crew plans to dig in. Mist wants to try reversing out.
