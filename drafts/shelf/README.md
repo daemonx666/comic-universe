@@ -38,7 +38,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **小小的宇宙 / Pocket Universes**　[261](../shelf/button-one.md) → [262](../shelf/button-two.md) → [263](../shelf/button-three.md) → [264](../shelf/button-four.md) → [265](../shelf/button-five.md) → [266](../shelf/button-six.md) → [267](../shelf/button-seven.md) → [268](../shelf/button-eight.md) → [269](../shelf/walking-the-regent.md) → [270](../shelf/paper-at-the-door.md)
 - **消失的周末 / The Missing Weekend**　[271](../shelf/weekend-is-late.md) → [272](../shelf/no-sugar.md) → [273](../shelf/ask-for-the-real-thing.md) → [274](../shelf/per-square-inch.md) → [275](../shelf/hold-the-line.md)
 - **故乡在地球 / Earth Is Home**　[281](../shelf/the-baby-at-the-stop.md) → [282](../shelf/twenty-eight-lunches.md) → [283](../shelf/bugle-in-the-freezer.md) → [284](../shelf/four-hands-for-lunch.md) → [285](../shelf/evacuation-test.md) → [286](../shelf/last-war-prize.md) → [287](../shelf/attendance-at-the-quay.md) → [288](../shelf/the-passenger-list.md) → [289](../shelf/last-flight-of-skiff.md) → [290](../shelf/bring-some-thread.md)
-- **错误博士 · 最后一个普通人 / Dr. Error · The Last Ordinary Human**　[291](../tidehaven/ordinary-one.md) → [292](../tidehaven/ordinary-two.md) → [293](../tidehaven/ordinary-three.md) → [294](../tidehaven/ordinary-four.md) → [295](../tidehaven/ordinary-five.md) → [296](../tidehaven/ordinary-six.md)
+- **错误博士 · 最后一个普通人 / Dr. Error · The Last Ordinary Human**　[291](../tidehaven/ordinary-one.md) → [292](../tidehaven/ordinary-two.md) → [293](../tidehaven/ordinary-three.md) → [294](../tidehaven/ordinary-four.md) → [295](../tidehaven/ordinary-five.md) → [296](../tidehaven/ordinary-six.md) → [297](../tidehaven/ordinary-seven.md) → [298](../tidehaven/ordinary-eight.md) → [299](../tidehaven/ordinary-nine.md)
 
 <a id="vol-01"></a>
 
@@ -2527,3 +2527,27 @@ Hector wants something that runs forever. Evan asks for another cake in the face
 全港断电。墙上挂着两只倒计时钟。陈一舟看了一眼，先把两只钟都摘了下来。
 
 Power out across the harbor. Two countdown clocks on the wall. Evan takes one look and pulls them both down.
+
+### 297 · [错误博士 · 最后一个普通人 07 · 接电话的那只鸟 / Dr. Error · The Last Ordinary Human 07 · The Bird That Picked Up](../tidehaven/ordinary-seven.md)
+
+临潮市 / Tidehaven　｜　无声通信 · 潜入 / Silent contact, infiltration · P34–39
+
+白鹤每天打电话给两年前停在半空的女儿。今天是第一次有人接。
+
+Hector calls his daughter every day. She’s been suspended over the pool for two years. Today someone picks up.
+
+### 298 · [错误博士 · 最后一个普通人 08 · 伞只带自己飞 / Dr. Error · The Last Ordinary Human 08 · Umbrella for One](../tidehaven/ordinary-eight.md)
+
+临潮市 / Tidehaven　｜　高空营救 / Aerial rescue · P40–44
+
+临潮上空，特技员的主伞打不开。陈一舟手里也有一把伞，它连一只袜子都带不起来。
+
+A stuntman can’t deploy his main chute. Evan has an umbrella that won’t even lift a sock.
+
+### 299 · [错误博士 · 最后一个普通人 09 · 第三只桶 / Dr. Error · The Last Ordinary Human 09 · The Third Bucket](../tidehaven/ordinary-nine.md)
+
+临潮市 / Tidehaven　｜　父女 · 试验终止 / Father and daughter, ending the trial · P45–50
+
+陈一舟终于听懂了女儿的答案。她想让那个最怕下水的人先跳。
+
+Evan finally understands her answer. She wants the one person most afraid of the water to jump first.

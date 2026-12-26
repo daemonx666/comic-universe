@@ -88,3 +88,7 @@ Thirty-two. Maritime stunt captain. First volunteer to try Hector’s gloves. Tu
 | 2 | 陈望向门口，没有接。 | Evan looks toward the door. No answer. |
 | 3 | 唐汐从他手里接过手机，屏幕朝他转过来。通话计时还在走。 | Nora takes the phone and shows him the display. The call timer runs on. |
 | 4 | 一段长镜头。屏幕上，当前通话的另一端，联系人写着「白漪」。已通话 17 分 01 秒。 | Hold on the display. At the other end of the call a contact named YVONNE BAI. Call duration 17:01. |
+
+---
+
+[下一回 / Continue · 错误博士 · 最后一个普通人 07 · 接电话的那只鸟 / Dr. Error · The Last Ordinary Human 07 · The Bird That Picked Up](../tidehaven/ordinary-seven.md)
