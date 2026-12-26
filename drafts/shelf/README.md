@@ -48,7 +48,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **王车易位 / Castling**　[365](../shelf/black-to-move.md) → [366](../shelf/no-more-tickets.md)
 - **请牵好您的星球 / Keep Your Planet on a Lead**　[367](../shelf/on-a-lead.md) → [368](../shelf/home-planet-guru.md)
 - **猎手的心脏 / The Hunter’s Heart**　[369](../shelf/the-second-pulse.md) → [370](../shelf/the-heart-runs.md)
-- **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md) → [394](../shelf/white-gloves.md) → [395](../shelf/west-pit.md) → [396](../shelf/pencil-on-the-door.md)
+- **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md) → [394](../shelf/white-gloves.md) → [395](../shelf/west-pit.md) → [396](../shelf/pencil-on-the-door.md) → [397](../shelf/the-forty-per-cent.md) → [398](../shelf/my-name-is-ruri.md) → [399](../shelf/red-parasol-two.md)
 
 <a id="vol-01"></a>
 
@@ -3377,3 +3377,27 @@ Ben insists his first swap saved Ruri. Four prisoners saw a sixth button ten yea
 关北知道父亲姓谭。他不记得每次救人回来，都有个男人拿铅笔在门上做记号。
 
 Ben knows his father’s surname was Tan. He doesn’t remember the man who marked the door with a pencil every time he came home.
+
+### 397 · [向老朋友开火 Ⅶ · 四成 / Friendly Fire VII · Forty Percent](../shelf/the-forty-per-cent.md)
+
+铜原市 / Bronze Plain　｜　证人对质 · 英雄经济 / Witnesses, the business of rescue
+
+四名证人中，三人收过封口费。没有收钱的那位，替公共安全署算过这门生意有多赚钱。
+
+Three witnesses took hush money. The fourth did the math on the commissioner’s business.
+
+### 398 · [向老朋友开火 Ⅷ · 我叫罗蕊 / Friendly Fire VIII · My Name Is Ruri](../shelf/my-name-is-ruri.md)
+
+铜原市 / Bronze Plain　｜　临时搭档 · 记忆危机 / Partners again, failing memory
+
+罗蕊在手臂上写了自己的名字。她以前从不信这招，今天没有别的东西可以信。
+
+Ruri writes her name on her arm. She never thought that trick would work. Today she’s short of other things to believe in.
+
+### 399 · [向老朋友开火 Ⅸ · 第二把红伞 / Friendly Fire IX · The Second Red Parasol](../shelf/red-parasol-two.md)
+
+铜原市 / Bronze Plain　｜　倒计时 · 地下营救 / Rescue under the plaza
+
+离展台落地还有八秒。挡风人忽然举起手来，提醒她看一看自己的掌心。
+
+Eight seconds until the stage lands. Windbreak lifts his hand to remind Ruri to look at her own palm.

@@ -105,3 +105,7 @@ One entry, the latest, still unfinished.
 **等他回来，看看还认不认得……**
 
 **WHEN HE COMES HOME SEE IF HE STILL KNOWS…**
+
+---
+
+[下一回 / Continue · 向老朋友开火 Ⅶ · 四成 / Friendly Fire VII · Forty Percent](../shelf/the-forty-per-cent.md)
