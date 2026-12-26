@@ -3184,3 +3184,27 @@ A household lives in midair over Langu. A courier knocks three times. Each child
 双桥早市同一张脸有两个价钱。东桥写着一枚铜钱，西桥的招牌上却只有一句「请带他回家」。
 
 Two prices for one face in the morning market. A copper on the east bridge. On the west, just PLEASE TAKE HIM HOME.
+
+### 374 · [元年异闻 · 一把钥匙的遗产 / Year One · The Estate of a Key](../granville/year-one.md)
+
+格兰维尔市 / Granville　｜　遗产拍卖 · 哥特喜剧 / Estate auction, gothic comedy
+
+格兰维尔第一次拍卖老宅，留下遗嘱的竟然是那座老宅的大门钥匙。
+
+At Granville’s first house auction the will came from the key to the front door.
+
+### 375 · [元年异闻 · 广告位只租一滴雨 / Year One · One Raindrop of Advertising](../neonfall/year-one.md)
+
+霓光市 / Neonfall　｜　街头骗局 · 光学异闻 / Street con, a trick of the light
+
+霓光市第一块广告牌只有雨点那么大。有人在里面卖船，有人在里面过了一生。
+
+The first billboard in Neonfall was the size of a raindrop. Someone sold boats in it. Someone else lived a lifetime.
+
+### 376 · [元年异闻 · 给一盏灯取名 / Year One · A Name for a Light](../northwick/year-one.md)
+
+诺斯维克市 / Northwick　｜　极夜邮路 · 雪地追踪 / Polar mail, tracking in snow
+
+没有太阳的第三个月，北边三个聚落同时亮起一盏绿灯。邮车误打误撞，开进了第四个。
+
+Third month without sun. Three settlements show the same green light. The mail cart blunders into a fourth.

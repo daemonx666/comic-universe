@@ -127,3 +127,7 @@ Ten-year-old child with straight bangs, bright yellow raincoat and red rain boot
 ---
 
 [地球历 242 年 · 假设未来 / Possible future · 242 · 三秒钟试镜 / The Three-Second Audition](../shelf/long-blink.md)
+
+---
+
+[地方传说 / Local legend · 元年异闻 · 广告位只租一滴雨 / Year One · One Raindrop of Advertising](../neonfall/year-one.md)

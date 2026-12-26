@@ -119,3 +119,7 @@ Stocky 71-year-old man with rounded shoulders, white beard, faded blue dungarees
 ---
 
 [地球历 242 年 · 假设未来 / Possible future · 242 · 月亮指认了我 / The Moon Picked Me Out](../shelf/the-last-correction.md)
+
+---
+
+[地方传说 / Local legend · 元年异闻 · 一把钥匙的遗产 / Year One · The Estate of a Key](../granville/year-one.md)

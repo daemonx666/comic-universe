@@ -111,3 +111,7 @@ At her sister’s door Sigrid remembers the line she rehearsed for six years. �
 ---
 
 [地球历 242 年 · 假设未来 / Possible future · 242 · 今天把整座城寄出去 / The Day We Mailed the City](../shelf/the-city-posts-itself.md)
+
+---
+
+[地方传说 / Local legend · 元年异闻 · 给一盏灯取名 / Year One · A Name for a Light](../northwick/year-one.md)
