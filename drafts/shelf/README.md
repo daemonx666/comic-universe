@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35)
 
 ## 连载顺序 / Reading order
 
@@ -41,6 +41,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **错误博士 · 最后一个普通人 / Dr. Error · The Last Ordinary Human**　[291](../tidehaven/ordinary-one.md) → [292](../tidehaven/ordinary-two.md) → [293](../tidehaven/ordinary-three.md) → [294](../tidehaven/ordinary-four.md) → [295](../tidehaven/ordinary-five.md) → [296](../tidehaven/ordinary-six.md) → [297](../tidehaven/ordinary-seven.md) → [298](../tidehaven/ordinary-eight.md) → [299](../tidehaven/ordinary-nine.md) → [300](../tidehaven/ordinary-ten.md)
 - **飞行学校 / The Flight School**　[311](../shelf/southbound-bus.md) → [312](../shelf/weigh-in-at-dusk.md) → [313](../shelf/the-test-pilot.md) → [314](../shelf/wash-the-window.md) → [315](../shelf/haircut-on-the-cliff.md) → [316](../shelf/kito-in-a-cloud.md) → [317](../shelf/stunt-double-school.md) → [318](../shelf/stand-on-the-ceiling.md) → [319](../shelf/the-north-wall.md) → [320](../shelf/thursday-service.md)
 - **雪线以下 / Below the Snow Line**　[331](../shelf/seven-in-the-snow.md) → [332](../shelf/claw-outside.md) → [333](../shelf/jam-in-the-glove.md) → [334](../shelf/salt-by-the-bed.md) → [335](../shelf/seventeen-nights.md) → [336](../shelf/hans-eight.md) → [337](../shelf/let-me-wear-you.md) → [338](../shelf/seventeen-straps.md) → [339](../shelf/turn-the-bear-around.md) → [340](../shelf/below-the-snow.md)
+- **铁雨 / Iron Rain**　[341](../shelf/the-twelfth-rail.md) → [342](../shelf/tear-it-up.md) → [343](../shelf/four-seconds-of-braking.md)
 
 <a id="vol-01"></a>
 
@@ -2897,3 +2898,31 @@ Dozens of metres of packed snow over the exit. The crew plans to dig in. Mist wa
 发车以前，司机要求全车让出两个空座。她的车票上一个名字也没有，只有两行被雪水泡开的字。
 
 Before leaving the driver asks for two empty seats. No names on her tickets. Two lines of ink blurred by melted snow.
+
+<a id="vol-35"></a>
+
+## 35　铁雨 / Iron Rain
+
+### 341 · [铁雨 Ⅰ · 十二步以外 / Iron Rain I · Beyond Step Twelve](../shelf/the-twelfth-rail.md)
+
+铁栈市 / Ironreach　｜　科技英雄 · 首飞 / Tech hero, maiden flight
+
+霍朔花了十年造一条只够走十二步的铁路。第一次穿上它，脚底那截铁轨就被一个卖废品的女孩赊走了。
+
+Sol spent ten years building a railway twelve steps long. On its first outing a scrap dealer bought the track from under his feet on credit.
+
+### 342 · [铁雨 Ⅱ · 请您先砸坏它 / Iron Rain II · Please Break It First](../shelf/tear-it-up.md)
+
+铁栈市 / Ironreach　｜　工程对决 · 原型拆件 / Engineering duel, teardown
+
+每天早上，祁芳上班的第一件事是亲手砸坏一件自家产品。今天她把锤子交给了陶九。
+
+Fran starts every morning by breaking something her company made. Today she gives Jo the hammer.
+
+### 343 · [铁雨 Ⅲ · 离墙四秒 / Iron Rain III · Four Seconds to the Wall](../shelf/four-seconds-of-braking.md)
+
+铁栈市 / Ironreach　｜　工业救援 · 动作 / Industrial rescue, action
+
+城里最快的装甲躺在地上，右脚被锤扁。整间工厂里只剩下一件东西能跑过列车。
+
+The city’s fastest suit lies on the floor with one crushed foot. Only one thing in the shop can outrun a train.
