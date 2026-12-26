@@ -203,3 +203,27 @@ He could stop a train with his first blow. He hasn’t dared touch his granddaug
 拍卖师出售一套西装。看房请在周四下午，从第二颗纽扣进入。
 
 A suit goes to auction. Viewings on Thursdays through the second button.
+
+### 024 · [缺考之王 / King of Absence](../shelf/class-photo.md)
+
+南榆市 / South Elm　｜　校园群像 · 叙事诡计 / Campus ensemble, unreliable narrator
+
+毕业照里少了一位同学。全班都想证明少掉的那个人是自己。
+
+A pupil is missing from the class portrait. Every last student wants to be the one who isn’t there.
+
+### 025 · [她身上有家乡的气味 / She Smells Like Home](../shelf/perfume.md)
+
+香樟市 / Camphor　｜　外星人 · 奢侈品黑色电影 / Alien perfume noir
+
+一位融入人类社会的异星难民，靠出售已经灭绝的家乡发财。顾客开始拒绝返回地球。
+
+A refugee makes a fortune selling the scent of her extinct home. Her customers refuse to return to Earth.
+
+### 026 · [甲方要求人山人海 / The Client Wants a Crowd](../shelf/crowd.md)
+
+棱镜市 / Prism City　｜　群体异能 · 反派创业史 / Crowd power, a villain in business
+
+她租给别人十万人的欢呼。第一次有人来租一场诚心诚意的沉默。
+
+She rents out the cheers of a hundred thousand. Someone wants to hire a minute of sincere silence.
