@@ -131,3 +131,7 @@ The news vendor said, “I don’t think you ever paid the fellow downstairs.”
 头顶的水泥板上，慢慢伸进来一只戴白手套的左手。
 
 A left hand in a white glove reached slowly through the concrete overhead.
+
+---
+
+[下一回 / Continue · 向老朋友开火 Ⅳ · 左右手 / Friendly Fire IV · Right and Left](../shelf/white-gloves.md)

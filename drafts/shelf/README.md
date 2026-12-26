@@ -48,7 +48,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **王车易位 / Castling**　[365](../shelf/black-to-move.md) → [366](../shelf/no-more-tickets.md)
 - **请牵好您的星球 / Keep Your Planet on a Lead**　[367](../shelf/on-a-lead.md) → [368](../shelf/home-planet-guru.md)
 - **猎手的心脏 / The Hunter’s Heart**　[369](../shelf/the-second-pulse.md) → [370](../shelf/the-heart-runs.md)
-- **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md)
+- **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md) → [394](../shelf/white-gloves.md) → [395](../shelf/west-pit.md) → [396](../shelf/pencil-on-the-door.md)
 
 <a id="vol-01"></a>
 
@@ -3353,3 +3353,27 @@ Ben arrives a heartbeat before a lethal blow can land on a wearer. For ten years
 摄影师翻出九十天前的照片。英雄在同一秒救了两个相隔八公里的人。两人都没回家。
 
 Yuki checks a photo from ninety days ago. The guardian saved two people eight kilometres apart in a single second. Neither came home.
+
+### 394 · [向老朋友开火 Ⅳ · 左右手 / Friendly Fire IV · Right and Left](../shelf/white-gloves.md)
+
+铜原市 / Bronze Plain　｜　双线追踪 · 交换诡计 / Two trails, swap trick
+
+罗蕊在一间面馆摆了五颗钮扣，叫老板把汤端远一点。十年前那场事故，今天谁也不想再演一遍。
+
+Ruri sets out five buttons in a noodle shop. Keep the broth back, please. Nobody wants to repeat what happened ten years ago.
+
+### 395 · [向老朋友开火 Ⅴ · 那天没人救他 / Friendly Fire V · No One Saved Him That Day](../shelf/west-pit.md)
+
+铜原市 / Bronze Plain　｜　矿难回放 · 原点 / The first rescue revisited
+
+关北坚称第一次交换救的是罗蕊。四名被关起来的证人却在十年前见过他的第六枚纽扣。
+
+Ben insists his first swap saved Ruri. Four prisoners saw a sixth button ten years ago.
+
+### 396 · [向老朋友开火 Ⅵ · 铅笔从没削过 / Friendly Fire VI · Never Sharpened](../shelf/pencil-on-the-door.md)
+
+铜原市 / Bronze Plain　｜　父子往事 · 记忆 / Father and son, memory
+
+关北知道父亲姓谭。他不记得每次救人回来，都有个男人拿铅笔在门上做记号。
+
+Ben knows his father’s surname was Tan. He doesn’t remember the man who marked the door with a pencil every time he came home.
