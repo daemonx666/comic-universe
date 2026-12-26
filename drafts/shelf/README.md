@@ -46,6 +46,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **六具空壳 / Six Empty Skins**　[361](../shelf/six-skins.md) → [362](../shelf/seventh-heel.md)
 - **请压住我哥 / Hold My Brother Down**　[363](../shelf/shelf-stackers.md) → [364](../shelf/heavy-checkout.md)
 - **王车易位 / Castling**　[365](../shelf/black-to-move.md) → [366](../shelf/no-more-tickets.md)
+- **请牵好您的星球 / Keep Your Planet on a Lead**　[367](../shelf/on-a-lead.md) → [368](../shelf/home-planet-guru.md)
 
 <a id="vol-01"></a>
 
@@ -3122,3 +3123,19 @@ The governor is down twenty-eight games. Before dawn on game twenty-nine she ste
 没有人比睡在市政厅台阶下的流浪汉更清楚，一座政府大楼夜里会把哪些门留给猫。
 
 Nobody knows which doors City Hall leaves open for cats better than the man sleeping under the steps.
+
+### 367 · [请牵好您的星球 Ⅰ · 第一次遛地球 / Keep Your Planet on a Lead I · First Time Walking Earth](../shelf/on-a-lead.md)
+
+鹭城市 / Egret Bay　｜　异星动物 · 都市冒险 / Alien pets, urban adventure
+
+尤里只想知道这单算遛一只还是两只。牵引绳那头的外星动物，已经把整座小公园长在了自己背上。
+
+Yuri needs to know whether to bill for one pet or two. The offworld animal has grown the whole neighborhood park on its back.
+
+### 368 · [请牵好您的星球 Ⅱ · 你把家吃掉了吗 / Keep Your Planet on a Lead II · Did You Eat Your Home?](../shelf/home-planet-guru.md)
+
+鹭城市 / Egret Bay　｜　宇宙救援 · 失宠 / Cosmic rescue, abandonment
+
+宠物妈妈说这团毛是从故乡跑掉的。古鲁用五根爪子比画了半天，尤里总算明白，跑掉的是那颗故乡。
+
+Pet Mother says the furball ran away from home. After a long pantomime with five claws Yuri realizes it was home that ran away.
