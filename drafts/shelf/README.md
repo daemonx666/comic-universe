@@ -1786,3 +1786,11 @@ She can put one hand on each side of the strait. The first time she uses both in
 救援站的最后一个人类员工退休了。站里的狗接了第一个报警电话，一小时后带回来一座出事的山。
 
 The last human at the rescue station retires. A dog takes the first call. One hour later the team brings back a mountain in distress.
+
+### 210 · [野生英雄社 · 请把第十页撕掉 / Heroes in the Wild · Tear Out Page Ten](../shelf/editor-wild.md)
+
+洛角市 / Lockhorn　｜　学生办刊 · 身份悬疑 / A school zine, secret identities
+
+全校最畅销的英雄杂志卖出了二百份。有人用其中一份，找到了九个英雄不准备公开的住址。
+
+The school’s best-selling hero zine moves two hundred copies. Someone uses one to find the private addresses of nine heroes.
