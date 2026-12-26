@@ -1569,3 +1569,27 @@ A human teenager sends his withdrawal letter offworld. Three days later a two-ki
 顾闻声背得出八年前那封感谢信里的每一个字。写信的人说，他漏了背面。
 
 Adrian Gu knows every word of an eight-year-old thank-you letter. Its author says he missed the back.
+
+### 184 · [住在十二路第二排的人 / Second Row on the Twelve](../shelf/pay-to-bearer.md)
+
+榆湾市 / Elmwick　｜　街头英雄 · 汇款附言 / Street hero, money orders
+
+姐姐每个月都收到弟弟寄来的三十块钱。她第一次去看弟弟的新家，上车先刷了张公交卡。
+
+Every month a woman gets thirty credits from her brother. Her first visit to his new home begins with a transit fare.
+
+### 185 · [第二遍请读给我听 / Read It to Me the Second Time](../shelf/unread-once.md)
+
+云桥市 / Cloudspan　｜　地外恋曲 · 一次性情书 / Offworld romance in disposable letters
+
+他们相爱十年，彼此只写过一封情书。今天要离婚了，第一次约好一起读完。
+
+Ten years in love. One letter between them. On the day of their divorce they agree to finish reading it together.
+
+### 186 · [头盔写给驾驶员的遗书 / A Helmet’s Last Letter to Its Pilot](../shelf/letter-from-a-helmet.md)
+
+上礁市 / Highreef　｜　科技英雄 · 机载日志 / Tech hero, a flight log
+
+第九次坠海以前，装甲里最便宜的一块零件把它的遗产分给了七位驾驶员。
+
+Before its ninth crash into the sea, the cheapest part of a flight suit divides its estate among seven pilots.
