@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18)
 
 ## 连载顺序 / Reading order
 
@@ -26,6 +26,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **拖星人 / Starhauler**　[131](../shelf/parking-ticket.md) → [132](../shelf/bead-seat.md) → [133](../shelf/mile-minus-one.md) → [134](../shelf/call-the-yard.md) → [135](../shelf/deep-water.md)
 - **眼底枪手 / The Gun Behind Your Eye**　[139](../shelf/first-look.md) → [140](../shelf/photo-finish.md)
 - **两面营业 / Double Shift**　[161](../shelf/always-open.md) → [162](../shelf/folding-door.md) → [163](../shelf/freezer-b.md) → [164](../shelf/spare-finger.md) → [165](../shelf/lost-seven.md) → [166](../shelf/employee-of-night.md) → [167](../shelf/four-bottles.md) → [168](../shelf/exit-sign.md) → [169](../shelf/last-audience.md) → [170](../shelf/day-shift.md)
+- **压舱石 · 松浦离地 / Ballast · Pinewater Rises**　[171](../shelf/first-meter.md) → [172](../shelf/sky-pool.md)
 
 <a id="vol-01"></a>
 
@@ -1454,3 +1455,23 @@ Three Will Howes, two Lous and a dog that’s never seen its own tail are locked
 荀露在清晨五点半收到了辞职信。发给上一班的她，署名是下一班的她。
 
 At half past five Lou gets a resignation letter. From the next Lou to the previous one.
+
+<a id="vol-18"></a>
+
+## 18　城市危机 / Cities in Peril
+
+### 171 · [松浦离地 Ⅰ · 全班不许跳 / Pinewater Rises I · Nobody Jump](../shelf/first-meter.md)
+
+松浦市 / Pinewater　｜　超人系 · 灾难开场 / Superhuman disaster
+
+老师喊了预备。四十个孩子同时跳起来，脚下的城市比他们跳得更高。
+
+At the whistle forty kids jump at once. The city beneath them jumps higher.
+
+### 172 · [松浦离地 Ⅱ · 六条泳道没有水 / Pinewater Rises II · Six Empty Lanes](../shelf/sky-pool.md)
+
+松浦市 / Pinewater　｜　高空泳池 · 动作分镜 / A pool in free flight
+
+洪百川三年前封存了最后一根撑竿。今天他要跳的横杆是游泳馆的屋顶。
+
+Beck retired his last pole three years ago. His bar today is the roof of a swimming pool.
