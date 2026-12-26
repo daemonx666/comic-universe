@@ -28,6 +28,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **两面营业 / Double Shift**　[161](../shelf/always-open.md) → [162](../shelf/folding-door.md) → [163](../shelf/freezer-b.md) → [164](../shelf/spare-finger.md) → [165](../shelf/lost-seven.md) → [166](../shelf/employee-of-night.md) → [167](../shelf/four-bottles.md) → [168](../shelf/exit-sign.md) → [169](../shelf/last-audience.md) → [170](../shelf/day-shift.md)
 - **压舱石 · 松浦离地 / Ballast · Pinewater Rises**　[171](../shelf/first-meter.md) → [172](../shelf/sky-pool.md) → [173](../shelf/thief-below.md) → [174](../shelf/last-centimeter.md)
 - **错误博士 · 退货之夜 / Dr. Error · Many Happy Returns**　[175](../shelf/return-slip.md) → [176](../shelf/empty-drawer.md) → [177](../shelf/receipt-end.md)
+- **千人龙 / The Thousandfold Dragon**　[178](../shelf/last-scale.md) → [179](../shelf/dragon-zero.md) → [180](../shelf/dragon-dance.md)
 
 <a id="vol-01"></a>
 
@@ -1516,3 +1517,27 @@ Aftercare offers to turn the ferry around for two million. Evan offers two credi
 一百二十件一模一样的演出服在车上。一个口袋里收过一块钱。找出这个口袋以前，得先替一台洗衣机打卡上班。
 
 A hundred and twenty identical choir uniforms. One pocket once held one credit. Before hunting down that pocket, someone needs to clock a washing machine in for work.
+
+### 178 · [千人龙 Ⅰ · 我的本事只有指甲大 / The Thousandfold Dragon I · A Talent the Size of a Nail](../shelf/last-scale.md)
+
+悬灯市 / Lantern Reach　｜　彗尾辐照 · 城市变异 / Comet fallout, a city mutates
+
+体检报告说，高丹的变异程度为千分之一。怪兽破水的那一刻，她才知道自己是哪个一千的第一份。
+
+Dani’s mutation is rated at one part per thousand. When a monster breaks the surface she finds out what the other 999 parts are.
+
+### 179 · [千人龙 Ⅱ · 谁有资格喊停 / The Thousandfold Dragon II · Who Can Call a Halt?](../shelf/dragon-zero.md)
+
+悬灯市 / Lantern Reach　｜　群体变身 · 两个指挥 / A thousand bodies, two commanders
+
+龙首命令往东。九百九十九片鳞里有一片拒绝了。剩下的九百九十八片，第一次听见有人说痛。
+
+The head orders a turn east. One of the other 999 scales refuses. The remaining 998 hear somebody say it hurts.
+
+### 180 · [千人龙 Ⅲ · 第一回舞龙 / The Thousandfold Dragon III · Our First Dragon Dance](../shelf/dragon-dance.md)
+
+悬灯市 / Lantern Reach　｜　辐照怪兽 · 千人终章 / Monster fight, a thousand lives
+
+整条龙脱落在地。它的第一千名舞者只有六岁大，从出生起就没下过床。
+
+The dragon comes off like a shed skin. Its thousandth dancer is six years old. She has never left her bed.
