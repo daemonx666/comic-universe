@@ -96,9 +96,9 @@ Chopsticks in and out. Button three in.
 
 ## 四个人，五颗扣子 / Four people, five buttons
 
-跑者和清扫工是最后一组被送进去的。酒红跟报贩早就在里面了。燕铭跟林立各自换过多少人，连他们自己都数不清。
+跑者和清扫工是最后一组靠交换送进去的人。酒红当时已经在里面。报贩是三天前才被燕铭押进去的，走的是运货井。燕铭跟林立各自换过多少人，连他们自己都数不清。
 
-Runner and cleaner were the last pair sent in. Claret and the news vendor were already inside. Neither man had kept count of earlier exchanges.
+Runner and cleaner went in on the last two swaps. Claret was already inside. Yann took the news vendor down the freight shaft just three days ago. Neither man had kept count of earlier exchanges.
 
 「小哨那一颗是怎么来的？」
 
@@ -108,9 +108,9 @@ Runner and cleaner were the last pair sent in. Claret and the news vendor were a
 
 Yann turned over the first button. Hollow. Just a false back in lead foil.
 
-「我把一颗真的塞给了他爸。林立把小孩藏进送报车，从运货井送了进去。他一看见他爸的手势，就，紧紧抱住你。等着谁有一天能把你换出去。」
+「三天前我把一号真扣塞给了他爸。今天林立发现小孩藏在送报车里，照样把车放了下去。他一看见他爸的手势，就紧紧抱住你，等人把你换出去。」
 
-“I slipped a real one to his dad. Fitz hid the kid in the news cart and sent him down the freight shaft. Kid saw the signal. Held tight to you. Waiting for someone to get you out.”
+“Three days ago I slipped his dad the real number one. Today Fitz spotted the kid hiding in the paper cart. Sent it down anyway. Kid saw the signal. Held tight to you and waited for someone to get you out.”
 
 ## 署长办公室，地下二层 / Commissioner’s office, two levels down
 

@@ -80,7 +80,7 @@ A hammer came out beneath his arm and smashed the brace.
 
 Jo looked up from the jump seat. “That steel didn’t grow out of you.”
 
-护套里掉出来一粒小小的继电器，正是早上从试验台上抢走的两枚当中被装进了右靴的那枚。白金丝已经烧化了一半。里面一条红线路线眼熟得很，跟萨奇手掌里的纹路一模一样。
+护套里掉出一枚继电器。早上萨奇从试验台抢走两枚，这一枚就来自霍朔的右靴。白金丝已经熔了大半，底下露出一圈红纹，跟萨奇的掌纹一模一样。
 
 A tiny relay fell from the brace. The right boot component stolen from the bench that morning. Half the platinum burned off. A red pattern inside as familiar as the lines of Sacha’s palm.
 
@@ -92,9 +92,9 @@ A tiny relay fell from the brace. The right boot component stolen from the bench
 
 “I turned mine in when I quit!”
 
-「你交的是左靴里那只假的。真的装在你今天抢回来的右靴里，一直少了颗签退用的螺帽。」
+「你交回去的展示件，后来装进了霍朔的左靴。真正的钥匙就是你今天从右靴里抢回来的这枚，一直少了颗签退用的螺帽。」
 
-“You turned in the fake from the left boot. The real one you stole back today was in Sol’s right. It’s missing the nut that signs you out.”
+“You handed back the display dummy. It ended up in Sol’s left boot. The real one you stole back today was in Sol’s right. It’s missing the nut that signs you out.”
 
 ## 第一颗螺帽 / The first nut
 

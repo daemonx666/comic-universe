@@ -48,9 +48,9 @@ I fitted Kito’s crutches for the ice and left Lena an evacuation route. Needle
 
 Then I went through the aft window.
 
-我认识这地方。十三年前，外墙清洁公司的吊篮把我从四十六楼放下去。放到三十三楼，眼前有人拉开窗帘。窗子里头一座雪山，一个小伙子举着我的学生证件照，问我还招不招生。
+我认识这地方。十三年前，外墙清洁公司的吊篮把我从四十六楼放下去。放到三十三楼，眼前有人拉开窗帘。窗内墙上贴着一张雪山的大幅航拍照，玻璃上描着山的轮廓。一个小伙子拿出我的旧学生证件照，问我还招不招生。一年以后我才从楼顶看见真的绵山。
 
-I knew the place. Thirteen years ago the window crew lowered me from floor forty-six. At thirty-three someone drew the curtains. A mountain of snow. A boy held up my old student photograph. Was I still taking pupils?
+I knew the place. Thirteen years ago the window crew lowered me from floor forty-six. At thirty-three someone drew the curtains. A giant aerial photograph of the snowy mountain on the wall, its outline traced on the window. A boy held up my old student photograph. Was I still taking pupils? A year later I saw the real Mount Fleece from the roof.
 
 那个孩子叫郁珩。
 

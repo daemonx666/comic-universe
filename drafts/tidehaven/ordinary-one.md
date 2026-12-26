@@ -52,7 +52,7 @@ Old Port, Tidehaven. September 17, Earth Year 217. A standalone candidate for ca
 
 | 格 | 画面与对白 | Action and dialogue |
 | --- | --- | --- |
-| 1 | 特写。试验同意书上，陈一舟把「自愿参加」四个字底下的空格画大了一倍。 | Close. Evan doubles the space below I VOLUNTEER. |
+| 1 | 特写。试验同意书上印着「全期六十小时」。陈一舟把「自愿参加」四个字底下的空格画大了一倍。 | Close on the consent form. FULL PROGRAM, SIXTY HOURS. Evan doubles the space below I VOLUNTEER. |
 | 2 | 唐汐探头看。「你又加什么？」 | Nora leans over. “Adding what now?” |
 | 3 | 「中途退出，按小时付钱。」「人家能答应？」 | “Pro rata if I drop out.” “They going to agree?” |
 | 4 | 一只布满黑油的左手推过来一支笔。「能。担心谁舍不得退出？」 | A left hand ringed with grease slides over a pen. “Yes. Who’s going to need the money that badly?” |

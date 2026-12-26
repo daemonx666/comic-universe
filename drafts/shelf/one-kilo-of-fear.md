@@ -66,9 +66,9 @@ Eli found three tenths of a gram in a mouthguard last year. Three members-only g
 
 ## 复称 / Check weight
 
-纸袋上了秤。零点零零零。
+石易见纸袋瘪成一片，伸手按了去皮。秤上显示，净重零点零零零。
 
-Bag on the scale. 0.000.
+Eli saw the bag lying flat and tared out the paper. Net contents 0.000.
 
 王队长把档案室的门锁上。卢巴脱了制服，口袋全部翻了出来。石易一口咬住秤盘，留下两枚月牙印。
 

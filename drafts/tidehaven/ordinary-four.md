@@ -78,7 +78,7 @@ Twenty-one. Retired diver. Hector’s daughter. Short blue hair. Enamel swallow 
 | 格 | 画面与对白 | Action and dialogue |
 | --- | --- | --- |
 | 1 | 白鹤「我知道。」 | Hector. “I know.” |
-| 2 | 墙后。配对的左手朝着一只巨大的飞轮，漆成白色的钢圈已经磨出一道黑沟。 | Behind the wall the paired left palm faces a great flywheel. A dark groove worn through white paint. |
+| 2 | 墙后。旧手套的编号是「215 年，原型」。配对的左手朝着一只巨大的飞轮，漆成白色的钢圈已经磨出一道黑沟。 | Behind the wall. Serial number on the old glove, YEAR 215, PROTOTYPE. Its paired left palm faces a great flywheel. A dark groove worn through white paint. |
 | 3 | 飞轮下方是两把椅子。一把坐塌了，一把椅子上还摆着未拆封的运动饮料。 | Two chairs below. One seat worn through. One unopened sports drink on the other. |
 | 4 | 白鹤「这两年我有时候在想，要是当时我再眨一下眼就好了。」 | Hector. “Two years thinking if only I’d blinked.” |
 

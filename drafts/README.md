@@ -1,6 +1,6 @@
 # 漫画草稿区 · Comic drafts
 
-[《寂静之城》56 页分镜 / City of Silence](tidehaven/city-of-silence.md) · [十城逐格脚本 / Ten scripts](shelf/ISSUES.md) · [新作书架 / New stories](shelf/README.md) · [四格书架 / Four-panel comics](shelf/STRIPS.md) · [临潮三案 / Tidehaven](tidehaven/CASES.md) · 选读 / Picks [001–100](shelf/PICKS.md) · [101–200](shelf/PICKS2.md) · [201–300](shelf/PICKS3.md) · [题材和角色 / Themes and cast](shelf/FINDER.md)
+[《寂静之城》56 页分镜 / City of Silence](tidehaven/city-of-silence.md) · [十城逐格脚本 / Ten scripts](shelf/ISSUES.md) · [新作书架 / New stories](shelf/README.md) · [四格书架 / Four-panel comics](shelf/STRIPS.md) · [临潮三案 / Tidehaven](tidehaven/CASES.md) · 选读 / Picks [001–100](shelf/PICKS.md) · [101–200](shelf/PICKS2.md) · [201–300](shelf/PICKS3.md) · [301–400](shelf/PICKS4.md) · [题材和角色 / Themes and cast](shelf/FINDER.md)
 
 **[十城群像 · Ten City Lineups](CAST.md)**　10 张设定图 · 41 位角色 / 10 illustrations · 41 characters
 
