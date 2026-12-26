@@ -50,7 +50,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **猎手的心脏 / The Hunter’s Heart**　[369](../shelf/the-second-pulse.md) → [370](../shelf/the-heart-runs.md)
 - **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md) → [394](../shelf/white-gloves.md) → [395](../shelf/west-pit.md) → [396](../shelf/pencil-on-the-door.md) → [397](../shelf/the-forty-per-cent.md) → [398](../shelf/my-name-is-ruri.md) → [399](../shelf/red-parasol-two.md) → [400](../shelf/ordinary-meal.md)
 - **寂静之城 · 逐格版 / City of Silence · Panel Script**　[401](../tidehaven/silence-01.md) → [402](../tidehaven/silence-02.md) → [403](../tidehaven/silence-03.md) → [404](../tidehaven/silence-04.md) → [405](../tidehaven/silence-05.md) → [406](../tidehaven/silence-06.md) → [407](../tidehaven/silence-07.md) → [408](../tidehaven/silence-08.md) → [409](../tidehaven/silence-09.md) → [410](../tidehaven/silence-10.md)
-- **云上的地址 / Address Above the Clouds**　[411](../langu/clouds-01.md) → [412](../langu/clouds-02.md) → [413](../langu/clouds-03.md) → [414](../langu/clouds-04.md) → [415](../langu/clouds-05.md) → [416](../langu/clouds-06.md)
+- **云上的地址 / Address Above the Clouds**　[411](../langu/clouds-01.md) → [412](../langu/clouds-02.md) → [413](../langu/clouds-03.md) → [414](../langu/clouds-04.md) → [415](../langu/clouds-05.md) → [416](../langu/clouds-06.md) → [417](../langu/clouds-07.md) → [418](../langu/clouds-08.md) → [419](../langu/clouds-09.md)
 
 <a id="vol-01"></a>
 
@@ -3547,3 +3547,27 @@ Lan takes the stage with a cue card supplied by the magician. It says there isn�
 装满藏品的拍卖厅本身也能成为藏品。封格打算两手各接一样，把他的客人和他的邮票一并带走。
 
 An auction room full of treasures can itself be a treasure. Felix plans to take both the customers and the stamps, one catch in each hand.
+
+### 417 · [云上的地址 07 · 请勿走动 / Address Above the Clouds 07 · Please Stay Where You Are](../langu/clouds-07.md)
+
+岚谷市 / Langu　｜　岚谷第二案 · 空中奇盗 / Langu II, an aerial caper · P25–28 · 21 格 / 21 panels
+
+乔岚在半空里找到两张邮票。只有一张肯乖乖站在她的脚印上。
+
+Lan finds two stamps in the air. Only one will stay put on a footprint.
+
+### 418 · [云上的地址 08 · 从里面开 / Address Above the Clouds 08 · Open from Inside](../langu/clouds-08.md)
+
+岚谷市 / Langu　｜　岚谷第二案 · 空中奇盗 / Langu II, an aerial caper · P29–32 · 21 格 / 21 panels
+
+门上写着从里头拧一下就能回家。能看清这行字的人，全在门外。
+
+A turn of the handle from inside will take the room home. The only people who can read that instruction are outside.
+
+### 419 · [云上的地址 09 · 最后一场逃脱 / Address Above the Clouds 09 · One Last Escape](../langu/clouds-09.md)
+
+岚谷市 / Langu　｜　岚谷第二案 · 空中奇盗 / Langu II, an aerial caper · P33–36 · 21 格 / 21 panels
+
+集邮家最后一场戏，观众知道他会掉到哪里。只有他自己还不知道。
+
+For the Philatelist’s final act the whole audience knows where he’ll land. Only the magician has no idea.

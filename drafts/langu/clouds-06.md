@@ -91,3 +91,7 @@ Let the standing mirror fool the reader before the man in the hat. Nine stamps a
 | 3 | 章弥从他手臂底下钻过去，握住了一号。封格手指一松，装着客人的第十二号也飞了出去。 | Miri ducks under his arm and gets number one. He loosens his fingers. Twelve with all the guests goes flying too. |
 | 4 | 三枚邮票有了三条路。乔岚看一眼自己的左手。上面还有木伯给的零钱。 | Three stamps on three paths. Lan checks her left hand. Still has Mo’s coins. |
 | 5 | 她把硬币往下撒。硬币坠入云雾，尾迹拐了个弯。最外面那道雾气翻卷着往上走。乔岚跨出栏杆。「替我数！」 | She scatters the coins below. Their trails in the cloud bend. The outermost wisp curls upward. Lan steps over the rail. “Count for me!” |
+
+---
+
+[下一回 / Continue · 云上的地址 07 · 请勿走动 / Address Above the Clouds 07 · Please Stay Where You Are](../langu/clouds-07.md)
