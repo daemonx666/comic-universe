@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40)
 
 ## 连载顺序 / Reading order
 
@@ -48,6 +48,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **王车易位 / Castling**　[365](../shelf/black-to-move.md) → [366](../shelf/no-more-tickets.md)
 - **请牵好您的星球 / Keep Your Planet on a Lead**　[367](../shelf/on-a-lead.md) → [368](../shelf/home-planet-guru.md)
 - **猎手的心脏 / The Hunter’s Heart**　[369](../shelf/the-second-pulse.md) → [370](../shelf/the-heart-runs.md)
+- **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md)
 
 <a id="vol-01"></a>
 
@@ -3324,3 +3325,31 @@ The city wants a statue of a hero defeating evil. Needed, someone willing to lie
 招聘会结束，清洁员在台下捡到九份不属于这座城市的履历。第十份照片上是刚主持了整场面试的那个人。
 
 After the job fair the cleaner finds nine applications from other cities. The tenth photograph shows the man who interviewed everyone.
+
+<a id="vol-40"></a>
+
+## 40　向老朋友开火 / Friendly Fire
+
+### 391 · [向老朋友开火 Ⅰ · 给署长一朵花 / Friendly Fire I · A Flower for the Commissioner](../shelf/the-parasol-shot.md)
+
+铜原市 / Bronze Plain　｜　城市悬疑 · 公开行刺 / Urban mystery, public attack
+
+守护英雄失踪第九十天，他的老搭档买了张第一排的票。等到全城都在看，她朝公共安全署长开了一炮。
+
+On the ninetieth day of the guardian’s disappearance his former partner buys a front-row ticket. With the whole city watching she fires at the commissioner.
+
+### 392 · [向老朋友开火 Ⅱ · 五只扣子 / Friendly Fire II · Five Buttons](../shelf/the-button-trick.md)
+
+铜原市 / Bronze Plain　｜　超人规则 · 搭档决裂 / Superhuman rules, partnership lost
+
+关北能在致命一击前赶到佩戴者身边。十年来没有人追问，原来站在那里的受害者去了哪儿。
+
+Ben arrives a heartbeat before a lethal blow can land on a wearer. For ten years no one has asked where the victim goes.
+
+### 393 · [向老朋友开火 Ⅲ · 看看另一头 / Friendly Fire III · Look at the Other End](../shelf/check-the-other-end.md)
+
+铜原市 / Bronze Plain　｜　秘密监禁 · 新闻摄影 / Secret detention, press photography
+
+摄影师翻出九十天前的照片。英雄在同一秒救了两个相隔八公里的人。两人都没回家。
+
+Yuki checks a photo from ninety days ago. The guardian saved two people eight kilometres apart in a single second. Neither came home.
