@@ -40,7 +40,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **故乡在地球 / Earth Is Home**　[281](../shelf/the-baby-at-the-stop.md) → [282](../shelf/twenty-eight-lunches.md) → [283](../shelf/bugle-in-the-freezer.md) → [284](../shelf/four-hands-for-lunch.md) → [285](../shelf/evacuation-test.md) → [286](../shelf/last-war-prize.md) → [287](../shelf/attendance-at-the-quay.md) → [288](../shelf/the-passenger-list.md) → [289](../shelf/last-flight-of-skiff.md) → [290](../shelf/bring-some-thread.md)
 - **错误博士 · 最后一个普通人 / Dr. Error · The Last Ordinary Human**　[291](../tidehaven/ordinary-one.md) → [292](../tidehaven/ordinary-two.md) → [293](../tidehaven/ordinary-three.md) → [294](../tidehaven/ordinary-four.md) → [295](../tidehaven/ordinary-five.md) → [296](../tidehaven/ordinary-six.md) → [297](../tidehaven/ordinary-seven.md) → [298](../tidehaven/ordinary-eight.md) → [299](../tidehaven/ordinary-nine.md) → [300](../tidehaven/ordinary-ten.md)
 - **飞行学校 / The Flight School**　[311](../shelf/southbound-bus.md) → [312](../shelf/weigh-in-at-dusk.md) → [313](../shelf/the-test-pilot.md) → [314](../shelf/wash-the-window.md) → [315](../shelf/haircut-on-the-cliff.md) → [316](../shelf/kito-in-a-cloud.md) → [317](../shelf/stunt-double-school.md) → [318](../shelf/stand-on-the-ceiling.md) → [319](../shelf/the-north-wall.md) → [320](../shelf/thursday-service.md)
-- **雪线以下 / Below the Snow Line**　[331](../shelf/seven-in-the-snow.md) → [332](../shelf/claw-outside.md) → [333](../shelf/jam-in-the-glove.md) → [334](../shelf/salt-by-the-bed.md) → [335](../shelf/seventeen-nights.md) → [336](../shelf/hans-eight.md) → [337](../shelf/let-me-wear-you.md) → [338](../shelf/seventeen-straps.md) → [339](../shelf/turn-the-bear-around.md)
+- **雪线以下 / Below the Snow Line**　[331](../shelf/seven-in-the-snow.md) → [332](../shelf/claw-outside.md) → [333](../shelf/jam-in-the-glove.md) → [334](../shelf/salt-by-the-bed.md) → [335](../shelf/seventeen-nights.md) → [336](../shelf/hans-eight.md) → [337](../shelf/let-me-wear-you.md) → [338](../shelf/seventeen-straps.md) → [339](../shelf/turn-the-bear-around.md) → [340](../shelf/below-the-snow.md)
 
 <a id="vol-01"></a>
 
@@ -2889,3 +2889,11 @@ A captain lays seventeen red straps across the mountainside. Sixteen skeletons t
 出口被几十米厚的积雪压实。山上的救援队要从外往里挖，石雾决定试一次倒车。
 
 Dozens of metres of packed snow over the exit. The crew plans to dig in. Mist wants to try reversing out.
+
+### 340 · [雪线以下 Ⅹ · 空两张座 / Below the Snow Line X · Leave Two Seats Empty](../shelf/below-the-snow.md)
+
+乌穹市 / Blackvault　｜　极地逃生 · 尾声 / Polar escape, epilogue
+
+发车以前，司机要求全车让出两个空座。她的车票上一个名字也没有，只有两行被雪水泡开的字。
+
+Before leaving the driver asks for two empty seats. No names on her tickets. Two lines of ink blurred by melted snow.

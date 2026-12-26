@@ -129,3 +129,7 @@ A small shadow came running from the mountainside and slipped aboard. Teo’s ki
 「你能不能也把长大的我带走？」
 
 “Could you take the grown-up me too?”
+
+---
+
+[下一回 / Continue · 雪线以下 Ⅹ · 空两张座 / Below the Snow Line X · Leave Two Seats Empty](../shelf/below-the-snow.md)
