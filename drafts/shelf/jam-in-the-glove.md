@@ -121,3 +121,7 @@ Final receipt signed by Hans Han.
 **请将十七副未认领骨影，移交地下原址。**
 
 **Transfer seventeen unclaimed bone shadows to the original underground site.**
+
+---
+
+[下一回 / Continue · 雪线以下 Ⅳ · 假家 / Below the Snow Line IV · A Decoy Home](../shelf/salt-by-the-bed.md)

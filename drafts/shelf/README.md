@@ -40,7 +40,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **故乡在地球 / Earth Is Home**　[281](../shelf/the-baby-at-the-stop.md) → [282](../shelf/twenty-eight-lunches.md) → [283](../shelf/bugle-in-the-freezer.md) → [284](../shelf/four-hands-for-lunch.md) → [285](../shelf/evacuation-test.md) → [286](../shelf/last-war-prize.md) → [287](../shelf/attendance-at-the-quay.md) → [288](../shelf/the-passenger-list.md) → [289](../shelf/last-flight-of-skiff.md) → [290](../shelf/bring-some-thread.md)
 - **错误博士 · 最后一个普通人 / Dr. Error · The Last Ordinary Human**　[291](../tidehaven/ordinary-one.md) → [292](../tidehaven/ordinary-two.md) → [293](../tidehaven/ordinary-three.md) → [294](../tidehaven/ordinary-four.md) → [295](../tidehaven/ordinary-five.md) → [296](../tidehaven/ordinary-six.md) → [297](../tidehaven/ordinary-seven.md) → [298](../tidehaven/ordinary-eight.md) → [299](../tidehaven/ordinary-nine.md) → [300](../tidehaven/ordinary-ten.md)
 - **飞行学校 / The Flight School**　[311](../shelf/southbound-bus.md) → [312](../shelf/weigh-in-at-dusk.md) → [313](../shelf/the-test-pilot.md) → [314](../shelf/wash-the-window.md) → [315](../shelf/haircut-on-the-cliff.md) → [316](../shelf/kito-in-a-cloud.md) → [317](../shelf/stunt-double-school.md) → [318](../shelf/stand-on-the-ceiling.md) → [319](../shelf/the-north-wall.md) → [320](../shelf/thursday-service.md)
-- **雪线以下 / Below the Snow Line**　[331](../shelf/seven-in-the-snow.md) → [332](../shelf/claw-outside.md) → [333](../shelf/jam-in-the-glove.md)
+- **雪线以下 / Below the Snow Line**　[331](../shelf/seven-in-the-snow.md) → [332](../shelf/claw-outside.md) → [333](../shelf/jam-in-the-glove.md) → [334](../shelf/salt-by-the-bed.md) → [335](../shelf/seventeen-nights.md) → [336](../shelf/hans-eight.md)
 
 <a id="vol-01"></a>
 
@@ -2841,3 +2841,27 @@ The bear wants to sleep in the cab. Trouble is, a woman in Mist’s clothes is a
 救援队长在自己失踪的队员名单里划掉了一个名字。车里那人当着她的面把名字又写了上去。
 
 A captain crosses a name off her list of missing rescuers. The woman in the truck writes it straight back on.
+
+### 334 · [雪线以下 Ⅳ · 假家 / Below the Snow Line IV · A Decoy Home](../shelf/salt-by-the-bed.md)
+
+乌穹市 / Blackvault　｜　地底人视角 · 观察记录 / Subterranean point of view, field notes
+
+提瓦数了数冰墙里的气泡。三年前被封死的观测站，今天下午刚刚有人给墙刷过漆。
+
+Tiva counts the bubbles in an ice wall. Someone painted the station sealed three years ago this very afternoon.
+
+### 335 · [雪线以下 Ⅴ · 连上了一千零九十五个夜班 / Below the Snow Line V · A Thousand and Ninety-Five Night Shifts](../shelf/seventeen-nights.md)
+
+乌穹市 / Blackvault　｜　调查录音 · 科研黑幕 / Interview tape, research scandal
+
+一位早就领过死亡赔偿的搜救员，正隔着两公里的雪，把自己当年签过的合同念给自己听。
+
+A rescuer declared dead reads the contract she signed three years ago to the part of herself still working two kilometres under the snow.
+
+### 336 · [雪线以下 Ⅵ · 八岁的站长 / Below the Snow Line VI · Director, Age Eight](../shelf/hans-eight.md)
+
+乌穹市 / Blackvault　｜　辐照身世 · 密室 / Radiation origin, sealed room
+
+两个韩循都记得八岁那天的矿难。一个说自己爬出了矿井，一个说自己从来没有掉下去过。
+
+Two versions of Hans remember the cave-in at eight. One says he climbed out. The other says he never fell in.
