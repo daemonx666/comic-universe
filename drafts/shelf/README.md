@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16)
 
 ## 连载顺序 / Reading order
 
@@ -1285,3 +1285,31 @@ An undefeated clockwork fox visits its rival the night before the final. Its des
 水井还免费。买一张走到井边的票，却要花掉一家人三天的饭钱。
 
 Water is still free. A ticket to walk to the well costs three days of meals.
+
+<a id="vol-16"></a>
+
+## 16　今天，坏人赢了 / Today the Villain Wins
+
+### 151 · [第二名每晚都来 / Second Place Comes Every Night](../shelf/runner-up.md)
+
+炽阳市 / Cinderlight　｜　极速者 · 都市追杀 / Speedster noir
+
+站上冠军台的第二天，世界上最快的人收到一双鞋。鞋底已经磨穿，鞋带上缠着他明天才会被剪掉的头发。
+
+The day after he takes the podium the fastest man alive receives a pair of shoes. The soles are worn through. Caught in the laces is the hair he won’t cut until tomorrow.
+
+### 152 · [阿杏校长 / Principal Xing](../shelf/head-teacher.md)
+
+常宴市 / Everfeast　｜　反派续篇 · 家庭政治剧 / A villain returns, domestic politics
+
+小甘替母亲找了个工作。包吃包住，有三百个孩子等她回来。
+
+Junior finds her mother a job. Room and board included. Three hundred children waiting for her.
+
+### 153 · [馆主，劳驾抬抬手 / Raise Your Hand, Champ](../shelf/hanging-bell.md)
+
+风箱市 / Bellows　｜　超人拳馆 · 祖孙对擂 / Superhuman boxing, a family bout
+
+十岁的新馆主给自己安排了第一场比赛。她只要能让外公在台上抱她一下，就算赢。
+
+The ten-year-old gym owner sets the terms for her first bout. She wins if Grandpa gives her a hug in the ring.

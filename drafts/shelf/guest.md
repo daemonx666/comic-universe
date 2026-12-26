@@ -137,3 +137,7 @@ Thirty cots went in the upstairs conference room. The mayor surrendered his offi
 She’d still won. Across the square the old school had changed hands at dawn. In the corner where she once stood for punishment Dot opened her honey cake. Through the window she saw her mother take a little stool into the crowd of children.
 
 **A weakness for later.** Two people equally junior, acknowledged as such by themselves and the others, leave no lowest rank to command the table. Her mother never learned the trick. She knows how to say, “A bowl for me too, please.”
+
+---
+
+[后续故事 / Return appearance · 阿杏校长 / Principal Xing](../shelf/head-teacher.md)

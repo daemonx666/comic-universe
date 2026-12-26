@@ -173,3 +173,7 @@ Dot refunds every older pupil’s tuition at the counter. Her grandfather’s bl
 **First challenger, Saul Chin.**
 
 Her gift travels along silk she spins. On the first tug with each person, their previous effort returns through an object under tension. She has never touched her grandfather. In the next episode she chooses when to spend that first pull.
+
+---
+
+[后续故事 / Return appearance · 馆主，劳驾抬抬手 / Raise Your Hand, Champ](../shelf/hanging-bell.md)
