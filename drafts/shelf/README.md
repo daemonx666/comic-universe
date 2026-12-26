@@ -38,7 +38,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **小小的宇宙 / Pocket Universes**　[261](../shelf/button-one.md) → [262](../shelf/button-two.md) → [263](../shelf/button-three.md) → [264](../shelf/button-four.md) → [265](../shelf/button-five.md) → [266](../shelf/button-six.md) → [267](../shelf/button-seven.md) → [268](../shelf/button-eight.md) → [269](../shelf/walking-the-regent.md) → [270](../shelf/paper-at-the-door.md)
 - **消失的周末 / The Missing Weekend**　[271](../shelf/weekend-is-late.md) → [272](../shelf/no-sugar.md) → [273](../shelf/ask-for-the-real-thing.md) → [274](../shelf/per-square-inch.md) → [275](../shelf/hold-the-line.md)
 - **故乡在地球 / Earth Is Home**　[281](../shelf/the-baby-at-the-stop.md) → [282](../shelf/twenty-eight-lunches.md) → [283](../shelf/bugle-in-the-freezer.md) → [284](../shelf/four-hands-for-lunch.md) → [285](../shelf/evacuation-test.md) → [286](../shelf/last-war-prize.md) → [287](../shelf/attendance-at-the-quay.md) → [288](../shelf/the-passenger-list.md) → [289](../shelf/last-flight-of-skiff.md) → [290](../shelf/bring-some-thread.md)
-- **错误博士 · 最后一个普通人 / Dr. Error · The Last Ordinary Human**　[291](../tidehaven/ordinary-one.md) → [292](../tidehaven/ordinary-two.md) → [293](../tidehaven/ordinary-three.md) → [294](../tidehaven/ordinary-four.md) → [295](../tidehaven/ordinary-five.md) → [296](../tidehaven/ordinary-six.md) → [297](../tidehaven/ordinary-seven.md) → [298](../tidehaven/ordinary-eight.md) → [299](../tidehaven/ordinary-nine.md)
+- **错误博士 · 最后一个普通人 / Dr. Error · The Last Ordinary Human**　[291](../tidehaven/ordinary-one.md) → [292](../tidehaven/ordinary-two.md) → [293](../tidehaven/ordinary-three.md) → [294](../tidehaven/ordinary-four.md) → [295](../tidehaven/ordinary-five.md) → [296](../tidehaven/ordinary-six.md) → [297](../tidehaven/ordinary-seven.md) → [298](../tidehaven/ordinary-eight.md) → [299](../tidehaven/ordinary-nine.md) → [300](../tidehaven/ordinary-ten.md)
 
 <a id="vol-01"></a>
 
@@ -2551,3 +2551,11 @@ A stuntman can’t deploy his main chute. Evan has an umbrella that won’t even
 陈一舟终于听懂了女儿的答案。她想让那个最怕下水的人先跳。
 
 Evan finally understands her answer. She wants the one person most afraid of the water to jump first.
+
+### 300 · [错误博士 · 最后一个普通人 10 · 按小时付钱 / Dr. Error · The Last Ordinary Human 10 · Paid in Full](../tidehaven/ordinary-ten.md)
+
+临潮市 / Tidehaven　｜　第三案终局 / Case three finale · P51–56
+
+两年前跳下去的那个人，终于把最后一米跳完了。水面上有人在等她。
+
+Two years after leaving the board a diver completes the final metre. Someone’s waiting in the water.

@@ -99,3 +99,7 @@ Front-loading washer on four mechanical legs. Speaks only through the original p
 | 2 | 陈跟唐确认眼神。唐跟白鹤确认。白鹤抬起手。 | Evan checks with Nora. Nora checks with Hector. Hector raises a hand. |
 | 3 | 最后一只小燕在他手心停下，合拢翅膀。 | The last swallow lands in his palm and folds its wings. |
 | 4 | 陈把墙上的右手套握成了拳。 | Evan closes the right glove on the wall into a fist. |
+
+---
+
+[下一回 / Continue · 错误博士 · 最后一个普通人 10 · 按小时付钱 / Dr. Error · The Last Ordinary Human 10 · Paid in Full](../tidehaven/ordinary-ten.md)
