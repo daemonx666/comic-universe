@@ -25,7 +25,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **牙签与大磕巴 / Toothpick and Chatter**　[129](../shelf/loose-tooth.md) → [130](../shelf/full-set.md)
 - **拖星人 / Starhauler**　[131](../shelf/parking-ticket.md) → [132](../shelf/bead-seat.md) → [133](../shelf/mile-minus-one.md) → [134](../shelf/call-the-yard.md) → [135](../shelf/deep-water.md)
 - **眼底枪手 / The Gun Behind Your Eye**　[139](../shelf/first-look.md) → [140](../shelf/photo-finish.md)
-- **两面营业 / Double Shift**　[161](../shelf/always-open.md) → [162](../shelf/folding-door.md) → [163](../shelf/freezer-b.md) → [164](../shelf/spare-finger.md) → [165](../shelf/lost-seven.md) → [166](../shelf/employee-of-night.md) → [167](../shelf/four-bottles.md) → [168](../shelf/exit-sign.md) → [169](../shelf/last-audience.md)
+- **两面营业 / Double Shift**　[161](../shelf/always-open.md) → [162](../shelf/folding-door.md) → [163](../shelf/freezer-b.md) → [164](../shelf/spare-finger.md) → [165](../shelf/lost-seven.md) → [166](../shelf/employee-of-night.md) → [167](../shelf/four-bottles.md) → [168](../shelf/exit-sign.md) → [169](../shelf/last-audience.md) → [170](../shelf/day-shift.md)
 
 <a id="vol-01"></a>
 
@@ -1446,3 +1446,11 @@ The two bosses put the exit to a whole street on a running woman’s back. If sh
 一间黑屋子里有三个郝惟、两个荀露和一条从来没见过自己尾巴的狗。灯要灭了。
 
 Three Will Howes, two Lous and a dog that’s never seen its own tail are locked in the dark. Time to cut the lights.
+
+### 170 · [两面营业 10 · 明天见 / Double Shift 10 · See You Tomorrow](../shelf/day-shift.md)
+
+双眠市 / Twinwake　｜　地底群像 · 完结 / Two streets, finale
+
+荀露在清晨五点半收到了辞职信。发给上一班的她，署名是下一班的她。
+
+At half past five Lou gets a resignation letter. From the next Lou to the previous one.

@@ -213,3 +213,7 @@ Before the last light goes out, Will One steps forward and does what he should h
 「今天打烊。」
 
 “We’re closed for the day.”
+
+---
+
+[终回 / Finale · 两面营业 10 · 明天见 / Double Shift 10 · See You Tomorrow](../shelf/day-shift.md)
