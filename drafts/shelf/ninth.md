@@ -149,3 +149,7 @@ Sixteen-year-old Vivi has lived inside those eight seconds. She can finally take
 “Do you know where I live?”
 
 **Leave them eating two cones on the curb.** Whether the Laurel returns or an image can grow is another case. For the first Sunday in nine years nobody chooses for them.
+
+---
+
+[对手篇 / Opposite number · 凯旋公 · 请让我再来一遍 / The Laurel · Let Me Try Again](../shelf/ninth-medal.md)

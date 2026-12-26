@@ -2804,3 +2804,11 @@ A thirty-six-exposure roll yields one extra frame. Solid black. Opening bid four
 教授领着两个长得一模一样的人去工厂食堂，要求补发二十年前没吃到的午饭。
 
 The professor takes two identical men to a factory canteen and asks for the lunches they missed twenty years ago.
+
+### 330 · [凯旋公 · 请让我再来一遍 / The Laurel · Let Me Try Again](../shelf/ninth-medal.md)
+
+凯旋市 / Laurelbend　｜　英雄丑闻 · 九秒惊险 / Disgraced hero, nine seconds
+
+复出演出前，凯旋公请十六岁的芦薇再跳一次桥。女孩答应了。二十五岁的芦薇伸手打了自己一巴掌。
+
+Before a comeback the Laurel asks sixteen-year-old Vivi to jump off the bridge again. She agrees. At twenty-five Vivi slaps herself.
