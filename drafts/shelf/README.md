@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40) · [寂静之城 · 逐格版 / City of Silence · Panel script](#vol-41) · [岚谷 · 云上的地址 / Langu · Address Above the Clouds](#vol-42) · [双桥 · 第三张脸 / Shuangqiao · A Third Face](#vol-43) · [格兰维尔 · 禁书修复室 / Granville · The Banned Book Bindery](#vol-44)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40) · [寂静之城 · 逐格版 / City of Silence · Panel script](#vol-41) · [岚谷 · 云上的地址 / Langu · Address Above the Clouds](#vol-42) · [双桥 · 第三张脸 / Shuangqiao · A Third Face](#vol-43) · [格兰维尔 · 禁书修复室 / Granville · The Banned Book Bindery](#vol-44) · [霓光 · 夜间重播 / Neonfall · Late Repeat](#vol-45)
 
 ## 连载顺序 / Reading order
 
@@ -53,6 +53,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **云上的地址 / Address Above the Clouds**　[411](../langu/clouds-01.md) → [412](../langu/clouds-02.md) → [413](../langu/clouds-03.md) → [414](../langu/clouds-04.md) → [415](../langu/clouds-05.md) → [416](../langu/clouds-06.md) → [417](../langu/clouds-07.md) → [418](../langu/clouds-08.md) → [419](../langu/clouds-09.md) → [420](../langu/clouds-10.md)
 - **第三张脸 / A Third Face**　[421](../shuangqiao/third-01.md) → [422](../shuangqiao/third-02.md) → [423](../shuangqiao/third-03.md) → [424](../shuangqiao/third-04.md) → [425](../shuangqiao/third-05.md) → [426](../shuangqiao/third-06.md) → [427](../shuangqiao/third-07.md) → [428](../shuangqiao/third-08.md) → [429](../shuangqiao/third-09.md) → [430](../shuangqiao/third-10.md)
 - **禁书修复室 / The Banned Book Bindery**　[431](../granville/bindery-01.md) → [432](../granville/bindery-02.md) → [433](../granville/bindery-03.md) → [434](../granville/bindery-04.md) → [435](../granville/bindery-05.md) → [436](../granville/bindery-06.md) → [437](../granville/bindery-07.md) → [438](../granville/bindery-08.md) → [439](../granville/bindery-09.md) → [440](../granville/bindery-10.md)
+- **夜间重播 / Late Repeat**　[441](../neonfall/repeat-01.md) → [442](../neonfall/repeat-02.md) → [443](../neonfall/repeat-03.md)
 
 <a id="vol-01"></a>
 
@@ -3749,3 +3750,31 @@ The book says she dies in the bindery. Through one floor of timber Ada hears her
 报社只印了一张有关补纸匠的死讯。天亮以后，她带着刀亲自去校对。
 
 The Beacon prints exactly one copy of the Mender’s death notice. By first light she’s there in person, with her knives, to check the proof.
+
+<a id="vol-45"></a>
+
+## 45　霓光 · 夜间重播 / Neonfall · Late Repeat
+
+### 441 · [夜间重播 01 · 今晚替人看台 / Late Repeat 01 · Bench Duty](../neonfall/repeat-01.md)
+
+霓光市 / Neonfall　｜　霓光第二案 · 雨夜轮滑 / Neonfall II, night skating · P01–04 · 20 格 / 20 panels
+
+剪辑师米娜来接一份只做九十分钟的工作。雇主提供宵夜、雨衣和一条绝对不能把脚伸过去的黄线。
+
+Mina takes a ninety-minute editing job. Her employer supplies supper, a raincoat and a yellow line she must never cross with either foot.
+
+### 442 · [夜间重播 02 · 金色膝盖 / Late Repeat 02 · The Golden Knee](../neonfall/repeat-02.md)
+
+霓光市 / Neonfall　｜　霓光第二案 · 雨夜轮滑 / Neonfall II, night skating · P05–08 · 20 格 / 20 panels
+
+金队把一台能弹出八米的机器穿在了身上。就连米娜也没看出来，尹瑛打算在起跑前用掉这八米。
+
+Gold’s captain wears a machine good for an eight-metre spring. Even Mina misses her plan to spend it before the start.
+
+### 443 · [夜间重播 03 · 空手 / Late Repeat 03 · Empty Hands](../neonfall/repeat-03.md)
+
+霓光市 / Neonfall　｜　霓光第二案 · 雨夜轮滑 / Neonfall II, night skating · P09–12 · 20 格 / 20 panels
+
+比赛录像里，空着手的人永远滑得比拿着环的人好看。梁羽不想再看了。
+
+On the replay the empty-handed skater always looks better than the one holding the ring. Finn’s had enough of watching.

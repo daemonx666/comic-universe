@@ -255,3 +255,7 @@ Narrow full-height frame with two magenta borders. Roof. Purple sleeve. Mina in 
 | 3 | 四十秒的救援戏演完，灯光没亮。幕上开始落雪。 | The forty-second rescue ends. The lights stay down. Snow falls onscreen. |
 | 4 | 「这儿呢？」 | “What about this?” |
 | 5 | 米娜抬头看着新加的片尾。「这儿我也第一次看。」 | Mina looks up at the new coda. “First time for me too.” |
+
+---
+
+[霓光第二案 / Neonfall II · 夜间重播 01 · 今晚替人看台 / Late Repeat 01 · Bench Duty](../neonfall/repeat-01.md)

@@ -131,3 +131,7 @@ Ten-year-old child with straight bangs, bright yellow raincoat and red rain boot
 ---
 
 [地方传说 / Local legend · 元年异闻 · 广告位只租一滴雨 / Year One · One Raindrop of Advertising](../neonfall/year-one.md)
+
+---
+
+[霓光第二案 / Neonfall II · 夜间重播 01 · 今晚替人看台 / Late Repeat 01 · Bench Duty](../neonfall/repeat-01.md)
