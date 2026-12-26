@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25)
 
 ## 连载顺序 / Reading order
 
@@ -33,6 +33,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **败者专车 / A Ride for the Loser**　[211](../shelf/loser-fare.md) → [212](../shelf/fare-two.md) → [213](../shelf/home-bound.md)
 - **怪物家谱 / A Family of Monsters**　[221](../shelf/second-widow.md) → [222](../shelf/hollow-coat.md) → [223](../shelf/furnace-visiting-hour.md) → [224](../shelf/borrowed-pink.md) → [225](../shelf/stockyard-of-stags.md) → [226](../shelf/the-eleventh-negative.md) → [227](../shelf/eighty-two-answers.md) → [228](../shelf/the-last-sapling.md) → [229](../shelf/hold-still-goldrun.md) → [230](../shelf/forty-granddads.md)
 - **纸甲兵 / Paper Paladin**　[234](../shelf/keep-this-side-up.md) → [235](../shelf/rain-on-floor-nine.md) → [236](../shelf/fragile-address.md) → [237](../shelf/deliver-in-person.md)
+- **第七次黎明 / The Seventh Dawn**　[241](../shelf/two-sets-of-vows.md) → [242](../shelf/two-bad-starts.md) → [243](../shelf/one-seven-blue.md)
 
 <a id="vol-01"></a>
 
@@ -2049,3 +2050,31 @@ One tenant in the building puts in a lock request. Bolt him in, he says, from th
 她要给新装甲加一个破绽。全城的英雄都用过同一个，熟门熟路。
 
 She wants one flaw in her new armor. Every hero in town knows the old one by heart.
+
+<a id="vol-25"></a>
+
+## 25　第七次黎明 / The Seventh Dawn
+
+### 241 · [第七次黎明 Ⅰ · 请在背面签字 / The Seventh Dawn I · Please Sign on the Back](../shelf/two-sets-of-vows.md)
+
+午岛市 / Meridian Isle　｜　爱情悬疑 · 海岛婚礼 / Romantic mystery, island wedding
+
+婚礼上有两套誓词，一套给海上的亲友，一套给海下的。只有一个十岁的孩子读懂了两套。
+
+Two sets of vows. One for the wedding guests above the water, one for those below. Only a ten-year-old can read both.
+
+### 242 · [第七次黎明 Ⅱ · 两次抢跑 / The Seventh Dawn II · Two False Starts](../shelf/two-bad-starts.md)
+
+午岛市 / Meridian Isle　｜　运动奇幻 · 替身之谜 / Sports fantasy, doubles
+
+乔瓦见到另一个自己，开口就问对方在那边到底有没有赢过一次。
+
+Jova meets his double and wants to know one thing. Has he ever won a race down there?
+
+### 243 · [第七次黎明 Ⅲ · 第一天 · 七分之一的蓝 / The Seventh Dawn III · Day One · A Seventh of Blue](../shelf/one-seven-blue.md)
+
+午岛市 / Meridian Isle　｜　巨力对决 · 天空折叠 / Superstrength, folding skies
+
+午岛上空少了一块天。住在那底下的人起初只觉得今天的鸽子飞得特别快。
+
+A piece of sky goes missing. Under it, the first thing people notice is how fast the pigeons fly.

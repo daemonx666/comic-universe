@@ -73,3 +73,7 @@ A sheet flattens when she loses sight of it. She navigates by eight thousand old
 **Lovers.** The city below lives by reflected light. Billie was born there. One above water and one below, they spent two years learning to write backward for each other. Ella wants to fold the cities together forever, knowing one side will lose its sky. On their wedding day Billie plans to turn every mirror out to sea.
 
 **色稿提示 / Palette**　海面几乎全黑。每个人怀里的蓝天像一块散着冷气的方糖。珍珠只用一个纯白点。 / Near-black water. The skies in people’s arms resemble cold blue sugar cubes. A single dot of white for the pearl.
+
+---
+
+[展开恋人线 / Follow the lovers’ branch · 第七次黎明 Ⅰ · 请在背面签字 / The Seventh Dawn I · Please Sign on the Back](../shelf/two-sets-of-vows.md)
