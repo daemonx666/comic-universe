@@ -25,7 +25,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **牙签与大磕巴 / Toothpick and Chatter**　[129](../shelf/loose-tooth.md) → [130](../shelf/full-set.md)
 - **拖星人 / Starhauler**　[131](../shelf/parking-ticket.md) → [132](../shelf/bead-seat.md) → [133](../shelf/mile-minus-one.md) → [134](../shelf/call-the-yard.md) → [135](../shelf/deep-water.md)
 - **眼底枪手 / The Gun Behind Your Eye**　[139](../shelf/first-look.md) → [140](../shelf/photo-finish.md)
-- **两面营业 / Double Shift**　[161](../shelf/always-open.md) → [162](../shelf/folding-door.md) → [163](../shelf/freezer-b.md)
+- **两面营业 / Double Shift**　[161](../shelf/always-open.md) → [162](../shelf/folding-door.md) → [163](../shelf/freezer-b.md) → [164](../shelf/spare-finger.md) → [165](../shelf/lost-seven.md) → [166](../shelf/employee-of-night.md)
 
 <a id="vol-01"></a>
 
@@ -1398,3 +1398,27 @@ Holly takes her own door from street to street. Tonight somebody has fitted a lo
 市制冷技能大赛第一名贝朔，连一只通电的冰柜都没能找出来。
 
 Beck won the city refrigeration challenge. He can’t find a single freezer that’s plugged in.
+
+### 164 · [两面营业 04 · 奶奶少戴了一只手套 / Double Shift 04 · One Glove Too Few](../shelf/spare-finger.md)
+
+双眠市 / Twinwake　｜　隔代家庭 · 地下民俗 / Family secrets, underground folklore
+
+地底人的结婚礼物是一个完整的冬天。贝朔的爷爷当年只送了奶奶一台破电扇。
+
+A wedding gift below is a whole winter. Beck’s grandfather gave his bride a secondhand fan.
+
+### 165 · [两面营业 05 · 第三条街只有七分钟 / Double Shift 05 · The Street That Lasts Seven Minutes](../shelf/lost-seven.md)
+
+双眠市 / Twinwake　｜　时间异常 · 双线救援 / A street out of time
+
+葬礼上那台旧电扇重新开始转动。柜台后的老人醒来，问孙子今天是满月还是百日。
+
+The fan from the funeral starts turning again. The old man behind the counter wakes and asks whether his grandson is one month old or a hundred days.
+
+### 166 · [两面营业 06 · 郝惟本人的离职证明 / Double Shift 06 · Mr. Howe’s Letter of Resignation](../shelf/employee-of-night.md)
+
+双眠市 / Twinwake　｜　高管自述 · 双重身份 / Executive monologue, a double life
+
+有两个人出席了长昼便利的新闻发布会。两人都叫郝惟，两边都说自己是盗版。
+
+Two men appear at Longday’s press conference. Both named Will Howe. Each insists he’s the knockoff.

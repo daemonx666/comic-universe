@@ -163,3 +163,7 @@ I looked around. Orange Apron and the painter were both staring.
 我奶奶当了我十七年的奶奶。我一直以为穿两层手套是因为她怕冷。
 
 Grandma’s been my grandma for seventeen years. Always thought she wore those two pairs of gloves because she felt the cold.
+
+---
+
+[下一间 / Next stop · 两面营业 04 · 奶奶少戴了一只手套 / Double Shift 04 · One Glove Too Few](../shelf/spare-finger.md)
