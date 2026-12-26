@@ -100,3 +100,7 @@ Rink timer stuck at nine. Camera keeps rolling to thirteen. Reverse the chair fr
 | 4 | 队医检查尹瑛的双腿。她解下整套金属架，放在电费单上。「你们公司肯赔吗？」 | Team medic checks Erin’s legs. She takes off the whole rig. Sets it on the power bill. “Your company going to cover that?” |
 | 5 | 姜焰「自家生产的东西要找售后。打电话。我等你。」 | Jenna. “Manufacturing defect. Ring customer service. I’ll wait.” |
 | 6 | 殷岱把两只队环重新摆在起点。「场内有异物，本局重来。医务同意才上。十分钟后报名。」 | Dai sets both rings back on the start. “Foreign object. Rerun. Medical clearance or no start. Names in ten minutes.” |
+
+---
+
+[下一回 / Continue · 夜间重播 10 · 一点整 / Late Repeat 10 · One on the Dot](../neonfall/repeat-10.md)

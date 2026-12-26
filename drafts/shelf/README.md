@@ -53,7 +53,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **云上的地址 / Address Above the Clouds**　[411](../langu/clouds-01.md) → [412](../langu/clouds-02.md) → [413](../langu/clouds-03.md) → [414](../langu/clouds-04.md) → [415](../langu/clouds-05.md) → [416](../langu/clouds-06.md) → [417](../langu/clouds-07.md) → [418](../langu/clouds-08.md) → [419](../langu/clouds-09.md) → [420](../langu/clouds-10.md)
 - **第三张脸 / A Third Face**　[421](../shuangqiao/third-01.md) → [422](../shuangqiao/third-02.md) → [423](../shuangqiao/third-03.md) → [424](../shuangqiao/third-04.md) → [425](../shuangqiao/third-05.md) → [426](../shuangqiao/third-06.md) → [427](../shuangqiao/third-07.md) → [428](../shuangqiao/third-08.md) → [429](../shuangqiao/third-09.md) → [430](../shuangqiao/third-10.md)
 - **禁书修复室 / The Banned Book Bindery**　[431](../granville/bindery-01.md) → [432](../granville/bindery-02.md) → [433](../granville/bindery-03.md) → [434](../granville/bindery-04.md) → [435](../granville/bindery-05.md) → [436](../granville/bindery-06.md) → [437](../granville/bindery-07.md) → [438](../granville/bindery-08.md) → [439](../granville/bindery-09.md) → [440](../granville/bindery-10.md)
-- **夜间重播 / Late Repeat**　[441](../neonfall/repeat-01.md) → [442](../neonfall/repeat-02.md) → [443](../neonfall/repeat-03.md) → [444](../neonfall/repeat-04.md) → [445](../neonfall/repeat-05.md) → [446](../neonfall/repeat-06.md) → [447](../neonfall/repeat-07.md) → [448](../neonfall/repeat-08.md) → [449](../neonfall/repeat-09.md)
+- **夜间重播 / Late Repeat**　[441](../neonfall/repeat-01.md) → [442](../neonfall/repeat-02.md) → [443](../neonfall/repeat-03.md) → [444](../neonfall/repeat-04.md) → [445](../neonfall/repeat-05.md) → [446](../neonfall/repeat-06.md) → [447](../neonfall/repeat-07.md) → [448](../neonfall/repeat-08.md) → [449](../neonfall/repeat-09.md) → [450](../neonfall/repeat-10.md)
 
 <a id="vol-01"></a>
 
@@ -3826,3 +3826,11 @@ Gold hands in a change before the decider. The skater who’s waited longest for
 裁判能叫停比赛。她喊停的时候，场上还有一个人得再滑三秒钟。
 
 A referee can stop a race. When she blows the whistle one skater still has three seconds to go.
+
+### 450 · [夜间重播 10 · 一点整 / Late Repeat 10 · One on the Dot](../neonfall/repeat-10.md)
+
+霓光市 / Neonfall　｜　霓光第二案 · 雨夜轮滑 / Neonfall II, night skating · P37–40 · 22 格 / 22 panels
+
+公司没有备用的金膝盖，柜台倒是多了一双没人肯租的旧轮鞋。价钱正好是一枚员工胸牌。
+
+The company has no spare golden knees. The counter has one scuffed pair nobody wants. Price of hire, one employee badge.

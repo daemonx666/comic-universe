@@ -174,3 +174,24 @@ The round hole on page 12 and the timetable on page 15 are early clues. Try call
 | 438 | [三点以前 / Before Three](../granville/bindery-08.md) | P24–26 | 15 |
 | 439 | [三点十七分 / Three Seventeen](../granville/bindery-09.md) | P27–30 | 21 |
 | 440 | [本报更正 / Correction](../granville/bindery-10.md) | P31–34 | 22 |
+
+## 霓光市 / Neonfall　·　[夜间重播 / Late Repeat](../neonfall/repeat-01.md)
+
+40 页、190 格 / 40 pages, 190 panels
+
+先读第 3–4 页的动作和赛制。第 33–36 页，比赛钟与摄影机的数字会暂时分开。
+
+Pages 3–4 set up the move and the rules of the match. On pages 33–36 watch the gap between the rink clock and the camera.
+
+| 回 / Part | 标题 / Title | 页 / Pages | 格 / Panels |
+| --- | --- | --- | --- |
+| 441 | [今晚替人看台 / Bench Duty](../neonfall/repeat-01.md) | P01–04 | 20 |
+| 442 | [金色膝盖 / The Golden Knee](../neonfall/repeat-02.md) | P05–08 | 20 |
+| 443 | [空手 / Empty Hands](../neonfall/repeat-03.md) | P09–12 | 20 |
+| 444 | [她从前滑第二棒 / She Used to Anchor](../neonfall/repeat-04.md) | P13–16 | 20 |
+| 445 | [耳朵也参加比赛 / Ears in the Race](../neonfall/repeat-05.md) | P17–20 | 20 |
+| 446 | [换一个队长 / Change of Captain](../neonfall/repeat-06.md) | P21–24 | 20 |
+| 447 | [直道上的四秒 / Four Seconds of Straight](../neonfall/repeat-07.md) | P25–28 | 12 |
+| 448 | [再换一次 / One More Change](../neonfall/repeat-08.md) | P29–32 | 19 |
+| 449 | [借把椅子 / A Seat for One Second](../neonfall/repeat-09.md) | P33–36 | 17 |
+| 450 | [一点整 / One on the Dot](../neonfall/repeat-10.md) | P37–40 | 22 |
