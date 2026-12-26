@@ -1,5 +1,7 @@
 # 十城故事草稿 · Ten Cities, Ten Stories
 
+[《寂静之城》56 页分镜 / City of Silence](tidehaven/city-of-silence.md) · [新作书架 / New stories](shelf/README.md)
+
 **[十城群像 · Ten City Lineups](CAST.md)**　10 张设定图 · 41 位角色 / 10 illustrations · 41 characters
 
 **地球历 217 年 · 非正史**　[English](#en)
