@@ -115,3 +115,7 @@ Lanky 23-year-old man with black curls, brick-red vest, carrying a rolled blue-s
 ---
 
 [24 页逐格脚本 / 24-page panel script · 一城之影 / A City’s Shadow](../azran/city-shadow.md)
+
+---
+
+[地球历 242 年 · 假设未来 / Possible future · 242 · 她把太阳缝在了背面 / She Sewed the Sun on the Wrong Side](../shelf/solar-stitch.md)

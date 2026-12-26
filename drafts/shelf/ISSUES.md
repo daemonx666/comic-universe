@@ -12,18 +12,22 @@ Start in Tidehaven in Earth Year 217. Pick any of the other nine cities next. Ea
 
 Each script runs 24 pages, totaling 240 pages and 872 panels. The Tidehaven script follows a second viewpoint during the main issue. The other nine tell each city’s opening story. Counts follow the script breakdown, with a full-page image counted once.
 
-| 城市与群像 / City and lineup | 24 页脚本 / 24-page script | 格 / Panels | 前传 / Prequel | 加映 / Companion |
-| --- | --- | ---: | --- | --- |
-| [临潮市 / Tidehaven](../tidehaven/README.md#cast) | [141 寂静之城外传 · 我就在门外 / City of Silence · Right Outside](../tidehaven/outside-the-door.md) | 85 | [081 陀螺转了十六年 / Sixteen Years of Spin](../tidehaven/top.md) | [011 洗衣机比我先交了房租 / The Washer Paid Rent Before I Did](../tidehaven/washer.md) |
-| [岚谷市 / Langu](../langu/README.md#cast) | [142 没有底层的电梯 / The Lift With No Ground Floor](../langu/ground-floor.md) | 87 | [082 一楼有多高 / How High Is the Ground Floor](../langu/small-change.md) | [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) |
-| [双桥市 / Shuangqiao](../shuangqiao/README.md#cast) | [143 借来的脸 / A Borrowed Face](../shuangqiao/borrowed-face.md) | 86 | [083 笑的时候要露几颗牙 / How Many Teeth in a Smile](../shuangqiao/teeth.md) | [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md) |
-| [格兰维尔市 / Granville](../granville/README.md#cast) | [144 遗嘱的背面 / The Back of the Will](../granville/the-will.md) | 84 | [084 我只雇你修白纸 / I Only Hire You for Blank Paper](../granville/blank.md) | [014 剪下来的凶手 / The Cutout Killer](../granville/cutout.md) |
-| [霓光市 / Neonfall](../neonfall/README.md#cast) | [145 请勿跳过明天 / Do Not Skip Tomorrow](../neonfall/tomorrow.md) | 84 | [085 在此停留三秒 / Hold for Three Seconds](../neonfall/sit.md) | [015 请在第三秒眨眼 / Blink on Three](../neonfall/blink.md) |
-| [诺斯维克市 / Northwick](../northwick/README.md#cast) | [146 极夜来信 / Letters in the Polar Night](../northwick/polar-night.md) | 90 | [086 雪里两只红袜子 / Red Socks in the Snow](../northwick/warm.md) | [016 请寄往有苹果的夏天 / Address It to the Summer With Apples](../northwick/orchard.md) |
-| [圣维拉市 / San Vela](../san-vela/README.md#cast) | [147 鲸背上的旅馆 / The Hotel on the Whale’s Back](../san-vela/whale-hotel.md) | 83 | [087 一间朝海的房 / A Room Facing the Sea](../san-vela/landlord.md) | [017 海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](../san-vela/night-desk.md) |
-| [黑岩市 / Blackridge](../blackridge/README.md#cast) | [148 第十三次交班 / The Thirteenth Shift](../blackridge/thirteen.md) | 95 | [088 第一个下班的人 / The First One Off Shift](../blackridge/brass-tag.md) | [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md) |
-| [星川市 / Hoshikawa](../hoshikawa/README.md#cast) | [149 请替我输一次 / Lose One for Me](../hoshikawa/lose-one.md) | 90 | [089 请把线送到河对岸 / Carry This Thread Across](../hoshikawa/line.md) | [019 狐狸少了一颗牙 / One Tooth Short](../hoshikawa/lost-tooth.md) |
-| [阿兹兰市 / Azran](../azran/README.md#cast) | [150 一城之影 / A City’s Shadow](../azran/city-shadow.md) | 88 | [090 别踩妈妈的裙边 / Don’t Step on Mama’s Hem](../azran/hem.md) | [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md) |
+| 城市与群像 / City and lineup | 24 页脚本 / 24-page script | 格 / Panels | 前传 / Prequel | 加映 / Companion | 假设未来 / Possible future · 242 |
+| --- | --- | ---: | --- | --- | --- |
+| [临潮市 / Tidehaven](../tidehaven/README.md#cast) | [141 寂静之城外传 · 我就在门外 / City of Silence · Right Outside](../tidehaven/outside-the-door.md) | 85 | [081 陀螺转了十六年 / Sixteen Years of Spin](../tidehaven/top.md) | [011 洗衣机比我先交了房租 / The Washer Paid Rent Before I Did](../tidehaven/washer.md) | [191 计时结束 / Stop the Clock](../shelf/forty-one.md) |
+| [岚谷市 / Langu](../langu/README.md#cast) | [142 没有底层的电梯 / The Lift With No Ground Floor](../langu/ground-floor.md) | 87 | [082 一楼有多高 / How High Is the Ground Floor](../langu/small-change.md) | [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) | [192 出售踏空者的最后三步 / Airwalker’s Last Three Steps for Sale](../shelf/stairs-for-sale.md) |
+| [双桥市 / Shuangqiao](../shuangqiao/README.md#cast) | [143 借来的脸 / A Borrowed Face](../shuangqiao/borrowed-face.md) | 86 | [083 笑的时候要露几颗牙 / How Many Teeth in a Smile](../shuangqiao/teeth.md) | [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md) | [193 请闭上眼睛 / Please Close Your Eyes](../shelf/portrait-asleep.md) |
+| [格兰维尔市 / Granville](../granville/README.md#cast) | [144 遗嘱的背面 / The Back of the Will](../granville/the-will.md) | 84 | [084 我只雇你修白纸 / I Only Hire You for Blank Paper](../granville/blank.md) | [014 剪下来的凶手 / The Cutout Killer](../granville/cutout.md) | [194 月亮指认了我 / The Moon Picked Me Out](../shelf/the-last-correction.md) |
+| [霓光市 / Neonfall](../neonfall/README.md#cast) | [145 请勿跳过明天 / Do Not Skip Tomorrow](../neonfall/tomorrow.md) | 84 | [085 在此停留三秒 / Hold for Three Seconds](../neonfall/sit.md) | [015 请在第三秒眨眼 / Blink on Three](../neonfall/blink.md) | [195 三秒钟试镜 / The Three-Second Audition](../shelf/long-blink.md) |
+| [诺斯维克市 / Northwick](../northwick/README.md#cast) | [146 极夜来信 / Letters in the Polar Night](../northwick/polar-night.md) | 90 | [086 雪里两只红袜子 / Red Socks in the Snow](../northwick/warm.md) | [016 请寄往有苹果的夏天 / Address It to the Summer With Apples](../northwick/orchard.md) | [196 今天把整座城寄出去 / The Day We Mailed the City](../shelf/the-city-posts-itself.md) |
+| [圣维拉市 / San Vela](../san-vela/README.md#cast) | [147 鲸背上的旅馆 / The Hotel on the Whale’s Back](../san-vela/whale-hotel.md) | 83 | [087 一间朝海的房 / A Room Facing the Sea](../san-vela/landlord.md) | [017 海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](../san-vela/night-desk.md) | [197 银婚那天请勿潜水 / No Diving on Our Silver Anniversary](../shelf/silver-anniversary.md) |
+| [黑岩市 / Blackridge](../blackridge/README.md#cast) | [148 第十三次交班 / The Thirteenth Shift](../blackridge/thirteen.md) | 95 | [088 第一个下班的人 / The First One Off Shift](../blackridge/brass-tag.md) | [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md) | [198 水底没有第十三班 / No Thirteenth Shift Underwater](../shelf/open-lane.md) |
+| [星川市 / Hoshikawa](../hoshikawa/README.md#cast) | [149 请替我输一次 / Lose One for Me](../hoshikawa/lose-one.md) | 90 | [089 请把线送到河对岸 / Carry This Thread Across](../hoshikawa/line.md) | [019 狐狸少了一颗牙 / One Tooth Short](../hoshikawa/lost-tooth.md) | [199 裁判的第三只脚 / The Judge’s Third Foot](../shelf/inspection-day.md) |
+| [阿兹兰市 / Azran](../azran/README.md#cast) | [150 一城之影 / A City’s Shadow](../azran/city-shadow.md) | 88 | [090 别踩妈妈的裙边 / Don’t Step on Mama’s Hem](../azran/hem.md) | [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md) | [200 她把太阳缝在了背面 / She Sewed the Sun on the Wrong Side](../shelf/solar-stitch.md) |
+
+242 年一栏假设每座城市再过二十五年。十篇可以分别取舍。
+
+The 242 column looks twenty-five years ahead. Each city’s future is an independent possibility.
 
 ## 回看细节 · Details to revisit
 

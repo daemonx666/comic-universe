@@ -2,9 +2,9 @@
 
 [十城阅读表 / First ten issues](ISSUES.md) · [百篇选读 / Editor’s picks](PICKS.md) · [按题材和人物查找 / Theme and cast index](FINDER.md) · [十城草稿 / City drafts](../README.md) · [《寂静之城》分镜 / City of Silence](../tidehaven/city-of-silence.md) · [群像 / Art](../CAST.md)
 
-主线从地球历 217 年开始，前传另标年份。地球只有一个国家，各地有自己的生活。编号方便找稿，连载按下方顺序阅读。全为创作备选，部分包含恐怖情节与结局。
+主线从地球历 217 年开始，前传和假设未来另标年份。地球只有一个国家，各地有自己的生活。编号方便找稿，连载按下方顺序阅读。全为创作备选，部分包含恐怖情节与结局。
 
-The main era begins in Earth Year 217. Prequels carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
+The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
 [普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20)
 
@@ -1702,3 +1702,11 @@ The girl who couldn’t pay for swimming lessons runs the largest pool in Blackr
 金齿奖决赛结束，胜者拆开自己的奖杯。底下拴着一只还在跑的脚。
 
 After the Golden Tooth final the winner opens the trophy. A foot is tied underneath. Still running.
+
+### 200 · [她把太阳缝在了背面 / She Sewed the Sun on the Wrong Side](../shelf/solar-stitch.md)
+
+阿兹兰市 / Azran　｜　沙漠神话 · 师徒反目 / Desert folklore, a pupil breaks ranks
+
+阿兹兰市二十五年来头一回有人死于寒冷。织影人的徒弟走到水井边，举起剪刀，剪断了师父用一辈子接出来的阴凉路。
+
+For the first time in twenty-five years somebody dies of cold in Azran. Shadeweaver’s apprentice goes to the well with scissors and cuts the road her teacher spent a lifetime stitching.
