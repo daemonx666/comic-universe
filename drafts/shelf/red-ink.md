@@ -103,3 +103,7 @@ After the memorial the mayor watches three girls take their dad home. Her own pu
 那一页她撕掉很久了。因为那天她为庞古选的代替结果，是让他一生平平安安，再也不会对任何人举起手。他至今都没办法不靠一张纸，亲手做出哪怕一次反抗。
 
 She tore that page out long ago. The outcome she gave him was a long untroubled life in which he’d never again raise a hand against another person. To this day he cannot lift a finger in defiance without a piece of paper doing it for him.
+
+---
+
+[周末篇 / Weekend story · 红笔 · 第一次举手 / Red Pen · First Hand Up](../shelf/first-raised-hand.md)

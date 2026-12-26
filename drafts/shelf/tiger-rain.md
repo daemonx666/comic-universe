@@ -115,3 +115,7 @@ Nancy is taken in for holding the young. The weather beasts stop working for Amb
 裴艾认真地问哥哥「旱季款的英雄你想穿什么？」他把一把漏水的花洒放在了样书上。
 
 “How do you want your dry season hero dressed?” Aya asks. He puts a leaking showerhead on the proof.
+
+---
+
+[周末篇 / Weekend story · 雨虎 · 第九天假 / Rain Tiger · Day Off Number Nine](../shelf/rain-tiger-day-off.md)

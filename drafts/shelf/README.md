@@ -2349,3 +2349,27 @@ Three leases on the same office. On call four the auditor learns who sleeps unde
 为了听清一把剪刀落在哪里，质检员得让六千多户人家同时屏住呼吸。
 
 To hear a pair of scissors land, a call auditor needs quiet from more than six thousand households.
+
+### 276 · [雨虎 · 第九天假 / Rain Tiger · Day Off Number Nine](../shelf/rain-tiger-day-off.md)
+
+橙岛市 / Amber Isle　｜　四格 × 6 / 6 four-panel strips
+
+裴晋最后一天年假，裴艾决定让他从头到尾都当一只猫。
+
+On Jin’s last day of annual leave Aya decides he can spend the entire day as a cat.
+
+### 277 · [褪青 · 木鸭子只在星期天咬人 / Verdigris · The Duck Bites on Sundays](../shelf/duck-on-sunday.md)
+
+绿石市 / Jade Plain　｜　蜥蜴人 · 旧店怪谈 / Reptilian folk, haunted toy shop
+
+木鸭子一路咬着白大褂把外科医生带回了玩具店。橱窗里，一位老顾客正在给自己的童年办理退货。
+
+A wooden duck drags a surgeon back to her toy shop. A regular at the window would like to return his childhood.
+
+### 278 · [红笔 · 第一次举手 / Red Pen · First Hand Up](../shelf/first-raised-hand.md)
+
+北阙市 / Northgate　｜　政治惊悚 · 师生对峙 / Political thriller, former pupil
+
+市长周六回母校上最后一节代课。台下只有一名三十八岁的学生，他带来了一把已经生锈的儿童剪刀。
+
+The mayor returns to school on Saturday for one last lesson. Her only pupil is thirty-eight. He brings a rusty pair of children’s scissors.

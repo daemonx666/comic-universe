@@ -115,3 +115,7 @@ Dozens of hands leave the bed rails to hold her. The oldest face never changes a
 警员在工作室找到十二尊没有出售的肖像。桑伽挨个去问，送您回哪家。最后一尊木头鸭子抬起头来，叼住她的白大褂，带她走向早就关闭的玩具店。
 
 Officers find twelve unsold portraits. Sanga asks each for a home address. Last, a wooden duck lifts its head and takes her white coat in its bill. Leads her to the long-closed toy shop.
+
+---
+
+[周末篇 / Weekend story · 褪青 · 木鸭子只在星期天咬人 / Verdigris · The Duck Bites on Sundays](../shelf/duck-on-sunday.md)
