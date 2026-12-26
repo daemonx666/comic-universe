@@ -121,3 +121,7 @@ Marty spends half a minute centering the glove in the picture.
 **Last page.** On a mountain path Yara declines a work call and takes off her glove. She realizes she remembers all the gestures her father taught her, even on days without a work hand. She calls him.
 
 “Dad. Shall we make wontons for the nursery next month? Leave out the coriander this time.”
+
+---
+
+[下一篇 / Continue · 坞后 · 把船扶起来 / Dock Queen · Stand Her Up](../shelf/walking-a-ship.md)

@@ -187,3 +187,7 @@ Relief wins the garage attendance bonus that month.
 真正的窑骑士去送了三十天外卖。下一套甲的赞助商，要他在脑袋上顶一颗冒热气的包子。
 
 The real Kiln Knight delivers takeout for thirty days. The sponsor of his next suit wants a steaming bun on his head.
+
+---
+
+[下一篇 / Continue · 窑骑士 Ⅲ · 趁热吃 / Kiln Knight III · Best Served Hot](../shelf/kiln-three.md)

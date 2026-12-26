@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24)
 
 ## 连载顺序 / Reading order
 
@@ -1964,3 +1964,31 @@ One last exposure for thirty-eight grandfathers. Leave a little room for the bri
 第三十九个活着的闵开山来到照相馆，要订一张第四十个人的遗像。
 
 The thirty-ninth living Saul Min walks into the studio to order a funeral portrait of the fortieth.
+
+<a id="vol-24"></a>
+
+## 24　装备维修日 / In the Workshop
+
+### 231 · [窑骑士 Ⅲ · 趁热吃 / Kiln Knight III · Best Served Hot](../shelf/kiln-three.md)
+
+素川市 / Glazeford　｜　装备拆页 · 动作喜剧 / Armor cutaway, action comedy
+
+两个秦央一同报名参加早点铺的包子大赛。一个想挣回饭碗，另一个只想知道饿是什么滋味。
+
+Two Ian Qins enter a bun shop’s eating contest. One wants his job back. The other wants to know what it feels like to be hungry.
+
+### 232 · [逆风 · 如果听见我，请别回头 / Headwind · If You Hear Me, Don’t Turn Around](../shelf/the-eighth-pilot.md)
+
+上礁市 / Highreef　｜　试飞记录 · 海空惊险 / Flight test, maritime thriller
+
+新头盔不会说话。可每次孙雁飞过旧灯塔，死掉的那顶都在叫她回家。
+
+The new helmet can’t talk. Every time Gale passes the old lighthouse the dead one calls her home.
+
+### 233 · [坞后 · 把船扶起来 / Dock Queen · Stand Her Up](../shelf/walking-a-ship.md)
+
+铆江市 / Rivermark　｜　重装抢险 · 舞台剧 / Powered rescue, stage play
+
+三千吨的船第一次学走路。教它迈第一步的是四个被同一家工厂开除过的人。
+
+A three-thousand-ton ship learns to walk. Its first lesson comes from four people the same factory fired.

@@ -195,3 +195,7 @@ She stands very still. Slowly withdraws her hands.
 说这句话的是她自己。头盔里没有人回答。
 
 She was the one who said it. Nothing in the helmet replies.
+
+---
+
+[下一篇 / Continue · 逆风 · 如果听见我，请别回头 / Headwind · If You Hear Me, Don’t Turn Around](../shelf/the-eighth-pilot.md)
