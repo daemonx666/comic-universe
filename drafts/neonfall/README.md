@@ -1,5 +1,7 @@
 # 05 · 霓光市 / Neonfall
 
+[前传 / Prequel · 在此停留三秒 / Hold for Three Seconds](sit.md) · [加映 / Encore · 请在第三秒眨眼 / Blink on Three](blink.md)
+
 [群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
 
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon

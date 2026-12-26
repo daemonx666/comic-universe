@@ -1,5 +1,7 @@
 # 10 · 阿兹兰市 / Azran
 
+[前传 / Prequel · 别踩妈妈的裙边 / Don’t Step on Mama’s Hem](hem.md) · [加映 / Encore · 日食那天，影子没有回来 / When the Shadows Stayed Out](eclipse.md)
+
 [群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
 
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon

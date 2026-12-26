@@ -1,5 +1,7 @@
 # 02 · 岚谷市 / Langu
 
+[前传 / Prequel · 一楼有多高 / How High Is the Ground Floor](small-change.md) · [加映 / Encore · 第四步由谁来走 / Who Takes the Fourth Step](fourth.md)
+
 [群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
 
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon

@@ -1,5 +1,7 @@
 # 08 · 黑岩市 / Blackridge
 
+[前传 / Prequel · 第一个下班的人 / The First One Off Shift](brass-tag.md) · [加映 / Encore · 黑牌朝外 / Black Side Out](nameplate.md)
+
 [群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
 
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon

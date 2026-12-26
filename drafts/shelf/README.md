@@ -765,3 +765,11 @@ The first brass tag carried no name. Only two words. Count again.
 星川第一位金齿奖得主，没有参加过一场正式比赛。他连河对岸的人都不认识。
 
 The first Golden Tooth winner never entered a race. He didn’t even know the people on the other bank.
+
+### 090 · [别踩妈妈的裙边 / Don’t Step on Mama’s Hem](../azran/hem.md)
+
+阿兹兰市 / Azran　｜　织影人前传 · 家庭寓言 / Shadeweaver, a family fable
+
+十一岁的莱拉决定给妈妈一个没有太阳的下午。整个市集的人都因此看见了妈妈藏起来的第二份工作。
+
+Eleven-year-old Layla gives her mother a sunless afternoon. The whole market sees her other job.

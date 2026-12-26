@@ -1,5 +1,7 @@
 # 03 · 双桥市 / Shuangqiao
 
+[前传 / Prequel · 笑的时候要露几颗牙 / How Many Teeth in a Smile](teeth.md) · [加映 / Encore · 不用像谁 / Nobody’s Double](noa.md)
+
 [群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
 
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon

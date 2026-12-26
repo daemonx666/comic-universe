@@ -1,5 +1,7 @@
 # 04 · 格兰维尔市 / Granville
 
+[前传 / Prequel · 我只雇你修白纸 / I Only Hire You for Blank Paper](blank.md) · [加映 / Encore · 剪下来的凶手 / The Cutout Killer](cutout.md)
+
 [群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
 
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon

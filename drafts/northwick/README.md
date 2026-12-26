@@ -1,5 +1,7 @@
 # 06 · 诺斯维克市 / Northwick
 
+[前传 / Prequel · 雪里两只红袜子 / Red Socks in the Snow](warm.md) · [加映 / Encore · 请寄往有苹果的夏天 / Address It to the Summer With Apples](orchard.md)
+
 [群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
 
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon

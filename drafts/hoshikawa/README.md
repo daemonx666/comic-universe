@@ -1,5 +1,7 @@
 # 09 · 星川市 / Hoshikawa
 
+[前传 / Prequel · 请把线送到河对岸 / Carry This Thread Across](line.md) · [加映 / Encore · 狐狸少了一颗牙 / One Tooth Short](lost-tooth.md)
+
 [群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
 
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon

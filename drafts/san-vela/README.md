@@ -1,5 +1,7 @@
 # 07 · 圣维拉市 / San Vela
 
+[前传 / Prequel · 一间朝海的房 / A Room Facing the Sea](landlord.md) · [加映 / Encore · 海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](night-desk.md)
+
 [群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
 
 [十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon

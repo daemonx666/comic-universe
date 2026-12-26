@@ -1,5 +1,7 @@
 # 01 · 临潮市 / Tidehaven
 
+[前传 / Prequel · 陀螺转了十六年 / Sixteen Years of Spin](top.md) · [加映 / Encore · 洗衣机比我先交了房租 / The Washer Paid Rent Before I Did](washer.md)
+
 [56 页分镜草稿 A / 56-page treatment A](city-of-silence.md)
 
 [群像与人物档案 / Cast profiles](#cast) · [十城图册 / Gallery](../CAST.md)
