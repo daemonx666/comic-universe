@@ -153,3 +153,24 @@ Set after [Nobody’s Double](../shuangqiao/noa.md). Follow the tickets on page 
 | 428 | [今天到这儿 / Last Stop](../shuangqiao/third-08.md) | P27–30 | 20 |
 | 429 | [他又喊了一次 / He Calls Again](../shuangqiao/third-09.md) | P31–33 | 17 |
 | 430 | [再叫我一遍 / Say It Again](../shuangqiao/third-10.md) | P34–36 | 16 |
+
+## 格兰维尔市 / Granville　·　[禁书修复室 / The Banned Book Bindery](../granville/bindery-01.md)
+
+34 页、175 格 / 34 pages, 175 panels
+
+第 12 页的圆孔和第 15 页的时刻表是这桩案子最早的两件物证。读到第 20 页可以先猜一次。
+
+The round hole on page 12 and the timetable on page 15 are early clues. Try calling the solution at the end of page 20.
+
+| 回 / Part | 标题 / Title | 页 / Pages | 格 / Panels |
+| --- | --- | --- | --- |
+| 431 | [请来认领您的遗物 / Please Collect Your Effects](../granville/bindery-01.md) | P01–03 | 15 |
+| 432 | [有谁想买河滩 / Who Wants the River Flats?](../granville/bindery-02.md) | P04–06 | 15 |
+| 433 | [活字盒里的人 / The Woman in the Type Case](../granville/bindery-03.md) | P07–10 | 20 |
+| 434 | [穿错了的孔 / The Wrong Holes](../granville/bindery-04.md) | P11–13 | 16 |
+| 435 | [第一张 / First Off](../granville/bindery-05.md) | P14–16 | 15 |
+| 436 | [三十七个坏消息 / Thirty-Seven Pieces of Bad News](../granville/bindery-06.md) | P17–20 | 20 |
+| 437 | [七成新 / Moderate Wear](../granville/bindery-07.md) | P21–23 | 16 |
+| 438 | [三点以前 / Before Three](../granville/bindery-08.md) | P24–26 | 15 |
+| 439 | [三点十七分 / Three Seventeen](../granville/bindery-09.md) | P27–30 | 21 |
+| 440 | [本报更正 / Correction](../granville/bindery-10.md) | P31–34 | 22 |

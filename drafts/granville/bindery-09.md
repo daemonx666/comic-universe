@@ -98,3 +98,7 @@ People leave with the watch and rescue crew. Nobody goes back into a fire to fet
 | 3 | 岸上钟楼三点十七分。整版讣告的文字压回来，正好遮住艾妲露在窗外的半张脸。 | Clock tower at three seventeen. The whole page of notices returns over the picture, covering exactly the half of Ada’s face that shows at the window. |
 | 4 | 最靠近上沿的那个圆孔里看见一只睁开的眼。眼珠慢慢向旁边转。 | One open eye through the hole nearest the top. Pupil slowly turns to one side. |
 | 5 | 「我就在这儿。谁都别踩，那是我的眼镜。」 | “Right here. Nobody step on those. They’re my glasses.” |
+
+---
+
+[下一回 / Continue · 禁书修复室 10 · 本报更正 / The Banned Book Bindery 10 · Correction](../granville/bindery-10.md)
