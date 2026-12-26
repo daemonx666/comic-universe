@@ -123,3 +123,7 @@ Sacha let go of Sol’s wrist.
 甲一和甲十三锁死，无法分开。拆解发现真、假继电器分别是十二号车厢的驾驶钥匙和展示备件，只有驾驶员本人留过掌纹的一把能办离车。问题在于，车厢现在悬在钢水池上。
 
 Suits one and thirteen interlocked. One relay is the driver’s key to car twelve. The second is a display dummy. Only the key imprinted by its driver can end a shift. The car now hangs over molten steel.
+
+---
+
+[下一回 / Continue · 铁雨 Ⅹ · 请下一位驾驶员入座 / Iron Rain X · Next Driver, Please](../shelf/change-of-driver.md)
