@@ -36,3 +36,27 @@ A bridge starts impersonating missing tenants. The man who knows it best becomes
 装备归她，零件归工人。救援开始前，没人愿意把左手借给她。
 
 She owns the suit. The workers own its parts. Nobody will lend her a left hand.
+
+### 005 · [底片里的姐姐 / My Sister in the Negative](../shelf/negative.md)
+
+钴岬市 / Cobalt Head　｜　辐照变异 · 公路姐妹片 / Radiation fantasy, sister road movie
+
+妹妹每按一次快门，姐姐就从二十年前朝今天走来一小步。
+
+Each click brings her sister one step closer from twenty years ago.
+
+### 006 · [市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md)
+
+盐冠市 / Saltcrown　｜　政坛黑色喜剧 · 侦探 / Political farce, whodunit
+
+凌晨一点，全市十二场宴会都有人看见市长。第十三场，市长死了。
+
+At one in the morning the mayor is at twelve banquets. At a thirteenth, she dies.
+
+### 007 · [空座合唱团 / The Empty Chair Choir](../shelf/chorus.md)
+
+雾廊市 / Mist Arcade　｜　地下研究 · 异常档案 / Covert research, anomaly file
+
+不管排几把椅子，合影上总多出一位观众。只有当事人知道那张脸是谁。
+
+Every cast photograph seats one extra spectator. Only the subject can identify the face.
