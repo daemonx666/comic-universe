@@ -50,7 +50,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **猎手的心脏 / The Hunter’s Heart**　[369](../shelf/the-second-pulse.md) → [370](../shelf/the-heart-runs.md)
 - **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md) → [394](../shelf/white-gloves.md) → [395](../shelf/west-pit.md) → [396](../shelf/pencil-on-the-door.md) → [397](../shelf/the-forty-per-cent.md) → [398](../shelf/my-name-is-ruri.md) → [399](../shelf/red-parasol-two.md) → [400](../shelf/ordinary-meal.md)
 - **寂静之城 · 逐格版 / City of Silence · Panel Script**　[401](../tidehaven/silence-01.md) → [402](../tidehaven/silence-02.md) → [403](../tidehaven/silence-03.md) → [404](../tidehaven/silence-04.md) → [405](../tidehaven/silence-05.md) → [406](../tidehaven/silence-06.md) → [407](../tidehaven/silence-07.md) → [408](../tidehaven/silence-08.md) → [409](../tidehaven/silence-09.md) → [410](../tidehaven/silence-10.md)
-- **云上的地址 / Address Above the Clouds**　[411](../langu/clouds-01.md) → [412](../langu/clouds-02.md) → [413](../langu/clouds-03.md) → [414](../langu/clouds-04.md) → [415](../langu/clouds-05.md) → [416](../langu/clouds-06.md) → [417](../langu/clouds-07.md) → [418](../langu/clouds-08.md) → [419](../langu/clouds-09.md)
+- **云上的地址 / Address Above the Clouds**　[411](../langu/clouds-01.md) → [412](../langu/clouds-02.md) → [413](../langu/clouds-03.md) → [414](../langu/clouds-04.md) → [415](../langu/clouds-05.md) → [416](../langu/clouds-06.md) → [417](../langu/clouds-07.md) → [418](../langu/clouds-08.md) → [419](../langu/clouds-09.md) → [420](../langu/clouds-10.md)
 
 <a id="vol-01"></a>
 
@@ -3571,3 +3571,11 @@ A turn of the handle from inside will take the room home. The only people who ca
 集邮家最后一场戏，观众知道他会掉到哪里。只有他自己还不知道。
 
 For the Philatelist’s final act the whole audience knows where he’ll land. Only the magician has no idea.
+
+### 420 · [云上的地址 10 · 窗户朝哪边 / Address Above the Clouds 10 · Which Way Does It Face?](../langu/clouds-10.md)
+
+岚谷市 / Langu　｜　岚谷第二案 · 空中奇盗 / Langu II, an aerial caper · P37–40 · 21 格 / 21 panels
+
+十一号还有一副门框，一号只剩一张票。乔岚接了今天最后一单，这回客人请她挑个地址。
+
+Eleven still has a doorframe. One is just a stamp. On the last run of the day Lan gets to choose the address.

@@ -92,3 +92,7 @@ Give Ari the choice he faced at the leaning house. Two halves of the cloth touch
 | 4 | 站楼上。章弥趴在凌岸的幕布边数完，掉过头来问乔岚「你会放了他吗？」 | Up at the station Miri finishes counting through Ari’s curtain. Turns to Lan. “Would you let him go?” |
 | 5 | 乔岚「你问刚才，还是等会儿？」 | Lan. “Back there or when we get down?” |
 | 6 | 章弥想了想，把刚给自己准备好的一段求情的话从袖口里掏出来，叠好，放回去。 | Miri thinks. She takes the little speech she had prepared in her own defence out of her cuff, folds it up and puts it away. |
+
+---
+
+[下一回 / Continue · 云上的地址 10 · 窗户朝哪边 / Address Above the Clouds 10 · Which Way Does It Face?](../langu/clouds-10.md)
