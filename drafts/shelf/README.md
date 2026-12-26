@@ -45,6 +45,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **会计部有条龙 / A Dragon in Accounts**　[351](../shelf/count-the-scales.md) → [352](../shelf/cape-ten.md) → [353](../shelf/refund-for-a-villain.md) → [354](../shelf/big-broom.md) → [355](../shelf/audit-dragon.md) → [356](../shelf/three-missing-capes.md) → [357](../shelf/walking-numbers.md) → [358](../shelf/the-cape-on-night-shift.md) → [359](../shelf/every-last-cent.md) → [360](../shelf/one-hour-off.md)
 - **六具空壳 / Six Empty Skins**　[361](../shelf/six-skins.md) → [362](../shelf/seventh-heel.md)
 - **请压住我哥 / Hold My Brother Down**　[363](../shelf/shelf-stackers.md) → [364](../shelf/heavy-checkout.md)
+- **王车易位 / Castling**　[365](../shelf/black-to-move.md) → [366](../shelf/no-more-tickets.md)
 
 <a id="vol-01"></a>
 
@@ -3105,3 +3106,19 @@ Liv hasn’t slept in thirty-six hours. One yawn and a hundred and twenty melons
 退货通道只够送一百二十颗西瓜回家。水族馆里有一百一十九人，还有一条太想回老家的鲨鱼。
 
 The returns lane can send home 120 melons. There are 119 people in the aquarium. And a shark with a bad case of homesickness.
+
+### 365 · [王车易位 Ⅰ · 黑方先行 / Castling I · Black to Move](../shelf/black-to-move.md)
+
+白格市 / Whitefield　｜　广场密谋 · 政治悬疑 / Public square, political mystery
+
+全区最高的行政长官已经连输了二十八局。第二十九局开场，她趁天黑，把自己的王偷走了。
+
+The governor is down twenty-eight games. Before dawn on game twenty-nine she steals her own king.
+
+### 366 · [王车易位 Ⅱ · 最后一张票 / Castling II · The Last Ticket](../shelf/no-more-tickets.md)
+
+白格市 / Whitefield　｜　夜间越狱 · 超人追逐 / Night escape, superhuman pursuit
+
+没有人比睡在市政厅台阶下的流浪汉更清楚，一座政府大楼夜里会把哪些门留给猫。
+
+Nobody knows which doors City Hall leaves open for cats better than the man sleeping under the steps.
