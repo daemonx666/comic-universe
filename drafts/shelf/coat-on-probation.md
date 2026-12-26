@@ -111,3 +111,7 @@ On camera Luba and the jacket faced the same way until four in the morning. At f
 今晚请把工牌上的名字念两遍。等两个人都答应了，再让他们一起下班。
 
 Tonight read the name on the badge twice. Let them both clock out once both have answered.
+
+---
+
+[续档 / Follow-up · 把卢巴挂起来 / Hang Luba on a Hook](../shelf/who-comes-to-work.md)

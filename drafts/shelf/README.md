@@ -2611,3 +2611,27 @@ A boxer checked a kilo of cowardice before a fight. He retires and comes for it 
 卢巴在制服的第六只口袋里，摸到一只很热的手。那只手要求上一任员工回来拿走他剩下的部分。
 
 Luba finds a warm hand in pocket six. The hand wants the previous employee to come and collect the rest of him.
+
+### 307 · [您落了半辆自行车 / Half a Bicycle](../shelf/the-red-bicycle.md)
+
+旅星市 / Wayfarer　｜　时间异常 · 公路喜剧 / Temporal anomaly, road comedy
+
+父亲骑着自行车的前半截往家赶，女儿骑着后半截追。他们之间隔了整整七个红灯和十八年。
+
+Dad rides the front half of a bicycle home. His daughter pursues on the back half. Seven red lights and eighteen years between them.
+
+### 308 · [旅客您好，请归还微笑 / Please Return Your Smile](../shelf/the-smile-inspector.md)
+
+旅星市 / Wayfarer　｜　认知异常 · 恐怖短剧 / Perception anomaly, short horror play
+
+车站里有个摊位替乘客拍证件照。照出来的人都很严肃，因为笑容已经提前上车了。
+
+A booth offers ID photos to passengers. Everyone looks serious in the prints. Their smiles have already boarded.
+
+### 309 · [把卢巴挂起来 / Hang Luba on a Hook](../shelf/who-comes-to-work.md)
+
+旅星市 / Wayfarer　｜　异常身份 · 双人值班 / Identity anomaly, double shift
+
+夜班开始时来了两个卢巴。王队长得把其中一个挂进更衣柜，另一个才算打了卡。
+
+Two Lubas report for nights. Wayne has to hang one in the locker before the other can clock in.
