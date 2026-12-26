@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27)
 
 ## 连载顺序 / Reading order
 
@@ -35,6 +35,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **纸甲兵 / Paper Paladin**　[234](../shelf/keep-this-side-up.md) → [235](../shelf/rain-on-floor-nine.md) → [236](../shelf/fragile-address.md) → [237](../shelf/deliver-in-person.md)
 - **第七次黎明 / The Seventh Dawn**　[241](../shelf/two-sets-of-vows.md) → [242](../shelf/two-bad-starts.md) → [243](../shelf/one-seven-blue.md) → [244](../shelf/keep-one-eye-open.md) → [245](../shelf/a-medal-for-a-tree.md) → [246](../shelf/wrong-side-of-the-bed.md) → [247](../shelf/house-on-my-roof.md) → [248](../shelf/warm-the-lamps.md) → [249](../shelf/nobody-finished.md) → [250](../shelf/sunday-on-the-water.md)
 - **她总赢一点 / One Better**　[257](../shelf/debut-sentence.md) → [258](../shelf/left-of-zero.md) → [259](../shelf/the-mountain-seat.md) → [260](../shelf/the-last-centimeter.md)
+- **小小的宇宙 / Pocket Universes**　[261](../shelf/button-one.md) → [262](../shelf/button-two.md) → [263](../shelf/button-three.md)
 
 <a id="vol-01"></a>
 
@@ -2219,3 +2220,31 @@ Faye uproots a mountain. Only the fourteen villains sitting under it know when s
 离地一厘米的时候，全场第一次看见高一等哭。她面前那个男孩问，认输有那么疼吗？
 
 One centimeter from the ground the crowd sees One Better cry for the first time. The boy asks her if losing really hurts that much.
+
+<a id="vol-27"></a>
+
+## 27　小小的宇宙 / Pocket Universes
+
+### 261 · [小小的宇宙 01 · 峡谷里有颗牙 / Pocket Universes 01 · A Tooth in the Canyon](../shelf/button-one.md)
+
+落环市 / Ringfall　｜　异星探险 / Alien adventure · 6 页 24 格 / 6 pages, 24 panels
+
+新长的两颗牙一碰，诺奇听见一万个人说话。他们想借一只牙刷。
+
+Noki taps his two new teeth together. Ten thousand people would like to borrow his toothbrush.
+
+### 262 · [小小的宇宙 02 · 请勿随地抛锚 / Pocket Universes 02 · No Anchoring](../shelf/button-two.md)
+
+落环市 / Ringfall　｜　海盗喜剧 / Pirate comedy · 6 页 24 格 / 6 pages, 24 panels
+
+第二颗行星没有陆地。岛民世世代代在一位会晕船的巨人身上开旅馆。
+
+The second planet has no land. Generations of islanders have run hotels on a seasick giant.
+
+### 263 · [小小的宇宙 03 · 星球肚子疼 / Pocket Universes 03 · A Planet With a Bellyache](../shelf/button-three.md)
+
+落环市 / Ringfall　｜　无对白 · 异星生命 / Wordless alien life · 6 页 24 格 / 6 pages, 24 panels
+
+第三粒纽扣打了一个嗝。落环市有三万扇窗同时起了一层薄荷味的雾。
+
+The third button burps. Thirty thousand windows in Ringfall mist over with peppermint.

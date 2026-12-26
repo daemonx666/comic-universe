@@ -223,3 +223,7 @@ From Earth a tiny notch remains on the right of the Moon. It lights once a night
 转完以后，每一艘船都得先来朝见一次小小的圈圈。
 
 At the end of each circuit every vessel owes an audience to little Loops.
+
+---
+
+[次年春天 / The following spring · 小小的宇宙 01 · 峡谷里有颗牙 / Pocket Universes 01 · A Tooth in the Canyon](../shelf/button-one.md)
