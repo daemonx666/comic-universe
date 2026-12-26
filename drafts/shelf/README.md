@@ -971,3 +971,27 @@ An alien learns to be late. The depot learns to use up its holidays.
 当一家瓷器店愿意赞助英雄时，先问清楚它想卖的是哪套茶具。
 
 When a crockery shop sponsors a hero, find out which dinner service it wants to sell.
+
+### 114 · [左手的右手 / Lefty’s Right Hand](../shelf/leftovers.md)
+
+弦月市 / Crescent City　｜　四格 × 6 / 6 four-panel strips
+
+六根手指招聘一位有右手的人。工资按手指还是按人结算，至今没有定论。
+
+Six fingers hire somebody with a right hand. Pay per finger or per person is still under debate.
+
+### 115 · [宿舍里请勿游泳 / No Swimming in the Dorm](../shelf/shoreleave.md)
+
+白帆市 / Whitecanvas　｜　四格 × 5 / 5 four-panel strips
+
+一片海的大学生活，从第一次被选中负责倒水开始。
+
+College life for a small sea begins with a turn fetching water.
+
+### 116 · [天花板上的假日 / A Day Off on the Ceiling](../shelf/ceiling-fan.md)
+
+鸣空市 / Highchime　｜　四格 × 6 / 6 four-panel strips
+
+黎珊休假第一天，整条街的人都在找她。她在楼上。
+
+Everyone on the block is looking for Sunny on her first day off. She’s upstairs.
