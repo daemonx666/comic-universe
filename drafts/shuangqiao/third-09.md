@@ -89,3 +89,7 @@ On page 31 let the tape run two seconds past the old cut and give the child her 
 | 4 | 她拉开他肩头的毯子。「你那句问我听见没有，真是你自己写的？」他点点头。 | She adjusts the blanket. “That bit asking if I heard. Did you really write that?” He nods. |
 | 5 | 「那就把剩下那些也写出来。一个都不许漏。你给谁当过儿子，当过爹，都给我写清楚。」 | “Then put down all the others. Don’t leave anybody out. Everyone whose son you’ve been, everyone whose father. Write them all down.” |
 | 6 | 贝尼先写了两位用毯子的老人。对面台阶上，露西亚和诺亚用埃琳娜的保温瓶盖给两人分茶。两只勺子碰到一起。 | Beni begins with the couple who sent a blanket. On the steps Lucía and Noa share out tea in the cap of Elena’s flask. Their spoons clink. |
+
+---
+
+[下一回 / Continue · 第三张脸 10 · 再叫我一遍 / A Third Face 10 · Say It Again](../shuangqiao/third-10.md)

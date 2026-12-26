@@ -132,3 +132,24 @@ A standalone story. [Who Takes the Fourth Step](../langu/fourth.md) puts the bri
 | 418 | [从里面开 / Open from Inside](../langu/clouds-08.md) | P29–32 | 21 |
 | 419 | [最后一场逃脱 / One Last Escape](../langu/clouds-09.md) | P33–36 | 21 |
 | 420 | [窗户朝哪边 / Which Way Does It Face?](../langu/clouds-10.md) | P37–40 | 21 |
+
+## 双桥市 / Shuangqiao　·　[第三张脸 / A Third Face](../shuangqiao/third-01.md)
+
+36 页、186 格 / 36 pages, 186 panels
+
+本篇接在[《不用像谁》](../shuangqiao/noa.md)之后。第 4 页的车票、第 15 页的驾驶证夹都要用到结尾。司机的家庭来历只适用于这份备选稿。
+
+Set after [Nobody’s Double](../shuangqiao/noa.md). Follow the tickets on page 4 and the licence wallet on page 15 to the end. The driver’s family history belongs to this draft alone.
+
+| 回 / Part | 标题 / Title | 页 / Pages | 格 / Panels |
+| --- | --- | --- | --- |
+| 421 | [两张夜票 / Two Night Tickets](../shuangqiao/third-01.md) | P01–04 | 20 |
+| 422 | [假装没听见 / Pretend You Didn’t Hear](../shuangqiao/third-02.md) | P05–07 | 16 |
+| 423 | [不是给死人的 / Not for the Dead](../shuangqiao/third-03.md) | P08–11 | 20 |
+| 424 | [请别修掉这三道线 / Leave Those Three Lines](../shuangqiao/third-04.md) | P12–15 | 20 |
+| 425 | [字幕员 / The Person Who Wrote Back](../shuangqiao/third-05.md) | P16–18 | 16 |
+| 426 | [河里的一间房 / The Room in the River](../shuangqiao/third-06.md) | P19–22 | 21 |
+| 427 | [坐在另一边 / Sit on the Other Side](../shuangqiao/third-07.md) | P23–26 | 20 |
+| 428 | [今天到这儿 / Last Stop](../shuangqiao/third-08.md) | P27–30 | 20 |
+| 429 | [他又喊了一次 / He Calls Again](../shuangqiao/third-09.md) | P31–33 | 17 |
+| 430 | [再叫我一遍 / Say It Again](../shuangqiao/third-10.md) | P34–36 | 16 |
