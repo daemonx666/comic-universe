@@ -115,3 +115,7 @@ Very tall slim 46-year-old man, slick silver hair visible above smooth white mou
 43 岁，黑色齐下巴直发，暗红长西装，几何银耳钉，怀抱两卷图纸。前项目主管，想抹去旧事故的责任。她隐瞒了节点还在工作，催顾重启时遭到拒绝。
 
 43-year-old woman, sharp black chin-length bob, long burgundy suit jacket, geometric silver studs, clutching two rolled plans. The former director hid the live nodes to bury her part in the old accident. Gu refuses her order to restart.
+
+---
+
+[24 页逐格脚本 / 24-page panel script · 寂静之城外传 · 我就在门外 / City of Silence · Right Outside](../tidehaven/outside-the-door.md)

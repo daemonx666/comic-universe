@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15)
 
 ## 连载顺序 / Reading order
 
@@ -1201,3 +1201,15 @@ A gunman demands the whole city watch his duel. The director agrees and offers h
 两把枪，三双眼睛，六只蝉。导播能救下谁，要看一匹马的鼻子先碰到哪条线。
 
 Two guns, three pairs of eyes and six cicadas. Who Mo can save depends on which line a horse touches first.
+
+<a id="vol-15"></a>
+
+## 15　十城长篇脚本 / Ten Cities on the Page
+
+### 141 · [寂静之城外传 · 我就在门外 / City of Silence · Right Outside](../tidehaven/outside-the-door.md)
+
+临潮市 / Tidehaven　｜　24 页漫画脚本 / 24-page comic script
+
+陈一舟问谁愿意进无声大厅。一个人摇了头。这是他拿走备用钥匙以后的十分钟。
+
+Evan asks for volunteers to enter the Silent Hall. One man shakes his head. These are the ten minutes after he takes the spare key.
