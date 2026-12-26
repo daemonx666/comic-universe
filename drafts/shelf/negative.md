@@ -211,3 +211,7 @@ On the drive back Kit asks Jo if she’s free tomorrow.
 “A family portrait. Three of us.”
 
 “For four thousand I might be.”
+
+---
+
+[同城另一篇 / Same city · 看我，不许眨眼 / Watch Me, Don’t Blink](../shelf/watch-me.md)

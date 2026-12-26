@@ -213,3 +213,7 @@ How many seconds does it say?
 Three equal strips. Red digits at 00:07. Then 00:00. Vivi brings her hand out from under the table. She has written two names in red pencil on her trousers.
 
 Pull back. Both white legs, knee to ankle, are covered in shorthand.
+
+---
+
+[同城另一篇 / Same city · 第九秒的证人 / The Ninth-Second Witness](../shelf/ninth.md)

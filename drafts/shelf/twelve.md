@@ -145,3 +145,7 @@ Twelve women put their pens down together and start breakfast in twelve differen
 第一幕给窗边的女人半格去抹嘴角的面包屑。文晞事先订了十三份早餐，知道会面时间，但不知道她们为什么提早见面。市长本人的死是一笔被压到最后一天才清算的时间债，第一幕的嫌疑人里没有凶手。
 
 Give the mayor by the window half a panel to wipe away a crumb. Wren ordered thirteen breakfasts knowing the meeting time, without knowing why the copies had gathered early. The original died when her deferred time debt fell due. There is no murderer among the opening suspects.
+
+---
+
+[同城另一篇 / Same city · 十一分钟的市长 / Mayor for Eleven Minutes](../shelf/interim.md)

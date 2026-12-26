@@ -186,3 +186,7 @@ Her smile goes.
 She thinks about it. “Okay. Cameras off first.”
 
 Last panel. Black. A teacher’s whistle, then a dozen bodies hitting the sand together.
+
+---
+
+[同城另一篇 / Same city · 最后一个上岸的人 / Last One Out of the Water](../shelf/whistle.md)

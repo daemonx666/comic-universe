@@ -161,3 +161,7 @@ Only on the last page do the forecast captions translate it.
 The booth below has a drawing of the surface. Six has given the sky the depth of a shoebox. Canopy objects a few times, then pencils a lid on the horizon herself. Six can finally hang it over her bed.
 
 **画面约定 / Art note**　第一次见面后，地表人物的气泡尾端一律朝上，地底人的朝下。救援跨页把书转到横向，两种尾端第一次指向同一条水平线。 / After first contact point surface speech tails up and subterranean ones down. Turn the book sideways for the rescue. For the first time both point along the same horizon.
+
+---
+
+[同城另一篇 / Same city · 那场雨只有一滴 / A Rain of One Drop](../shelf/one-drop.md)

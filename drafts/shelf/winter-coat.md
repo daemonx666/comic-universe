@@ -181,3 +181,7 @@ Next afternoon Galo received a message.
 He gave five stars.
 
 **A little tight. Especially when she held me.**
+
+---
+
+[同城另一篇 / Same city · 尾巴替身 / Stunt Tail](../shelf/stunt.md)

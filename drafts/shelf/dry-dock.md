@@ -197,3 +197,7 @@ She loses her post. Six months later Nine Masts has four cables and a coat of di
 An empty cage hangs at the entrance. The last invoice from Sales is taped above it.
 
 **Hamster returned. Rent overdue by 3,720 minutes.**
+
+---
+
+[同城另一篇 / Same city · 拆船人也有年假 / Shipbreakers Get Holidays Too](../shelf/inherited.md)

@@ -150,3 +150,7 @@ Two inks on the attached slip.
 
 > Rule three came later. Please find the first shift book.
 > Found it. Rule three used to say, “If someone applauds, please remain seated. Wait for the people onstage to take their bow.”
+
+---
+
+[同城另一篇 / Same city · 请等台上的人谢幕 / Wait for the Bow](../shelf/bow.md)

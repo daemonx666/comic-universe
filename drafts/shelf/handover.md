@@ -229,3 +229,7 @@ They lose to the same elderly ladies again. Henry goes for water and gives New W
 “I stayed in Rainport because I like century eggs.”
 
 In the workshop a huge dinosaur stands on two iron feet. Its tail has a windshield wiper motor from a coach. It wags.
+
+---
+
+[同城另一篇 / Same city · 恐龙尾巴的最后一班车 / The Last Bus for a Dinosaur Tail](../shelf/tail.md)

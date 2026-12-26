@@ -197,3 +197,7 @@ Opal is taken away. Seven surrender forms are voided. Bea brings Don a housing a
 A panel of spilled ginger tea beneath the arch. Wet paw prints cross it, the left rear print fainter than the other three. Don pulls a hot-water bottle from his coat. A very cross cat hangs on to his cuff.
 
 The file originally said seven recovered. Don insisted on seven people and one cat. Bea agreed.
+
+---
+
+[同城另一篇 / Same city · 我想领一个坏天气 / I’d Like to Adopt Some Bad Weather](../shelf/rough.md)

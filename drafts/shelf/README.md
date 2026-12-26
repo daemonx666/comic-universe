@@ -588,3 +588,19 @@ Tonight both Yaos claim to be the copy. The professor has left one pay slip for 
 剧组压缩预算，把一个动作演员拆成了三个片酬比他低的临时工。
 
 To cut costs a studio splits one stunt performer into three cheaper extras.
+
+### 069 · [那场雨只有一滴 / A Rain of One Drop](../shelf/one-drop.md)
+
+垂海市 / Overdeep　｜　地底人 · 天灾救援 / Subterranean rescue
+
+从未见过下雨的城市要学一件事，怎样把一滴水摔碎。
+
+A city where it never rains needs to learn to shatter a drop.
+
+### 070 · [第九秒的证人 / The Ninth-Second Witness](../shelf/ninth.md)
+
+凯旋市 / Laurelbend　｜　反英雄 · 新闻惊悚 / Antihero, newsroom thriller
+
+一位不能留下录音的接线员，在八秒钟内做完了整场直播。听众花了一天才听全。
+
+A dispatcher who can’t keep a recording broadcasts her story in eight seconds. It takes all day to hear.
