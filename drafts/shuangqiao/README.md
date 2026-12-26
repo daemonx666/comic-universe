@@ -127,3 +127,7 @@ Tall 36-year-old with long black braid, scarlet shawl and ring of brass keys on 
 ---
 
 [地球历 242 年 · 假设未来 / Possible future · 242 · 请闭上眼睛 / Please Close Your Eyes](../shelf/portrait-asleep.md)
+
+---
+
+[地方传说 / Local legend · 元年异闻 · 卖脸的人卖掉了自己 / Year One · The Mask Seller Sells Himself](../shuangqiao/year-one.md)

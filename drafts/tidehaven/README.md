@@ -141,3 +141,7 @@ Very tall slim 46-year-old man, slick silver hair visible above smooth white mou
 ---
 
 [第三案候选 / A possible third case · 错误博士 · 最后一个普通人 01 · 今天按小时算 / Dr. Error · The Last Ordinary Human 01 · Paid by the Hour](../tidehaven/ordinary-one.md)
+
+---
+
+[地方传说 / Local legend · 元年异闻 · 把水位刻在下面 / Year One · Carve It Underneath](../tidehaven/year-one.md)

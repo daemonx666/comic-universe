@@ -119,3 +119,7 @@ Lanky 32-year-old man, long face, gray engineering jacket, orange hard hat, grip
 ---
 
 [地球历 242 年 · 假设未来 / Possible future · 242 · 出售踏空者的最后三步 / Airwalker’s Last Three Steps for Sale](../shelf/stairs-for-sale.md)
+
+---
+
+[地方传说 / Local legend · 元年异闻 · 七尺巷的地址 / Year One · An Address on Seven-Foot Lane](../langu/year-one.md)
