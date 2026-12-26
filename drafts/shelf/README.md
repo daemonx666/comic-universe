@@ -24,6 +24,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **六月大盗 / The June Job**　[127](../shelf/thief-in-june.md) → [128](../shelf/thief-in-winter.md)
 - **牙签与大磕巴 / Toothpick and Chatter**　[129](../shelf/loose-tooth.md) → [130](../shelf/full-set.md)
 - **拖星人 / Starhauler**　[131](../shelf/parking-ticket.md) → [132](../shelf/bead-seat.md) → [133](../shelf/mile-minus-one.md) → [134](../shelf/call-the-yard.md) → [135](../shelf/deep-water.md)
+- **眼底枪手 / The Gun Behind Your Eye**　[139](../shelf/first-look.md) → [140](../shelf/photo-finish.md)
 
 <a id="vol-01"></a>
 
@@ -1184,3 +1185,19 @@ A family poses under the same tree every year. In each photograph an astronaut s
 全副武装的入侵舰队被一位收废品的大爷买走了。舰长要求退货。
 
 A scrap dealer buys a fully armed invasion fleet. The admiral demands a refund.
+
+### 139 · [眼底枪手 上 · 决斗请开电视 / The Gun Behind Your Eye I · Watch the Duel Live](../shelf/first-look.md)
+
+西风市 / Westwind　｜　太空西部 · 直播劫持 / Space western, a hijacked broadcast
+
+一名枪手要求全城同时收看他的决斗。导播答应了，还替他加了一台摄像机。
+
+A gunman demands the whole city watch his duel. The director agrees and offers him an extra camera.
+
+### 140 · [眼底枪手 下 · 请看终点照片 / The Gun Behind Your Eye II · Photo Finish](../shelf/photo-finish.md)
+
+西风市 / Westwind　｜　异星决斗 · 双机位 / Offworld duel, two cameras
+
+两把枪，三双眼睛，六只蝉。导播能救下谁，要看一匹马的鼻子先碰到哪条线。
+
+Two guns, three pairs of eyes and six cicadas. Who Mo can save depends on which line a horse touches first.
