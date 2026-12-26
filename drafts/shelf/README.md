@@ -251,3 +251,11 @@ Three criminals, two chairs. They wait for their mother to serve dinner. She’s
 她每次都在最危险的时候来救你。再仔细想想，最危险的时候也都是她挑的。
 
 She always rescues you at the moment of greatest danger. Think back. She picked those moments too.
+
+### 030 · [口令是鲸落 / The Password Is Whalefall](../shelf/orbit.md)
+
+落环市 / Ringfall　｜　非人类反派 · 太空歌剧 / Nonhuman antagonist, space opera
+
+它包围过三颗行星。现在它被困在一只八岁男孩的乳牙盒里，统治着七粒纽扣。
+
+It has besieged three planets. Now it rules seven buttons from an eight-year-old’s tooth box.

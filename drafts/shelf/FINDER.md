@@ -12,11 +12,11 @@ Search this page for a name, alias or city. Follow a title for character designs
 
 ### 异常与秘密研究 / Anomalies and research
 
-[003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [007 空座合唱团 / The Empty Chair Choir](../shelf/chorus.md) · [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md) · [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md) · [023 西装里的十七层楼 / Seventeen Stories to a Suit](../shelf/tailor.md) · [025 她身上有家乡的气味 / She Smells Like Home](../shelf/perfume.md) · [027 冻日夫人 / Madame Winter Sun](../shelf/sunbreaker.md)
+[003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [007 空座合唱团 / The Empty Chair Choir](../shelf/chorus.md) · [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md) · [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md) · [023 西装里的十七层楼 / Seventeen Stories to a Suit](../shelf/tailor.md) · [025 她身上有家乡的气味 / She Smells Like Home](../shelf/perfume.md) · [027 冻日夫人 / Madame Winter Sun](../shelf/sunbreaker.md) · [030 口令是鲸落 / The Password Is Whalefall](../shelf/orbit.md)
 
 ### 地外与其他族群 / Offworld and other peoples
 
-[002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [008 我妈退了一层皮 / My Mother Shed a Skin](../shelf/winter-coat.md) · [009 逆落区，今晚下人 / People Falling Up Tonight](../shelf/upfall.md) · [017 海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](../san-vela/night-desk.md) · [025 她身上有家乡的气味 / She Smells Like Home](../shelf/perfume.md)
+[002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [008 我妈退了一层皮 / My Mother Shed a Skin](../shelf/winter-coat.md) · [009 逆落区，今晚下人 / People Falling Up Tonight](../shelf/upfall.md) · [017 海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](../san-vela/night-desk.md) · [025 她身上有家乡的气味 / She Smells Like Home](../shelf/perfume.md) · [030 口令是鲸落 / The Password Is Whalefall](../shelf/orbit.md)
 
 ### 身份与权力 / Identity and power
 
@@ -24,7 +24,7 @@ Search this page for a name, alias or city. Follow a title for character designs
 
 ### 家人、朋友与日常 / Friends, family and daily life
 
-[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [008 我妈退了一层皮 / My Mother Shed a Skin](../shelf/winter-coat.md) · [011 洗衣机比我先交了房租 / The Washer Paid Rent Before I Did](../tidehaven/washer.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md) · [016 请寄往有苹果的夏天 / Address It to the Summer With Apples](../northwick/orchard.md) · [017 海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](../san-vela/night-desk.md) · [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md) · [019 狐狸少了一颗牙 / One Tooth Short](../hoshikawa/lost-tooth.md) · [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md) · [024 缺考之王 / King of Absence](../shelf/class-photo.md) · [026 甲方要求人山人海 / The Client Wants a Crowd](../shelf/crowd.md) · [027 冻日夫人 / Madame Winter Sun](../shelf/sunbreaker.md) · [028 刀叉摆反了 / The Fork Is on the Wrong Side](../shelf/cutlery.md)
+[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [008 我妈退了一层皮 / My Mother Shed a Skin](../shelf/winter-coat.md) · [011 洗衣机比我先交了房租 / The Washer Paid Rent Before I Did](../tidehaven/washer.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md) · [016 请寄往有苹果的夏天 / Address It to the Summer With Apples](../northwick/orchard.md) · [017 海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](../san-vela/night-desk.md) · [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md) · [019 狐狸少了一颗牙 / One Tooth Short](../hoshikawa/lost-tooth.md) · [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md) · [024 缺考之王 / King of Absence](../shelf/class-photo.md) · [026 甲方要求人山人海 / The Client Wants a Crowd](../shelf/crowd.md) · [027 冻日夫人 / Madame Winter Sun](../shelf/sunbreaker.md) · [028 刀叉摆反了 / The Fork Is on the Wrong Side](../shelf/cutlery.md) · [030 口令是鲸落 / The Password Is Whalefall](../shelf/orbit.md)
 
 ### 暗案与惊悚 / Crime and suspense
 
@@ -63,3 +63,4 @@ Search this page for a name, alias or city. Follow a title for character designs
 | [027 冻日夫人 / Madame Winter Sun](../shelf/sunbreaker.md) | 午岛市 / Meridian Isle | 埃拉·瓦斯 · 冻日夫人 / Ella Voss · Madame Winter Sun<br>乔瓦 · 火柴人 / Jova · Matchstick<br>比莉·潘 / Billie Pan |
 | [028 刀叉摆反了 / The Fork Is on the Wrong Side](../shelf/cutlery.md) | 栗港市 / Chestnut Bay | 秦嘉 · 大姐 / Gia Qin · Eldest<br>秦义 · 二哥 / Ivan Qin · Middle<br>秦静 · 幺妹 / June Qin · Youngest<br>柳果 / Clover Liu |
 | [029 我们班的队长是坏人 / Our Captain Is the Villain](../shelf/captain.md) | 风阶市 / Windstairs | 卢夕 · 好队长 / Lucy Lu · Captain Kind<br>宫梁 · 鹤嘴 / Ren Gong · Crane<br>李益平 / Penn Li |
+| [030 口令是鲸落 / The Password Is Whalefall](../shelf/orbit.md) | 落环市 / Ringfall | 环君 / The Ring Regent<br>诺奇 / Noki<br>艾未冬 · 解缆员 / Winter Ai · The Castoff<br>碎浪 / Broken Surf |
