@@ -31,7 +31,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **千人龙 / The Thousandfold Dragon**　[178](../shelf/last-scale.md) → [179](../shelf/dragon-zero.md) → [180](../shelf/dragon-dance.md)
 - **星期日大使 / The Sunday Ambassador**　[187](../shelf/foreign-post.md) → [188](../shelf/four-clocks.md) → [189](../shelf/missing-shadow.md) → [190](../shelf/home-post.md)
 - **败者专车 / A Ride for the Loser**　[211](../shelf/loser-fare.md) → [212](../shelf/fare-two.md) → [213](../shelf/home-bound.md)
-- **怪物家谱 / A Family of Monsters**　[221](../shelf/second-widow.md) → [222](../shelf/hollow-coat.md) → [223](../shelf/furnace-visiting-hour.md)
+- **怪物家谱 / A Family of Monsters**　[221](../shelf/second-widow.md) → [222](../shelf/hollow-coat.md) → [223](../shelf/furnace-visiting-hour.md) → [224](../shelf/borrowed-pink.md) → [225](../shelf/stockyard-of-stags.md) → [226](../shelf/the-eleventh-negative.md)
 
 <a id="vol-01"></a>
 
@@ -1908,3 +1908,27 @@ The grandson who could hide an entire darkroom inside his chest insists he’s o
 父亲认了两场纵火。法庭只判过他一场，女儿只记得另一场。
 
 Her father admits to two fires. The court tried him for one. His daughter only remembers the other.
+
+### 224 · [怪物家谱 Ⅳ · 这条裙子是借的 / A Family of Monsters IV · The Dress Is Borrowed](../shelf/borrowed-pink.md)
+
+鎏河市 / Goldrun　｜　爱情旧事 · 摄影 / Romance, photography
+
+白瑛为了拍一张结婚照等了四十九年。她还欠洗衣店一条裙子。
+
+Ivy waited forty-nine years for a wedding portrait. She still owes the laundry a dress.
+
+### 225 · [怪物家谱 Ⅴ · 种鹿场 / A Family of Monsters V · The Stag Nursery](../shelf/stockyard-of-stags.md)
+
+鎏河市 / Goldrun　｜　地下探险 · 家族生意 / Underground adventure, family business
+
+站台底下有座伐木场。每棵树的年轮里，都坐着一个不同年纪的祖父。
+
+There’s a timber yard under the platform. Inside each tree’s rings sits Granddad at a different age.
+
+### 226 · [怪物家谱 Ⅵ · 第十一张 / A Family of Monsters VI · The Eleventh Exposure](../shelf/the-eleventh-negative.md)
+
+鎏河市 / Goldrun　｜　十二秒动作戏 / Twelve seconds of action
+
+一座车站正在被连根拔起，年轻的铁林却只肯花前两秒救人。
+
+An entire station is coming up by the roots. Young Ironwood only gives the rescue two seconds.

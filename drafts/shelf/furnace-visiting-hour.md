@@ -87,3 +87,7 @@ Lina turned. Grandma had changed into a pink dress and carried an embroidered ba
 「小蓝，给奶奶拍张结婚照吧。」
 
 “Sweetheart. Will you take my wedding picture?”
+
+---
+
+[下一回 / Continue · 怪物家谱 Ⅳ · 这条裙子是借的 / A Family of Monsters IV · The Dress Is Borrowed](../shelf/borrowed-pink.md)
