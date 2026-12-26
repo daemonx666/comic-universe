@@ -91,3 +91,7 @@ Match the raised hands across ten minutes and twenty-nine years. These arches ar
 | 3 | 乌尔莎面前的电话响了整整一分钟。她把吊装叫停。 | The phone in front of Ursa rang for a whole minute. She called off the lift. |
 | 4 | 现在。索伦「明天第一班船运来拆除队。把拱底那些空洞填上，以后再没有风。还你一个真正的地面。」 | Today. Søren. “First boat tomorrow brings a demolition crew. Fill the cavities under the arch. No more draughts. Give you solid ground.” |
 | 5 | 西格丽把听筒放回去。「底下有扇门。风往回走那一下，是有人从里头把门关了。」 | Sigrid hangs up. “There’s a door down there. When the wind turned, somebody shut it from inside.” |
+
+---
+
+[下一回 / Continue · 冬日来电 04 · 给下面寄一封 / Winter Call 04 · A Letter Downstairs](../northwick/winter-04.md)

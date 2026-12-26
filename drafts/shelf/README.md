@@ -54,7 +54,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **第三张脸 / A Third Face**　[421](../shuangqiao/third-01.md) → [422](../shuangqiao/third-02.md) → [423](../shuangqiao/third-03.md) → [424](../shuangqiao/third-04.md) → [425](../shuangqiao/third-05.md) → [426](../shuangqiao/third-06.md) → [427](../shuangqiao/third-07.md) → [428](../shuangqiao/third-08.md) → [429](../shuangqiao/third-09.md) → [430](../shuangqiao/third-10.md)
 - **禁书修复室 / The Banned Book Bindery**　[431](../granville/bindery-01.md) → [432](../granville/bindery-02.md) → [433](../granville/bindery-03.md) → [434](../granville/bindery-04.md) → [435](../granville/bindery-05.md) → [436](../granville/bindery-06.md) → [437](../granville/bindery-07.md) → [438](../granville/bindery-08.md) → [439](../granville/bindery-09.md) → [440](../granville/bindery-10.md)
 - **夜间重播 / Late Repeat**　[441](../neonfall/repeat-01.md) → [442](../neonfall/repeat-02.md) → [443](../neonfall/repeat-03.md) → [444](../neonfall/repeat-04.md) → [445](../neonfall/repeat-05.md) → [446](../neonfall/repeat-06.md) → [447](../neonfall/repeat-07.md) → [448](../neonfall/repeat-08.md) → [449](../neonfall/repeat-09.md) → [450](../neonfall/repeat-10.md)
-- **冬日来电 / Winter Call**　[451](../northwick/winter-01.md) → [452](../northwick/winter-02.md) → [453](../northwick/winter-03.md)
+- **冬日来电 / Winter Call**　[451](../northwick/winter-01.md) → [452](../northwick/winter-02.md) → [453](../northwick/winter-03.md) → [454](../northwick/winter-04.md) → [455](../northwick/winter-05.md) → [456](../northwick/winter-06.md)
 
 <a id="vol-01"></a>
 
@@ -3863,3 +3863,27 @@ A pair of gloves without palms. Furniture built to meet the ceiling. Sigrid sees
 纪念馆里，市民用一根手指就能让乌尔莎回家。她的女儿试了九年，真正的那座拱还是差一块。
 
 At the museum one finger sends Ursa home. Her daughter has spent nine years trying to find the last piece of the real arch.
+
+### 454 · [冬日来电 04 · 给下面寄一封 / Winter Call 04 · A Letter Downstairs](../northwick/winter-04.md)
+
+诺斯维克市 / Northwick　｜　诺斯维克第二案 · 极地冒险 / Northwick II, polar adventure · P13–16 · 20 格 / 20 panels
+
+两位邮差在一张停用的线路图上吵了十分钟。妹妹已经把第一封信用一块土豆刻好了。
+
+Two postal workers argue over a dead route for ten minutes. Meanwhile Inga has carved the first letter out of a potato.
+
+### 455 · [冬日来电 05 · 山里有邮局 / Winter Call 05 · The Other Post Office](../northwick/winter-05.md)
+
+诺斯维克市 / Northwick　｜　诺斯维克第二案 · 极地冒险 / Northwick II, polar adventure · P17–20 · 20 格 / 20 panels
+
+铁盒里送回来两张邮票。一张给开门的人。一张给关门以后还得住在里面的人。
+
+Two stamps in the tin. One for the person who opens a door. One for whoever has to live behind it after it closes.
+
+### 456 · [冬日来电 06 · 她自己说 / Winter Call 06 · Let Her Speak](../northwick/winter-06.md)
+
+诺斯维克市 / Northwick　｜　诺斯维克第二案 · 极地冒险 / Northwick II, polar adventure · P21–24 · 20 格 / 20 panels
+
+三拨人上门谈乌尔莎要不要再干一年。谁也没想到，他们会领到同一份差事。
+
+Three groups come to discuss one more year on the job. All three leave with the same assignment.
