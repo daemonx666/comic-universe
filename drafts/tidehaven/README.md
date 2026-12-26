@@ -135,3 +135,7 @@ Very tall slim 46-year-old man, slick silver hair visible above smooth white mou
 ---
 
 [滚滚专篇 / Tumble special · 滚滚出差 · 第四只袜子 / Tumble on the Road · The Fourth Sock](../shelf/the-fourth-sock.md)
+
+---
+
+[第三案候选 / A possible third case · 错误博士 · 最后一个普通人 01 · 今天按小时算 / Dr. Error · The Last Ordinary Human 01 · Paid by the Hour](../tidehaven/ordinary-one.md)

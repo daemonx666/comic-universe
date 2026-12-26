@@ -369,3 +369,7 @@ Evan lifts the cover on his plate. Nora has saved him rice and chicken cut very 
 「放心。」唐汐说。「老板送的。」
 
 “Relax,” says Nora. “On the house.”
+
+---
+
+[第三案候选 / A possible third case · 错误博士 · 最后一个普通人 01 · 今天按小时算 / Dr. Error · The Last Ordinary Human 01 · Paid by the Hour](../tidehaven/ordinary-one.md)
