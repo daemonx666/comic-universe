@@ -1,10 +1,10 @@
 # 新作书架 · Story shelf
 
-[按题材和人物查找 / Theme and cast index](FINDER.md) · [十城草稿 / City drafts](../README.md) · [《寂静之城》分镜 / City of Silence](../tidehaven/city-of-silence.md) · [群像 / Art](../CAST.md)
+[百篇选读 / Editor’s picks](PICKS.md) · [按题材和人物查找 / Theme and cast index](FINDER.md) · [十城草稿 / City drafts](../README.md) · [《寂静之城》分镜 / City of Silence](../tidehaven/city-of-silence.md) · [群像 / Art](../CAST.md)
 
-地球历 217 年。地球只有一个国家，各地有自己的生活。编号方便找稿，任选一篇开始。全为创作备选，部分包含恐怖情节与结局。
+主线从地球历 217 年开始，前传另标年份。地球只有一个国家，各地有自己的生活。编号方便找稿，连载按下方顺序阅读。全为创作备选，部分包含恐怖情节与结局。
 
-Earth Year 217. One country, many local ways of life. Start anywhere. These are non-canon drafts with occasional horror and spoilers.
+The main era begins in Earth Year 217. Prequels carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
 [普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10)
 
