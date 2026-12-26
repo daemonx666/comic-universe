@@ -54,7 +54,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **第三张脸 / A Third Face**　[421](../shuangqiao/third-01.md) → [422](../shuangqiao/third-02.md) → [423](../shuangqiao/third-03.md) → [424](../shuangqiao/third-04.md) → [425](../shuangqiao/third-05.md) → [426](../shuangqiao/third-06.md) → [427](../shuangqiao/third-07.md) → [428](../shuangqiao/third-08.md) → [429](../shuangqiao/third-09.md) → [430](../shuangqiao/third-10.md)
 - **禁书修复室 / The Banned Book Bindery**　[431](../granville/bindery-01.md) → [432](../granville/bindery-02.md) → [433](../granville/bindery-03.md) → [434](../granville/bindery-04.md) → [435](../granville/bindery-05.md) → [436](../granville/bindery-06.md) → [437](../granville/bindery-07.md) → [438](../granville/bindery-08.md) → [439](../granville/bindery-09.md) → [440](../granville/bindery-10.md)
 - **夜间重播 / Late Repeat**　[441](../neonfall/repeat-01.md) → [442](../neonfall/repeat-02.md) → [443](../neonfall/repeat-03.md) → [444](../neonfall/repeat-04.md) → [445](../neonfall/repeat-05.md) → [446](../neonfall/repeat-06.md) → [447](../neonfall/repeat-07.md) → [448](../neonfall/repeat-08.md) → [449](../neonfall/repeat-09.md) → [450](../neonfall/repeat-10.md)
-- **冬日来电 / Winter Call**　[451](../northwick/winter-01.md) → [452](../northwick/winter-02.md) → [453](../northwick/winter-03.md) → [454](../northwick/winter-04.md) → [455](../northwick/winter-05.md) → [456](../northwick/winter-06.md)
+- **冬日来电 / Winter Call**　[451](../northwick/winter-01.md) → [452](../northwick/winter-02.md) → [453](../northwick/winter-03.md) → [454](../northwick/winter-04.md) → [455](../northwick/winter-05.md) → [456](../northwick/winter-06.md) → [457](../northwick/winter-07.md) → [458](../northwick/winter-08.md) → [459](../northwick/winter-09.md)
 
 <a id="vol-01"></a>
 
@@ -3887,3 +3887,27 @@ Two stamps in the tin. One for the person who opens a door. One for whoever has 
 三拨人上门谈乌尔莎要不要再干一年。谁也没想到，他们会领到同一份差事。
 
 Three groups come to discuss one more year on the job. All three leave with the same assignment.
+
+### 457 · [冬日来电 07 · 纪念谁 / Winter Call 07 · In Whose Honour](../northwick/winter-07.md)
+
+诺斯维克市 / Northwick　｜　诺斯维克第二案 · 极地冒险 / Northwick II, polar adventure · P25–28 · 20 格 / 20 panels
+
+城里有十一家商店出售扛山人的小石像。只有一家还留着底下那块石头原来的样子。
+
+Eleven shops sell little carvings of the Mountain Bearer. One still remembers what the stone beneath her looked like.
+
+### 458 · [冬日来电 08 · 往下送 / Winter Call 08 · Send It Down](../northwick/winter-08.md)
+
+诺斯维克市 / Northwick　｜　诺斯维克第二案 · 极地冒险 / Northwick II, polar adventure · P29–32 · 20 格 / 20 panels
+
+地底架桥匠拒收了一件重得要命的退货。西格丽要先找到当年寄件的人。
+
+The bridgewrights below refuse a very heavy return. Sigrid must find out who sent it in the first place.
+
+### 459 · [冬日来电 09 · 开门，关门 / Winter Call 09 · Open, Shut](../northwick/winter-09.md)
+
+诺斯维克市 / Northwick　｜　诺斯维克第二案 · 极地冒险 / Northwick II, polar adventure · P33–36 · 20 格 / 20 panels
+
+第十二道拱亮了白灯。乌尔莎把伸到一半的手收了回去。她在等一盏从来不算进总数的灯。
+
+The twelfth arch goes white. Ursa takes back the hand she’d started to lower. She’s waiting for a light nobody has ever counted.

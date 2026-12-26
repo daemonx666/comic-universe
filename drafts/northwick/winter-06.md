@@ -97,3 +97,7 @@ Let Ursa set the terms in her own words. A knockdown chair with joints recalling
 | 3 | 地下那半截，他们已经做好了。 | Their half is already built. |
 | 4 | 上面那一枚，刻露在纸上描了一道翠绿的弧。七粒响石一齐摇动。英格把纸斜过来，看见石像台座上那条被雪遮住的线。 | For the upper key Keru traces an emerald arc. Seven stones shake together. Inga tilts the sheet and sees a snow-covered line on a statue plinth. |
 | 5 | 乌尔莎在桌子那头伸手。「把图拿过来。从这个方向，我从来没看过我自己。」 | Ursa reaches from the far end of the table. “Bring it over. Never seen myself from that side.” |
+
+---
+
+[下一回 / Continue · 冬日来电 07 · 纪念谁 / Winter Call 07 · In Whose Honour](../northwick/winter-07.md)
