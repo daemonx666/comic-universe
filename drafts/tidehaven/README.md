@@ -123,3 +123,7 @@ Very tall slim 46-year-old man, slick silver hair visible above smooth white mou
 ---
 
 [第二案候选 / A possible second case · 错误博士 · 退货之夜 Ⅰ · 晚饭逃跑了 / Dr. Error · Many Happy Returns I · Dinner Makes a Break for It](../shelf/return-slip.md)
+
+---
+
+[书信外传 / Letters · 顾博士，请把那封信还给我 / Dr. Gu, Please Return My Letter](../shelf/return-my-letter.md)

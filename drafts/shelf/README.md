@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19)
 
 ## 连载顺序 / Reading order
 
@@ -1541,3 +1541,31 @@ The head orders a turn east. One of the other 999 scales refuses. The remaining 
 整条龙脱落在地。它的第一千名舞者只有六岁大，从出生起就没下过床。
 
 The dragon comes off like a shed skin. Its thousandth dancer is six years old. She has never left her bed.
+
+<a id="vol-19"></a>
+
+## 19　远方来信 / Letters from Afar
+
+### 181 · [神仙的被子该寄到几楼 / Which Floor for a God’s Quilt?](../shelf/dear-neighbor.md)
+
+辉浦市 / Dawnharbor　｜　超人家书 · 母亲喜剧 / Letters home, a superhuman comedy
+
+一位母亲第一次来看在外地上班的儿子。整座城的人都来接站，只有她儿子没来。
+
+A mother visits her son at work for the first time. The entire city meets her train. Everybody except her son.
+
+### 182 · [本人自愿退出地球 / I Wish to Withdraw from Earth](../shelf/planetary-transfer.md)
+
+软沙市 / Softstrand　｜　外星寄宿生 · 校园通信 / Offworld student correspondence
+
+人类高中生把退学申请寄到了外星。三天后，母星派来一艘长达两公里的校车接他。
+
+A human teenager sends his withdrawal letter offworld. Three days later a two-kilometer school bus from home arrives for him.
+
+### 183 · [顾博士，请把那封信还给我 / Dr. Gu, Please Return My Letter](../shelf/return-my-letter.md)
+
+临潮市 / Tidehaven　｜　寂静之城后日谈 · 羁押通信 / City of Silence, letters from custody
+
+顾闻声背得出八年前那封感谢信里的每一个字。写信的人说，他漏了背面。
+
+Adrian Gu knows every word of an eight-year-old thank-you letter. Its author says he missed the back.
