@@ -91,3 +91,7 @@ He glanced up. One beat of the black side sent an endless wall of air through th
 「今天。」他说。「一个都不会少。」
 
 “Today,” he said. “Everyone’s coming.”
+
+---
+
+[下一回 / Continue · 飞行学校 Ⅳ · 第一届同学会 / The Flight School IV · First Class Reunion](../shelf/wash-the-window.md)

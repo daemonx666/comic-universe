@@ -39,7 +39,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **消失的周末 / The Missing Weekend**　[271](../shelf/weekend-is-late.md) → [272](../shelf/no-sugar.md) → [273](../shelf/ask-for-the-real-thing.md) → [274](../shelf/per-square-inch.md) → [275](../shelf/hold-the-line.md)
 - **故乡在地球 / Earth Is Home**　[281](../shelf/the-baby-at-the-stop.md) → [282](../shelf/twenty-eight-lunches.md) → [283](../shelf/bugle-in-the-freezer.md) → [284](../shelf/four-hands-for-lunch.md) → [285](../shelf/evacuation-test.md) → [286](../shelf/last-war-prize.md) → [287](../shelf/attendance-at-the-quay.md) → [288](../shelf/the-passenger-list.md) → [289](../shelf/last-flight-of-skiff.md) → [290](../shelf/bring-some-thread.md)
 - **错误博士 · 最后一个普通人 / Dr. Error · The Last Ordinary Human**　[291](../tidehaven/ordinary-one.md) → [292](../tidehaven/ordinary-two.md) → [293](../tidehaven/ordinary-three.md) → [294](../tidehaven/ordinary-four.md) → [295](../tidehaven/ordinary-five.md) → [296](../tidehaven/ordinary-six.md) → [297](../tidehaven/ordinary-seven.md) → [298](../tidehaven/ordinary-eight.md) → [299](../tidehaven/ordinary-nine.md) → [300](../tidehaven/ordinary-ten.md)
-- **飞行学校 / The Flight School**　[311](../shelf/southbound-bus.md) → [312](../shelf/weigh-in-at-dusk.md) → [313](../shelf/the-test-pilot.md)
+- **飞行学校 / The Flight School**　[311](../shelf/southbound-bus.md) → [312](../shelf/weigh-in-at-dusk.md) → [313](../shelf/the-test-pilot.md) → [314](../shelf/wash-the-window.md) → [315](../shelf/haircut-on-the-cliff.md) → [316](../shelf/kito-in-a-cloud.md)
 
 <a id="vol-01"></a>
 
@@ -2672,3 +2672,27 @@ Lena takes Anan for a test flight. He’s three kilos short. Second attempt, the
 瑞安想飞得更快，决定把最怕的东西贴在头盔背面。贴到一半，他看见了真正让自己害怕的人。
 
 Ryan wants more speed. He sticks his greatest fear to the back of his helmet. Halfway through he sees the person who actually scares him.
+
+### 314 · [飞行学校 Ⅳ · 第一届同学会 / The Flight School IV · First Class Reunion](../shelf/wash-the-window.md)
+
+风脊市 / Galecrest　｜　失踪案 · 教师口述 / Missing class, instructor’s account
+
+井兰找到失踪十二年的学生。头一个拥抱她的男生，身上还穿着十二年前那件洗缩水的校服。
+
+Jean finds the class that went missing twelve years ago. The first boy to hug her still wears the uniform she shrank in the wash.
+
+### 315 · [飞行学校 Ⅴ · 悬崖的理发日 / The Flight School V · A Haircut for Ledge](../shelf/haircut-on-the-cliff.md)
+
+风脊市 / Galecrest　｜　高空异兽 · 窗口逃生 / Sky creature, window escape
+
+瑞安第一次在雪山里理发。他负责剪，坐在椅子上的那个人让他小心一点，别把全村的路剪断。
+
+Ryan’s first mountain haircut. He holds the scissors. The man in the chair asks him not to cut the roads to the village.
+
+### 316 · [飞行学校 Ⅵ · 游泳池三万米长 / The Flight School VI · A Pool Thirty Kilometres Long](../shelf/kito-in-a-cloud.md)
+
+风脊市 / Galecrest　｜　异星学生 · 潜航 / Alien schoolboy, cloud dive
+
+吉多终于找到了一个够深的游泳池。游到一半，他听见自己那两根拐杖在云里喊救命。
+
+Kito finally finds a pool deep enough. Halfway across he hears his crutches calling for help in the cloud.
