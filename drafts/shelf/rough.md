@@ -125,3 +125,7 @@ He put his scorched shoes on the sill. A pair of round black eyes peered out, on
 “Word from the family. Starting today I do aircraft sounds for clouds. Hourly.”
 
 Outside a row of thunderheads perched on the antennas. The whole shelter roof was clear and perfectly dry.
+
+---
+
+[对手篇 / Opposite number · 石房东 · 还给你一个雨夜 / Landlady Shi · One Rainy Night Returned](../shelf/landlady-rain.md)

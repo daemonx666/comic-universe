@@ -80,3 +80,7 @@ Nobody takes her student ID. The teacher wants all three there on Saturday to ch
 **35**　One finger pushes the right nostril even higher. Jo starts laughing. Kit starts sobbing. Jo lays out two tickets. Three of them will see the film, provided the person with the camera holds it high enough for the third to read the subtitles.
 
 **36**　Mara saves one gesture for lights out. She turns. For once, all three are sitting together facing the same way.
+
+---
+
+[对手篇 / Opposite number · 温先生拍卖第三十七张照片 / Mr. Wynn Auctions Frame Thirty-Seven](../shelf/empty-frame-auction.md)

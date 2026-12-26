@@ -2780,3 +2780,27 @@ A dealer is trapped in a school paper discontinued twelve years ago. His best ho
 停职七天，贝洛·萨瓦终于找到一个可以批准他复职的人。那人正在财政处门口排队领取十一分钟加班费。
 
 Seven days suspended. Bello finally finds someone who can sign him back into office. She’s in line at Finance for eleven minutes’ overtime.
+
+### 327 · [石房东 · 还给你一个雨夜 / Landlady Shi · One Rainy Night Returned](../shelf/landlady-rain.md)
+
+贝巷市 / Bellwick　｜　失踪案余波 · 拟音 / After a disappearance, sound effects
+
+石珀要赔七个房客被偷走的夜晚。她偷偷找来一位愿意替老房子下雨的学徒。
+
+Opal owes seven tenants their stolen nights. She finds an apprentice willing to make it rain inside the old house.
+
+### 328 · [温先生拍卖第三十七张照片 / Mr. Wynn Auctions Frame Thirty-Seven](../shelf/empty-frame-auction.md)
+
+钴岬市 / Cobalt Head　｜　收藏家独白 · 暗房 / Collector’s monologue, darkroom
+
+装三十六张的相机里多出一张全黑的照片。底价四千。买家要求先听里面的人说句话。
+
+A thirty-six-exposure roll yields one extra frame. Solid black. Opening bid four thousand. The buyer wants to hear the occupant speak.
+
+### 329 · [卢默教授还了一个夏天 / Professor Lummer Returns a Summer](../shelf/a-summer-in-potatoes.md)
+
+雾廊市 / Mist Arcade　｜　无声戏剧 · 反派旧事 / Silent drama, a villain’s debt
+
+教授领着两个长得一模一样的人去工厂食堂，要求补发二十年前没吃到的午饭。
+
+The professor takes two identical men to a factory canteen and asks for the lunches they missed twenty years ago.

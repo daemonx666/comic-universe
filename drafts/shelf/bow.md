@@ -145,3 +145,7 @@ Before leaving, Yao enters two names on the sheet. One under resignation. The ot
 “He owes Dad a summer. They can sort that out themselves.”
 
 From inside a breakfast shop. Two women cast separate shadows in wet glass. Beyond it two young men walk heads down toward the factory bus, each with a potato in his fist.
+
+---
+
+[对手篇 / Opposite number · 卢默教授还了一个夏天 / Professor Lummer Returns a Summer](../shelf/a-summer-in-potatoes.md)
