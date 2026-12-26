@@ -107,3 +107,7 @@ Below the podium the two women swap parts. The fox learns to dance.
 ---
 
 [24 页逐格脚本 / 24-page panel script · 请替我输一次 / Lose One for Me](../hoshikawa/lose-one.md)
+
+---
+
+[地球历 242 年 · 假设未来 / Possible future · 242 · 裁判的第三只脚 / The Judge’s Third Foot](../shelf/inspection-day.md)

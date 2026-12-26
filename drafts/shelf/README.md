@@ -1678,3 +1678,27 @@ Mai is filming the night she fell from a rooftop at ten. Mina auditions to play 
 灯邮差退休第一天，邮车站长送来一件长四十七公里的包裹。是以她名字命名的那条路。
 
 On Lamplighter’s first morning of retirement the postmaster delivers a forty-seven-kilometer parcel. The road they named for her.
+
+### 197 · [银婚那天请勿潜水 / No Diving on Our Silver Anniversary](../shelf/silver-anniversary.md)
+
+圣维拉市 / San Vela　｜　海怪重返 · 水下默片 / A returning sea monster, underwater silent film
+
+那两枚婚戒早就物归原主。二十五年后，巨鲸把两位新人当初没有住完的蜜月套房送了回来。
+
+The wedding rings went back to their owners long ago. Twenty-five years later a whale returns their unused honeymoon suite.
+
+### 198 · [水底没有第十三班 / No Thirteenth Shift Underwater](../shelf/open-lane.md)
+
+黑岩市 / Blackridge　｜　山城救援 · 接班 / Mountain rescue, a successor
+
+小时候没钱上游泳课的女孩，如今管着黑岩市最大的游泳馆。今天她要教一个怕水的人，怎么把救人的手松开。
+
+The girl who couldn’t pay for swimming lessons runs the largest pool in Blackridge. Today she has to teach a rescuer afraid of water how to let go.
+
+### 199 · [裁判的第三只脚 / The Judge’s Third Foot](../shelf/inspection-day.md)
+
+星川市 / Hoshikawa　｜　机械悬案 · 灯节归来 / Clockwork mystery, festival return
+
+金齿奖决赛结束，胜者拆开自己的奖杯。底下拴着一只还在跑的脚。
+
+After the Golden Tooth final the winner opens the trophy. A foot is tied underneath. Still running.

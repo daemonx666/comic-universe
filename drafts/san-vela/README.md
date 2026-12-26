@@ -115,3 +115,7 @@ In the wedding photo taken aboard the boat, a vast tail rises behind the guests.
 ---
 
 [24 页逐格脚本 / 24-page panel script · 鲸背上的旅馆 / The Hotel on the Whale’s Back](../san-vela/whale-hotel.md)
+
+---
+
+[地球历 242 年 · 假设未来 / Possible future · 242 · 银婚那天请勿潜水 / No Diving on Our Silver Anniversary](../shelf/silver-anniversary.md)

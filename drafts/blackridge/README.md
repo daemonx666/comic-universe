@@ -123,3 +123,7 @@ Balding 55-year-old man with thick brows, coal-black overcoat, gold watch chain,
 ---
 
 [24 页逐格脚本 / 24-page panel script · 第十三次交班 / The Thirteenth Shift](../blackridge/thirteen.md)
+
+---
+
+[地球历 242 年 · 假设未来 / Possible future · 242 · 水底没有第十三班 / No Thirteenth Shift Underwater](../shelf/open-lane.md)
