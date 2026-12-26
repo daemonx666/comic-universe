@@ -1823,3 +1823,27 @@ Pearl’s driven every street in town. Only one crossing she’s avoided for twe
 后座的男人能指定下一个转弯。司机还有一件事可以自己决定，她开的是不是一趟生意。
 
 The passenger can pick the next turn. The driver still gets to decide whether this journey is a fare.
+
+### 214 · [替英雄迟到的人 / Late on Behalf of a Hero](../shelf/civilian-double.md)
+
+岱港市 / Dayport　｜　替身演员 · 亲子喜剧 / Understudy, family comedy
+
+我做了七年的超级英雄替身，最危险的一场戏是去接他儿子放学。
+
+I’ve doubled for a superhero for seven years. My most dangerous stunt was picking his son up after school.
+
+### 215 · [九号库不收活件 / No Live Cargo in Warehouse Nine](../shelf/second-hand-death.md)
+
+白帘市 / Veilford　｜　值夜怪谈 · 英雄遗物 / Night watch horror, relics of heroes
+
+英雄们总能在最后一刻躲开致命一击。没躲过去的那一刻，就寄存在九号库。
+
+Heroes always escape the killing blow at the last instant. Warehouse Nine stores the instant when they didn’t.
+
+### 216 · [厨师长只剩一块砧板 / The Chef Has One Chopping Board Left](../shelf/knife-board.md)
+
+鱼尾市 / Fintail　｜　失业厨师 · 动作喜剧 / Unemployed chef, action comedy
+
+整条街都能把手变成刀。只有那个刚丢了饭碗的厨师，带来了一块比刀更有用的砧板。
+
+Everybody on the street can turn a hand into a knife. A cook between jobs brings the one thing more useful. A chopping board.
