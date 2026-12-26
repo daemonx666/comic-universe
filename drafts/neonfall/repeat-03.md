@@ -97,3 +97,7 @@ Rewind heat one to reveal the clap missed from the bench. The actual exchange ha
 | 3 | 尹瑛的金轮发力，助她追到框里，洪马可接环拼命追。两个人在右圈最后一段肩并肩冲回来。 | Gold wheels fire. Erin catches up in the square. Marco takes the ring and chases hard. Shoulder to shoulder on the last straight of the right loop. |
 | 4 | 长胳膊从自己的膝盖旁边伸出去。蓝环先碰到桩底，金环还在滑下去。碎冰 1，金队 1。 | Long arm out past a knee. Blue hits the base. Gold still on its way down. CRUSHED ICE 1, GOLD 1. |
 | 5 | 阿夏把刚拍的一整段回放给姜焰看。姜焰指着画面角落自己的背影。「这半个我可以剪。把他留着。」 | Asha plays the whole thing for Jenna. Jenna points at her own back in the corner. “Cut that half of me if you have to. Keep him in.” |
+
+---
+
+[下一回 / Continue · 夜间重播 04 · 她从前滑第二棒 / Late Repeat 04 · She Used to Anchor](../neonfall/repeat-04.md)

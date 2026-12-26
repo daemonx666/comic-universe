@@ -53,7 +53,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **云上的地址 / Address Above the Clouds**　[411](../langu/clouds-01.md) → [412](../langu/clouds-02.md) → [413](../langu/clouds-03.md) → [414](../langu/clouds-04.md) → [415](../langu/clouds-05.md) → [416](../langu/clouds-06.md) → [417](../langu/clouds-07.md) → [418](../langu/clouds-08.md) → [419](../langu/clouds-09.md) → [420](../langu/clouds-10.md)
 - **第三张脸 / A Third Face**　[421](../shuangqiao/third-01.md) → [422](../shuangqiao/third-02.md) → [423](../shuangqiao/third-03.md) → [424](../shuangqiao/third-04.md) → [425](../shuangqiao/third-05.md) → [426](../shuangqiao/third-06.md) → [427](../shuangqiao/third-07.md) → [428](../shuangqiao/third-08.md) → [429](../shuangqiao/third-09.md) → [430](../shuangqiao/third-10.md)
 - **禁书修复室 / The Banned Book Bindery**　[431](../granville/bindery-01.md) → [432](../granville/bindery-02.md) → [433](../granville/bindery-03.md) → [434](../granville/bindery-04.md) → [435](../granville/bindery-05.md) → [436](../granville/bindery-06.md) → [437](../granville/bindery-07.md) → [438](../granville/bindery-08.md) → [439](../granville/bindery-09.md) → [440](../granville/bindery-10.md)
-- **夜间重播 / Late Repeat**　[441](../neonfall/repeat-01.md) → [442](../neonfall/repeat-02.md) → [443](../neonfall/repeat-03.md)
+- **夜间重播 / Late Repeat**　[441](../neonfall/repeat-01.md) → [442](../neonfall/repeat-02.md) → [443](../neonfall/repeat-03.md) → [444](../neonfall/repeat-04.md) → [445](../neonfall/repeat-05.md) → [446](../neonfall/repeat-06.md)
 
 <a id="vol-01"></a>
 
@@ -3778,3 +3778,27 @@ Gold’s captain wears a machine good for an eight-metre spring. Even Mina misse
 比赛录像里，空着手的人永远滑得比拿着环的人好看。梁羽不想再看了。
 
 On the replay the empty-handed skater always looks better than the one holding the ring. Finn’s had enough of watching.
+
+### 444 · [夜间重播 04 · 她从前滑第二棒 / Late Repeat 04 · She Used to Anchor](../neonfall/repeat-04.md)
+
+霓光市 / Neonfall　｜　霓光第二案 · 雨夜轮滑 / Neonfall II, night skating · P13–16 · 20 格 / 20 panels
+
+八年前的货场联赛，尹瑛没有外骨骼，姜焰也还没有一位长得跟她一模一样的队友。
+
+Eight years back in the yard league Erin had no exoskeleton. Jenna had yet to meet the teammate who looked exactly like her.
+
+### 445 · [夜间重播 05 · 耳朵也参加比赛 / Late Repeat 05 · Ears in the Race](../neonfall/repeat-05.md)
+
+霓光市 / Neonfall　｜　霓光第二案 · 雨夜轮滑 / Neonfall II, night skating · P17–20 · 20 格 / 20 panels
+
+米娜把未来那一格看得清清楚楚。没有人提醒她，未来是没有声音的。
+
+Mina sees the frame ahead in perfect detail. Nobody reminds her that her future comes without sound.
+
+### 446 · [夜间重播 06 · 换一个队长 / Late Repeat 06 · Change of Captain](../neonfall/repeat-06.md)
+
+霓光市 / Neonfall　｜　霓光第二案 · 雨夜轮滑 / Neonfall II, night skating · P21–24 · 20 格 / 20 panels
+
+梁羽的转队申请只有一处没填。米娜借来一支笔，把那处空白拿给了两位队长。
+
+There’s one empty space on Finn’s transfer request. Mina borrows a pen and shows the gap to both captains.
