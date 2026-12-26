@@ -8,11 +8,11 @@ Search this page for a name, alias or city. Follow a title for character designs
 
 ### 能力与身体 / Powers and bodies
 
-[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [009 逆落区，今晚下人 / People Falling Up Tonight](../shelf/upfall.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md) · [015 请在第三秒眨眼 / Blink on Three](../neonfall/blink.md) · [017 海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](../san-vela/night-desk.md)
+[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [009 逆落区，今晚下人 / People Falling Up Tonight](../shelf/upfall.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md) · [015 请在第三秒眨眼 / Blink on Three](../neonfall/blink.md) · [017 海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](../san-vela/night-desk.md) · [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md)
 
 ### 异常与秘密研究 / Anomalies and research
 
-[003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [007 空座合唱团 / The Empty Chair Choir](../shelf/chorus.md) · [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md)
+[003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [007 空座合唱团 / The Empty Chair Choir](../shelf/chorus.md) · [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md) · [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md)
 
 ### 地外与其他族群 / Offworld and other peoples
 
@@ -24,7 +24,7 @@ Search this page for a name, alias or city. Follow a title for character designs
 
 ### 家人、朋友与日常 / Friends, family and daily life
 
-[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [008 我妈退了一层皮 / My Mother Shed a Skin](../shelf/winter-coat.md) · [011 洗衣机比我先交了房租 / The Washer Paid Rent Before I Did](../tidehaven/washer.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md) · [016 请寄往有苹果的夏天 / Address It to the Summer With Apples](../northwick/orchard.md) · [017 海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](../san-vela/night-desk.md) · [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md)
+[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [008 我妈退了一层皮 / My Mother Shed a Skin](../shelf/winter-coat.md) · [011 洗衣机比我先交了房租 / The Washer Paid Rent Before I Did](../tidehaven/washer.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md) · [016 请寄往有苹果的夏天 / Address It to the Summer With Apples](../northwick/orchard.md) · [017 海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](../san-vela/night-desk.md) · [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md) · [019 狐狸少了一颗牙 / One Tooth Short](../hoshikawa/lost-tooth.md) · [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md)
 
 ### 暗案与惊悚 / Crime and suspense
 
@@ -52,3 +52,5 @@ Search this page for a name, alias or city. Follow a title for character designs
 | [016 请寄往有苹果的夏天 / Address It to the Summer With Apples](../northwick/orchard.md) | 诺斯维克市 / Northwick | 西格丽·达尔 · 灯邮差 / Sigrid Dahl · Lamplighter<br>英格·达尔 / Inga Dahl<br>马茨·达尔 / Mats Dahl |
 | [017 海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](../san-vela/night-desk.md) | 圣维拉市 / San Vela | 奥斯卡·索托 · 岛主 / Óscar Soto · The Islander<br>伊内斯·克鲁兹 · 潮肺 / Inés Cruz · Tidebreath<br>九零一 / Nine-Oh-One |
 | [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md) | 黑岩市 / Blackridge | 罗蔓 / Mara Luo<br>凌希 / Lucy Ling<br>麦青 / Qing Mai |
+| [019 狐狸少了一颗牙 / One Tooth Short](../hoshikawa/lost-tooth.md) | 星川市 / Hoshikawa | 豆雀 / Pip<br>赤狐 / Russet<br>神田胜 · 常胜 / Masaru Kanda · Unbeaten<br>森灯里 · 偏针 / Akari Mori · Offbeat<br>神田澪 / Mio Kanda |
+| [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md) | 阿兹兰市 / Azran | 莱拉·纳赛尔 · 织影人 / Layla Nasser · Shadeweaver<br>努尔·法里斯 / Noor Faris<br>萨米尔·拉希德 · 正午王 / Samir Rashid · The Noon King<br>布沙 / Busha |

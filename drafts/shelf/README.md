@@ -159,3 +159,19 @@ The hotel went down empty. Each night its reception phone rings. The first words
 你替公司抹掉一个人的名字，第二天他的家属就开始喊你妈妈。
 
 Erase a worker from the books and the next morning their family calls you Mum.
+
+### 019 · [狐狸少了一颗牙 / One Tooth Short](../hoshikawa/lost-tooth.md)
+
+星川市 / Hoshikawa　｜　无对白 · 机械童话 / Silent clockwork fable
+
+两只机械兽在午夜穿过全城。天亮以前，它们得从冠军嘴里取走一颗金牙。
+
+Two clockwork animals cross the city to steal a champion’s gold tooth before dawn.
+
+### 020 · [日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md)
+
+阿兹兰市 / Azran　｜　神话奇幻 · 口述史 / Mythic fantasy, oral history
+
+借来的影子会在日落时归还。今天太阳落了两次。
+
+Every loan of shade ends at sunset. Today the sun sets twice.
