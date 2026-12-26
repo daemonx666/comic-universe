@@ -1,0 +1,88 @@
+# 十城阅读表 · Reading the first ten cities
+
+[草稿入口 / Drafts](../README.md) · [新作书架 / Shelf](README.md) · [十城群像 / Lineups](../CAST.md) · [题材和角色 / Finder](FINDER.md)
+
+从临潮市进入地球历 217 年。其余九城可任意挑选。每城都有独立结局，前传与加映供读完后回看。编号沿用新作书架。所有稿件均为双语创作草案。
+
+Start in Tidehaven in Earth Year 217. Pick any of the other nine cities next. Each story stands alone. Come back for the prequels and companion pieces when you know the ending. Numbers follow the shelf. All material here is bilingual and non-canon.
+
+**首篇 / First issue**　[《寂静之城》 / City of Silence](../tidehaven/city-of-silence.md) · 56 页文字分镜 / 56-page treatment
+
+**十份逐格脚本 / Ten panel scripts**　每份 24 页，共 240 页、872 格。临潮市这份是同期外传，其他九份展开各城首篇。表中的格数按脚本标明的分格计算，整页画面计一格。
+
+Each script runs 24 pages, totaling 240 pages and 872 panels. The Tidehaven script follows a second viewpoint during the main issue. The other nine tell each city’s opening story. Counts follow the script breakdown, with a full-page image counted once.
+
+| 城市与群像 / City and lineup | 24 页脚本 / 24-page script | 格 / Panels | 前传 / Prequel | 加映 / Companion |
+| --- | --- | ---: | --- | --- |
+| [临潮市 / Tidehaven](../tidehaven/README.md#cast) | [141 寂静之城外传 · 我就在门外 / City of Silence · Right Outside](../tidehaven/outside-the-door.md) | 85 | [081 陀螺转了十六年 / Sixteen Years of Spin](../tidehaven/top.md) | [011 洗衣机比我先交了房租 / The Washer Paid Rent Before I Did](../tidehaven/washer.md) |
+| [岚谷市 / Langu](../langu/README.md#cast) | [142 没有底层的电梯 / The Lift With No Ground Floor](../langu/ground-floor.md) | 87 | [082 一楼有多高 / How High Is the Ground Floor](../langu/small-change.md) | [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) |
+| [双桥市 / Shuangqiao](../shuangqiao/README.md#cast) | [143 借来的脸 / A Borrowed Face](../shuangqiao/borrowed-face.md) | 86 | [083 笑的时候要露几颗牙 / How Many Teeth in a Smile](../shuangqiao/teeth.md) | [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md) |
+| [格兰维尔市 / Granville](../granville/README.md#cast) | [144 遗嘱的背面 / The Back of the Will](../granville/the-will.md) | 84 | [084 我只雇你修白纸 / I Only Hire You for Blank Paper](../granville/blank.md) | [014 剪下来的凶手 / The Cutout Killer](../granville/cutout.md) |
+| [霓光市 / Neonfall](../neonfall/README.md#cast) | [145 请勿跳过明天 / Do Not Skip Tomorrow](../neonfall/tomorrow.md) | 84 | [085 在此停留三秒 / Hold for Three Seconds](../neonfall/sit.md) | [015 请在第三秒眨眼 / Blink on Three](../neonfall/blink.md) |
+| [诺斯维克市 / Northwick](../northwick/README.md#cast) | [146 极夜来信 / Letters in the Polar Night](../northwick/polar-night.md) | 90 | [086 雪里两只红袜子 / Red Socks in the Snow](../northwick/warm.md) | [016 请寄往有苹果的夏天 / Address It to the Summer With Apples](../northwick/orchard.md) |
+| [圣维拉市 / San Vela](../san-vela/README.md#cast) | [147 鲸背上的旅馆 / The Hotel on the Whale’s Back](../san-vela/whale-hotel.md) | 83 | [087 一间朝海的房 / A Room Facing the Sea](../san-vela/landlord.md) | [017 海底两万次叫醒服务 / Twenty Thousand Wake-Up Calls Under the Sea](../san-vela/night-desk.md) |
+| [黑岩市 / Blackridge](../blackridge/README.md#cast) | [148 第十三次交班 / The Thirteenth Shift](../blackridge/thirteen.md) | 95 | [088 第一个下班的人 / The First One Off Shift](../blackridge/brass-tag.md) | [018 黑牌朝外 / Black Side Out](../blackridge/nameplate.md) |
+| [星川市 / Hoshikawa](../hoshikawa/README.md#cast) | [149 请替我输一次 / Lose One for Me](../hoshikawa/lose-one.md) | 90 | [089 请把线送到河对岸 / Carry This Thread Across](../hoshikawa/line.md) | [019 狐狸少了一颗牙 / One Tooth Short](../hoshikawa/lost-tooth.md) |
+| [阿兹兰市 / Azran](../azran/README.md#cast) | [150 一城之影 / A City’s Shadow](../azran/city-shadow.md) | 88 | [090 别踩妈妈的裙边 / Don’t Step on Mama’s Hem](../azran/hem.md) | [020 日食那天，影子没有回来 / When the Shadows Stayed Out](../azran/eclipse.md) |
+
+## 回看细节 · Details to revisit
+
+### 临潮市 / Tidehaven
+
+先读《寂静之城》，再回头看林桥为什么在第 40 页摇头。《我就在门外》的第 20 页与首篇的第 49–50 页是同一个回答。
+
+Read City of Silence first, then come back to Kit shaking his head on page 40. Page 20 of Right Outside meets the same reply on pages 49–50 of the main story.
+
+### 岚谷市 / Langu
+
+把乔昆小时候画的图放在手边。第 13 页，油饼在纸上浸出另一条路。
+
+Keep Ken’s childhood map nearby. On page 13 a grease stain brings another route to light.
+
+### 双桥市 / Shuangqiao
+
+第 2 页有人发传单。先认这只手，再看第 5 页。
+
+Someone hands out a leaflet on page 2. Remember that hand when you get to page 5.
+
+### 格兰维尔市 / Granville
+
+第 2 页与第 23 页的桌面几乎一样，署名变了。
+
+Almost the same desktop on pages 2 and 23. Watch the signature.
+
+### 霓光市 / Neonfall
+
+第 4 页重看两遍。等第 21 页画幅拉宽，猜猜预告片删掉了什么。
+
+Read page 4 twice. Guess what the preview left out before the frame widens on page 21.
+
+### 诺斯维克市 / Northwick
+
+把前传的小学地图和第 12 页那排信放在一起，看看谁一直在给谁带路。
+
+Compare the school map from the prequel to the letters on page 12. Who has been guiding whom?
+
+### 圣维拉市 / San Vela
+
+从第 2 页账本里的空白读起。婚礼合照里，有人手边还留着两枚戒指。
+
+Start with the blank in the register on page 2. Someone still holds both rings in the wedding photo.
+
+### 黑岩市 / Blackridge
+
+第 2 页拍手歌的空拍留给读者。第 16 页才听到下一句。
+
+Take the empty beat in the clapping game on page 2. The reply comes on page 16.
+
+### 星川市 / Hoshikawa
+
+第 10 页豆雀怎么走，第 21 页就怎么跑。前传的最后一封信在决赛后再读。
+
+Pip runs on page 21 the way it walked on page 10. Save the last letter of the prequel for after the final.
+
+### 阿兹兰市 / Azran
+
+留意第一格落下来的三枚纽扣。日食篇是独立的传说版本。
+
+Follow the three buttons that drop in the opening. The eclipse story is a separate telling.
