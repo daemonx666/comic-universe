@@ -111,3 +111,7 @@ By the time Kyro unrolls, six hundred more pairs of feet on the field. Bo’s on
 理发馆第二天贴出新发型。欧厘始终没能承认，他第一天照着长出来的那位帅哥其实是社团老师年轻时候拍的广告。那位老师已经递了张纸条，想借他背面的沙地，给当年毕业班的老同学办一场篝火晚会。
 
 Next morning a new barber chart. Olli still hasn’t admitted that his first handsome head came from a youthful ad starring the film teacher. A note arrives from the teacher asking to borrow the sand on his back for an alumni bonfire.
+
+---
+
+[对手篇 / Opposite number · 卷轴 · 倒着放的毕业电影 / The Scroll · Class Film in Reverse](../shelf/credits-backwards.md)

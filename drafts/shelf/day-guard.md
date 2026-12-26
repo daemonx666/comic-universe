@@ -115,3 +115,7 @@ On the Monday the dust went down the drain the night operator at the treatment p
 乌玛决定把第一笔发现奖金花在找回那只画眉上。她有理由怀疑，卫星就是它当初下的一枚蛋。
 
 Uma will spend the first discovery check finding the lost bird. She has reason to think the moon is an egg it once laid.
+
+---
+
+[对手篇 / Opposite number · 小费箱 · 画眉不在服务区 / The Tip Jar · Bird Out of Range](../shelf/bird-in-orbit.md)

@@ -129,3 +129,7 @@ Next morning four rooms occupy their old floors in a long-vacant mechanical gara
 桑吉在停车楼入口贴了一张房屋招租的单子。房租按公里收。
 
 Sanjay puts up a ROOMS TO LET sign at the garage entrance. Rent by the kilometer.
+
+---
+
+[对手篇 / Opposite number · 猎屋犬 · 不准带宠物 / Househound · No Pets](../shelf/househound.md)

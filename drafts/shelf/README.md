@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33)
 
 ## 连载顺序 / Reading order
 
@@ -2728,3 +2728,31 @@ The blade that cuts the net is south. The fastest boy only flies north. Easy, sa
 厂房失去升力，井兰得教一座重四千吨的工厂学会摔跤。然后她要去办一张公交月票。
 
 The factory has lost lift. Jean must teach four thousand tons of building how to fall. Then she needs a bus pass.
+
+<a id="vol-33"></a>
+
+## 33　英雄的对手 / Opposite Numbers
+
+### 321 · [猎屋犬 · 不准带宠物 / Househound · No Pets](../shelf/househound.md)
+
+芒塔市 / Mantower　｜　反派视角 · 机甲追逐 / Villain’s view, powered chase
+
+专门赶人搬家的猎屋犬失业了。她开着六条腿的机器，在最后一栋被她清空的楼里找房子。
+
+The eviction specialist is out of a job. Aboard a six-legged rig she goes looking for a room in the last building she cleared.
+
+### 322 · [卷轴 · 倒着放的毕业电影 / The Scroll · Class Film in Reverse](../shelf/credits-backwards.md)
+
+景片市 / Flatstage　｜　外星反派 · 校园电影 / Offworld villain, student film
+
+侧面同学背上办了一场同学会。反派带着自己的放映机，来找他六百年前留在这里的一笔签名。
+
+A reunion on a schoolboy’s back. The villain brings a projector to look for a signature he left there six centuries ago.
+
+### 323 · [小费箱 · 画眉不在服务区 / The Tip Jar · Bird Out of Range](../shelf/bird-in-orbit.md)
+
+曦田市 / Dayfield　｜　辐照变异 · 机器侦探 / Radiation mutation, robot detective
+
+清洁机器人第一次雇用一个反派。她要找一只失踪三十年的画眉，赏金是一颗还在孵化的卫星。
+
+A cleaner robot hires a villain to find a songbird missing thirty years. The fee is a satellite on the verge of hatching.
