@@ -3316,3 +3316,11 @@ Salon hiring a face-eater. The applicant brings a mirror and asks the owner to e
 市里要立一座打败坏人的铜像。还缺个能让英雄踩在脚底下、并自愿放弃肖像权的人。
 
 The city wants a statue of a hero defeating evil. Needed, someone willing to lie under a boot and sign a likeness release.
+
+### 390 · [请聘用面试官 / Hire the Interviewer](../shelf/vacancy-for-a-villain.md)
+
+银箔市 / Silversheet　｜　普通人 · 求职骗局 / Unpowered hero, recruitment scam
+
+招聘会结束，清洁员在台下捡到九份不属于这座城市的履历。第十份照片上是刚主持了整场面试的那个人。
+
+After the job fair the cleaner finds nine applications from other cities. The tenth photograph shows the man who interviewed everyone.
