@@ -2041,3 +2041,11 @@ Kit wants the spikes filed off her shoes. She doesn’t like the rows of little 
 整栋楼只有一位住客申请维修门锁。他要求从走廊这边把自己锁在屋里。
 
 One tenant in the building puts in a lock request. Bolt him in, he says, from the hall.
+
+### 240 · [维修单丙 · 请少拧一颗螺丝 / Service Ticket C · Leave One Screw Loose](../shelf/one-loose-screw.md)
+
+棘峰市 / Briar Peak　｜　反派独白 · 动力甲 / Villain monologue, powered armor
+
+她要给新装甲加一个破绽。全城的英雄都用过同一个，熟门熟路。
+
+She wants one flaw in her new armor. Every hero in town knows the old one by heart.
