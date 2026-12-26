@@ -6,7 +6,7 @@
 
 Earth Year 217. One country, many local ways of life. Start anywhere. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06)
 
 ## 连载顺序 / Reading order
 
@@ -434,3 +434,31 @@ Two versions of Pearl Bai share a working day through a pair of mismatched shoes
 要赢下最后一棒，得让全城的人都知道怎样拒绝起跑。
 
 Winning the last leg means teaching a whole city how to decline the starting gun.
+
+<a id="vol-06"></a>
+
+## 06　别处来的人 / Arrivals
+
+### 051 · [二号床住的是海 / The Sea Has Bed Two](../shelf/roommate.md)
+
+白帆市 / Whitecanvas　｜　外星留学生 · 宿舍喜剧 / Alien exchange student, dorm comedy
+
+学校说四个人一间，绝对没有多收钱。潮涨时确实只有四个人。
+
+Four to a room, the college insists. At high tide the headcount checks out.
+
+### 052 · [红灯是求婚 / A Red Light Means Marriage](../shelf/wrong-color.md)
+
+簧城市 / Reed City　｜　异星礼仪 · 轻喜剧 / Alien customs, romantic comedy
+
+他刚过第二个路口，就已经和六辆车订婚了。
+
+Two intersections into his commute, he’s engaged to six vehicles.
+
+### 053 · [屋顶上的原住民 / First Tenants of the Roof](../shelf/orchids.md)
+
+云垭市 / Cloudpass　｜　外星定居 · 谈判剧 / First settlement, chamber drama
+
+房屋拆迁补偿名单写满了已死的人。一开口，整座镇子的石瓦都在说话。
+
+The relocation roll is full of dead names. The roof tiles speak them aloud.
