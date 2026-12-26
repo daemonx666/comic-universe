@@ -33,7 +33,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **败者专车 / A Ride for the Loser**　[211](../shelf/loser-fare.md) → [212](../shelf/fare-two.md) → [213](../shelf/home-bound.md)
 - **怪物家谱 / A Family of Monsters**　[221](../shelf/second-widow.md) → [222](../shelf/hollow-coat.md) → [223](../shelf/furnace-visiting-hour.md) → [224](../shelf/borrowed-pink.md) → [225](../shelf/stockyard-of-stags.md) → [226](../shelf/the-eleventh-negative.md) → [227](../shelf/eighty-two-answers.md) → [228](../shelf/the-last-sapling.md) → [229](../shelf/hold-still-goldrun.md) → [230](../shelf/forty-granddads.md)
 - **纸甲兵 / Paper Paladin**　[234](../shelf/keep-this-side-up.md) → [235](../shelf/rain-on-floor-nine.md) → [236](../shelf/fragile-address.md) → [237](../shelf/deliver-in-person.md)
-- **第七次黎明 / The Seventh Dawn**　[241](../shelf/two-sets-of-vows.md) → [242](../shelf/two-bad-starts.md) → [243](../shelf/one-seven-blue.md) → [244](../shelf/keep-one-eye-open.md) → [245](../shelf/a-medal-for-a-tree.md) → [246](../shelf/wrong-side-of-the-bed.md) → [247](../shelf/house-on-my-roof.md) → [248](../shelf/warm-the-lamps.md) → [249](../shelf/nobody-finished.md)
+- **第七次黎明 / The Seventh Dawn**　[241](../shelf/two-sets-of-vows.md) → [242](../shelf/two-bad-starts.md) → [243](../shelf/one-seven-blue.md) → [244](../shelf/keep-one-eye-open.md) → [245](../shelf/a-medal-for-a-tree.md) → [246](../shelf/wrong-side-of-the-bed.md) → [247](../shelf/house-on-my-roof.md) → [248](../shelf/warm-the-lamps.md) → [249](../shelf/nobody-finished.md) → [250](../shelf/sunday-on-the-water.md)
 
 <a id="vol-01"></a>
 
@@ -2126,3 +2126,11 @@ Two runners missing. One has only a left leg, one only a right. They turn up tog
 起点有一万一千四百人。终点只有两把椅子，和一位打着瞌睡的新娘。
 
 Eleven thousand four hundred at the start. Two chairs at the finish and a bride falling asleep.
+
+### 250 · [第七次黎明 Ⅹ · 星期日，晒被子 / The Seventh Dawn X · Sunday Is Quilt Day](../shelf/sunday-on-the-water.md)
+
+午岛市 / Meridian Isle　｜　双城尾声 · 婚后生活 / Twin-city epilogue, married life
+
+埃拉连睡了三十六小时。醒来时，妻子已经在她的鱼汤里等得有点不耐烦了。
+
+Ella sleeps for thirty-six hours. By the time she wakes her wife is getting impatient in the fish soup.

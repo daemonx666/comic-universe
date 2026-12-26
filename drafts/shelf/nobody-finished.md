@@ -141,3 +141,7 @@ The torch drifted over the line. The two anchor runners sat in the water. One ru
 天文台的椅子上只剩下一个人。
 
 One woman remained in the chairs at the observatory.
+
+---
+
+[下一回 / Continue · 第七次黎明 Ⅹ · 星期日，晒被子 / The Seventh Dawn X · Sunday Is Quilt Day](../shelf/sunday-on-the-water.md)
