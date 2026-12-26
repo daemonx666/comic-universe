@@ -123,3 +123,7 @@ Ten-year-old child with straight bangs, bright yellow raincoat and red rain boot
 ---
 
 [24 页逐格脚本 / 24-page panel script · 请勿跳过明天 / Do Not Skip Tomorrow](../neonfall/tomorrow.md)
+
+---
+
+[地球历 242 年 · 假设未来 / Possible future · 242 · 三秒钟试镜 / The Three-Second Audition](../shelf/long-blink.md)

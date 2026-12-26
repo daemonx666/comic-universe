@@ -115,3 +115,7 @@ Stocky 71-year-old man with rounded shoulders, white beard, faded blue dungarees
 ---
 
 [24 页逐格脚本 / 24-page panel script · 遗嘱的背面 / The Back of the Will](../granville/the-will.md)
+
+---
+
+[地球历 242 年 · 假设未来 / Possible future · 242 · 月亮指认了我 / The Moon Picked Me Out](../shelf/the-last-correction.md)

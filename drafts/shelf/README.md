@@ -1654,3 +1654,27 @@ A white-haired foreman spent twenty-five years keeping the three steps Lan left 
 四十九岁的描颜第一次知道，自己睡着了是个什么样子。画这幅画的人，从来没学过拿笔。
 
 At forty-nine Traceface finally sees how she looks asleep. The artist has never held a pencil.
+
+### 194 · [月亮指认了我 / The Moon Picked Me Out](../shelf/the-last-correction.md)
+
+格兰维尔市 / Granville　｜　纸上推理 · 老年嫌疑人 / A paper mystery, an aging suspect
+
+格兰维尔市最大的赝品案开庭。被告是补纸匠，证人是当年的小月亮。她说自己还有一件从来没拿到的报酬。
+
+Granville’s biggest forgery trial begins. The Mender stands accused. The child who played the moon takes the stand and asks for a fee she’s still owed.
+
+### 195 · [三秒钟试镜 / The Three-Second Audition](../shelf/long-blink.md)
+
+霓光市 / Neonfall　｜　假设未来 · 实时剪辑 / Possible future, real-time editing
+
+小麦要重拍自己十岁那年从天台上掉下去的故事。这次试镜，米娜来演她。
+
+Mai is filming the night she fell from a rooftop at ten. Mina auditions to play her.
+
+### 196 · [今天把整座城寄出去 / The Day We Mailed the City](../shelf/the-city-posts-itself.md)
+
+诺斯维克市 / Northwick　｜　极地科幻 · 退休第一天 / Polar science fiction, day one of retirement
+
+灯邮差退休第一天，邮车站长送来一件长四十七公里的包裹。是以她名字命名的那条路。
+
+On Lamplighter’s first morning of retirement the postmaster delivers a forty-seven-kilometer parcel. The road they named for her.

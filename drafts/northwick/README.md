@@ -107,3 +107,7 @@ At her sister’s door Sigrid remembers the line she rehearsed for six years. �
 ---
 
 [24 页逐格脚本 / 24-page panel script · 极夜来信 / Letters in the Polar Night](../northwick/polar-night.md)
+
+---
+
+[地球历 242 年 · 假设未来 / Possible future · 242 · 今天把整座城寄出去 / The Day We Mailed the City](../shelf/the-city-posts-itself.md)
