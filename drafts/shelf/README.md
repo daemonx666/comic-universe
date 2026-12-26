@@ -6,7 +6,7 @@
 
 Earth Year 217. One country, many local ways of life. Start anywhere. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08)
 
 ## 连载顺序 / Reading order
 
@@ -16,6 +16,7 @@ Earth Year 217. One country, many local ways of life. Start anywhere. These are 
 - **末班小队 / The Late Shift**　[047](../shelf/rush.md) → [048](../shelf/last-seat.md) → [049](../shelf/slow-lift.md) → [050](../shelf/round-trip.md)
 - **一人侦探社 / One-Person Detective Agency**　[054](../shelf/twoperson.md) → [055](../shelf/sworn.md)
 - **代理家乡 / Acting Homeland**　[059](../shelf/envoy.md) → [060](../shelf/port.md)
+- **夜班特别调查 / After-Hours Investigations**　[071](../shelf/dining-car.md) → [072](../shelf/spare.md) → [073](../shelf/seconds.md)
 
 <a id="vol-01"></a>
 
@@ -604,3 +605,31 @@ A city where it never rains needs to learn to shatter a drop.
 一位不能留下录音的接线员，在八秒钟内做完了整场直播。听众花了一天才听全。
 
 A dispatcher who can’t keep a recording broadcasts her story in eight seconds. It takes all day to hear.
+
+<a id="vol-08"></a>
+
+## 08　夜班特别调查 / After-Hours Investigations
+
+### 071 · [夜班特别调查 01 · 餐车开到十四楼 / After Hours 01 · Dining Car to Floor Fourteen](../shelf/dining-car.md)
+
+晴湖市 / Clearwell　｜　保险调查 · 不可能的撞击 / Impossible accident
+
+列车撞上他时，老人正在替对面一只空碗挑鱼刺。
+
+When the train hit, he was picking bones out of a fish for an empty bowl.
+
+### 072 · [夜班特别调查 02 · 球瓶没倒 / After Hours 02 · The Pin Stayed Up](../shelf/spare.md)
+
+晴湖市 / Clearwell　｜　实验现场 · 保龄球馆 / Field test, bowling alley
+
+有人花钱包下整间球馆，只为看一个球瓶永远站着。
+
+A man hires all twelve lanes for the pleasure of seeing one pin stand.
+
+### 073 · [夜班特别调查 03 · 买一次山崩 / After Hours 03 · A Landslide to Go](../shelf/seconds.md)
+
+晴湖市 / Clearwell　｜　地下拍卖 · 潜入 / Underground auction
+
+拍卖场里最贵的一件货物，标价牌上只印着一把餐叉。
+
+The most expensive lot at the auction has a single dinner fork on its price tag.
