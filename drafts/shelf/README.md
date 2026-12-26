@@ -36,7 +36,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **第七次黎明 / The Seventh Dawn**　[241](../shelf/two-sets-of-vows.md) → [242](../shelf/two-bad-starts.md) → [243](../shelf/one-seven-blue.md) → [244](../shelf/keep-one-eye-open.md) → [245](../shelf/a-medal-for-a-tree.md) → [246](../shelf/wrong-side-of-the-bed.md) → [247](../shelf/house-on-my-roof.md) → [248](../shelf/warm-the-lamps.md) → [249](../shelf/nobody-finished.md) → [250](../shelf/sunday-on-the-water.md)
 - **她总赢一点 / One Better**　[257](../shelf/debut-sentence.md) → [258](../shelf/left-of-zero.md) → [259](../shelf/the-mountain-seat.md) → [260](../shelf/the-last-centimeter.md)
 - **小小的宇宙 / Pocket Universes**　[261](../shelf/button-one.md) → [262](../shelf/button-two.md) → [263](../shelf/button-three.md) → [264](../shelf/button-four.md) → [265](../shelf/button-five.md) → [266](../shelf/button-six.md) → [267](../shelf/button-seven.md) → [268](../shelf/button-eight.md) → [269](../shelf/walking-the-regent.md) → [270](../shelf/paper-at-the-door.md)
-- **消失的周末 / The Missing Weekend**　[271](../shelf/weekend-is-late.md) → [272](../shelf/no-sugar.md) → [273](../shelf/ask-for-the-real-thing.md)
+- **消失的周末 / The Missing Weekend**　[271](../shelf/weekend-is-late.md) → [272](../shelf/no-sugar.md) → [273](../shelf/ask-for-the-real-thing.md) → [274](../shelf/per-square-inch.md) → [275](../shelf/hold-the-line.md)
 
 <a id="vol-01"></a>
 
@@ -2333,3 +2333,19 @@ Grace fishes a hand out of the coffee. People at the interchange see the biggest
 公司新品是一间每月只收一块钱租金的办公室。总裁问谁愿意搬进去，全员举手。
 
 The new product is an office that rents for one a month. The CEO asks who’d like to move in. Every hand goes up.
+
+### 274 · [消失的周末 Ⅳ · 按平方寸出租 / The Missing Weekend IV · By the Square Inch](../shelf/per-square-inch.md)
+
+铜雀市 / Copperwing　｜　空间异能 · 人质营救 / Spatial powers, hostages
+
+同一间办公室，三个人签过租约。质检员问到第四通电话，终于知道睡在自己床底下的是谁。
+
+Three leases on the same office. On call four the auditor learns who sleeps under her bed.
+
+### 275 · [消失的周末 Ⅴ · 请您别挂 / The Missing Weekend V · Please Stay on the Line](../shelf/hold-the-line.md)
+
+铜雀市 / Copperwing　｜　高架决战 · 群体救援 / Viaduct showdown, ensemble rescue
+
+为了听清一把剪刀落在哪里，质检员得让六千多户人家同时屏住呼吸。
+
+To hear a pair of scissors land, a call auditor needs quiet from more than six thousand households.
