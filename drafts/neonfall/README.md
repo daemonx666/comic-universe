@@ -119,3 +119,7 @@ Ten-year-old child with straight bangs, bright yellow raincoat and red rain boot
 39 岁，寸头，石墨色马甲，红色耳麦，手持监看屏。导播把事故裁成预言，最怕镜头多留两秒。
 
 39-year-old man, buzz cut, graphite vest, red headset and handheld monitor. The director cuts incidents into prophecies. Two extra seconds can ruin him.
+
+---
+
+[24 页逐格脚本 / 24-page panel script · 请勿跳过明天 / Do Not Skip Tomorrow](../neonfall/tomorrow.md)

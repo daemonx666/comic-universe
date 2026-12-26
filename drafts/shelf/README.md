@@ -1229,3 +1229,19 @@ A canyon thirty stories deep. By the time a breakfast makes the trip up and back
 十二个摊主在镜头前签字退租。只有画肖像的人发现，十二张脸用的是同一双手。
 
 Twelve vendors give up their leases on camera. Only a portrait artist notices the same hands beneath all twelve faces.
+
+### 144 · [遗嘱的背面 / The Back of the Will](../granville/the-will.md)
+
+格兰维尔市 / Granville　｜　24 页漫画脚本 / 24-page comic script
+
+格兰维尔市最昂贵的礼物是一座免费剧院。包装纸上留着一只小小的手。
+
+Granville’s most expensive gift is a free theater. There’s a little hand on the wrapping.
+
+### 145 · [请勿跳过明天 / Do Not Skip Tomorrow](../neonfall/tomorrow.md)
+
+霓光市 / Neonfall　｜　24 页漫画脚本 / 24-page comic script
+
+米娜卖掉了整整三年的积蓄，只为让世界少看一秒钟。第二天，她拼了命要让人看完。
+
+Mina spends three years of savings to keep the world from seeing one second. The next day she risks everything to make sure it plays out.

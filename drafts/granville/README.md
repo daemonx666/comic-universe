@@ -111,3 +111,7 @@ Stocky 71-year-old man with rounded shoulders, white beard, faded blue dungarees
 53 岁，瘦长脸，酒红燕尾服，白手套，捏着剧院长钥匙。收藏家愿意送出整座剧院，却要独占谁能在这里被记住的权力。
 
 53-year-old man, long narrow face, wine-red tailcoat, white gloves, holding a long theater key. The collector will give away the theater if he can control whose history survives.
+
+---
+
+[24 页逐格脚本 / 24-page panel script · 遗嘱的背面 / The Back of the Will](../granville/the-will.md)
