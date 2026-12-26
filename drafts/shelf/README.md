@@ -60,3 +60,27 @@ At one in the morning the mayor is at twelve banquets. At a thirteenth, she dies
 不管排几把椅子，合影上总多出一位观众。只有当事人知道那张脸是谁。
 
 Every cast photograph seats one extra spectator. Only the subject can identify the face.
+
+### 008 · [我妈退了一层皮 / My Mother Shed a Skin](../shelf/winter-coat.md)
+
+栖日市 / Sunperch　｜　蜥蜴人 · 家庭犯罪喜剧 / Reptilian family caper
+
+葬礼前一天，儿子在二手平台刷到了亡母。包邮，九成新。
+
+On the eve of the funeral a son finds his late mother for sale online. Lightly worn. Free shipping.
+
+### 009 · [逆落区，今晚下人 / People Falling Up Tonight](../shelf/upfall.md)
+
+垂海市 / Overdeep　｜　地底人 · 双向灾难片 / Subterranean disaster film
+
+地表的第一支探险队坠入洞穴。地底的天气预报说，今夜将有七名陌生人从海里升上天空。
+
+An expedition falls into a cave. Below, the weather service predicts seven strangers rising out of the sea.
+
+### 010 · [英雄休息日 / Hero’s Day Off](../shelf/understudy.md)
+
+凯旋市 / Laurelbend　｜　反派自述 · 城市惊悚 / Villain monologue, urban thriller
+
+一个替英雄演了九年坏人的特技演员，第一次拿到了真正在逃的报酬。
+
+After nine years staging crimes for a hero, a stuntman finally gets paid to run for real.
