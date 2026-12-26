@@ -49,7 +49,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **请牵好您的星球 / Keep Your Planet on a Lead**　[367](../shelf/on-a-lead.md) → [368](../shelf/home-planet-guru.md)
 - **猎手的心脏 / The Hunter’s Heart**　[369](../shelf/the-second-pulse.md) → [370](../shelf/the-heart-runs.md)
 - **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md) → [394](../shelf/white-gloves.md) → [395](../shelf/west-pit.md) → [396](../shelf/pencil-on-the-door.md) → [397](../shelf/the-forty-per-cent.md) → [398](../shelf/my-name-is-ruri.md) → [399](../shelf/red-parasol-two.md) → [400](../shelf/ordinary-meal.md)
-- **寂静之城 · 逐格版 / City of Silence · Panel Script**　[401](../tidehaven/silence-01.md) → [402](../tidehaven/silence-02.md) → [403](../tidehaven/silence-03.md) → [404](../tidehaven/silence-04.md) → [405](../tidehaven/silence-05.md) → [406](../tidehaven/silence-06.md)
+- **寂静之城 · 逐格版 / City of Silence · Panel Script**　[401](../tidehaven/silence-01.md) → [402](../tidehaven/silence-02.md) → [403](../tidehaven/silence-03.md) → [404](../tidehaven/silence-04.md) → [405](../tidehaven/silence-05.md) → [406](../tidehaven/silence-06.md) → [407](../tidehaven/silence-07.md) → [408](../tidehaven/silence-08.md) → [409](../tidehaven/silence-09.md)
 
 <a id="vol-01"></a>
 
@@ -3462,3 +3462,27 @@ Silencer has saved Evan a seat. He knows the younger man spent four years studyi
 旧港换了晚班。按惯例，三户人家都该伸手去扶一下窗。
 
 The evening shift has come on in Old Port. It’s the hour when three households reach out to steady their windows.
+
+### 407 · [寂静之城 · 逐格版 07 · 你问过我吗 / City of Silence · Panel Script 07 · Did You Ask Me?](../tidehaven/silence-07.md)
+
+临潮市 / Tidehaven　｜　第一案逐格稿 / Case one script · P33–37 · 27 格 / 27 panels
+
+静默的第五分钟，陈一舟准备证明自己只差了一点。唐汐从他手里拿走了笔。
+
+Five minutes into the silence Evan is ready to prove how close he came. Nora takes the pen out of his hand.
+
+### 408 · [寂静之城 · 逐格版 08 · 欠条 / City of Silence · Panel Script 08 · The IOU](../tidehaven/silence-08.md)
+
+临潮市 / Tidehaven　｜　第一案逐格稿 / Case one script · P38–43 · 33 格 / 33 panels
+
+陈一舟把最坏的结果写了下来，等着有人愿意进大厅。一个人读完，朝门外走去。
+
+Evan puts the worst that could happen in writing and waits for volunteers. One man finishes reading and walks out.
+
+### 409 · [寂静之城 · 逐格版 09 · 九分五十秒 / City of Silence · Panel Script 09 · Nine Minutes Fifty](../tidehaven/silence-09.md)
+
+临潮市 / Tidehaven　｜　第一案逐格稿 / Case one script · P44–50 · 41 格 / 41 panels
+
+陈一舟要等一个连他也说不准的声音。他和唐汐约好，时间一到，听没听见都要走。
+
+Evan is waiting for a sound he can’t predict. He has promised Nora to leave on time, whether he hears it or not.

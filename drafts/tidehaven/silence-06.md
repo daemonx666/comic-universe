@@ -83,3 +83,7 @@ Four entirely wordless pages. All the language here is for the creative team. No
 | 格 | 画面、动作与对白 | Panel, action and dialogue |
 | --- | --- | --- |
 | 1 | 整页出血。俯看临潮市入夜的第一个路口。远处海浪推着一条白线。广告墙几块色面正在交替。人群从楼门、天桥、地下通道往外涌。正中一枚小小的橙叉朝画面右下角探出去。陈拼命张嘴，目光连着唐汐那件旧黄背心。她正背向他，艰难地把一个孩子举过护栏。 | Full bleed. Down on a Tidehaven crossing at the edge of night. A white seam pushed shoreward by the sea. Screens between fields of colour. People spilling from towers, footbridges, underpasses. In the middle a tiny orange X strains toward the lower right corner. Evan shouting at the top of his lungs. His gaze meets the yellow of Nora’s vest. Her back to him, struggling to lift a child over a barrier. |
+
+---
+
+[下一回 / Continue · 寂静之城 · 逐格版 07 · 你问过我吗 / City of Silence · Panel Script 07 · Did You Ask Me?](../tidehaven/silence-07.md)
