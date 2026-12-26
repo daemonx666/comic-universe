@@ -195,3 +195,24 @@ Pages 3–4 set up the move and the rules of the match. On pages 33–36 watch t
 | 448 | [再换一次 / One More Change](../neonfall/repeat-08.md) | P29–32 | 19 |
 | 449 | [借把椅子 / A Seat for One Second](../neonfall/repeat-09.md) | P33–36 | 17 |
 | 450 | [一点整 / One on the Dot](../neonfall/repeat-10.md) | P37–40 | 22 |
+
+## 诺斯维克市 / Northwick　·　[冬日来电 / Winter Call](../northwick/winter-01.md)
+
+40 页、202 格 / 40 pages, 202 panels
+
+发生在首案同年十二月。注意第 1 页雕像的脚、第 7 页缺了掌心的手套，以及第 36–39 页乌尔莎的两只手。
+
+December of the year of the first story. Watch the statue’s feet on page 1, the open palms of the gloves on page 7, and Ursa’s hands on pages 36–39.
+
+| 回 / Part | 标题 / Title | 页 / Pages | 格 / Panels |
+| --- | --- | --- | --- |
+| 451 | [接线生是个邮差 / The Operator Is a Postwoman](../northwick/winter-01.md) | P01–04 | 21 |
+| 452 | [手套左边那只 / The Left Glove](../northwick/winter-02.md) | P05–08 | 20 |
+| 453 | [第十二拱 / The Twelfth Arch](../northwick/winter-03.md) | P09–12 | 20 |
+| 454 | [给下面寄一封 / A Letter Downstairs](../northwick/winter-04.md) | P13–16 | 20 |
+| 455 | [山里有邮局 / The Other Post Office](../northwick/winter-05.md) | P17–20 | 20 |
+| 456 | [她自己说 / Let Her Speak](../northwick/winter-06.md) | P21–24 | 20 |
+| 457 | [纪念谁 / In Whose Honour](../northwick/winter-07.md) | P25–28 | 20 |
+| 458 | [往下送 / Send It Down](../northwick/winter-08.md) | P29–32 | 20 |
+| 459 | [开门，关门 / Open, Shut](../northwick/winter-09.md) | P33–36 | 20 |
+| 460 | [一手捂眼睛 / One Hand Over Your Eyes](../northwick/winter-10.md) | P37–40 | 21 |

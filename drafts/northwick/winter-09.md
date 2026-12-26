@@ -97,3 +97,7 @@ Two movements. The first is a retreat. The second is departure. Allow the pose f
 | 2 | 托芙拿起通话器，一下又放下。她跑到小屋外。那只隔了二十九年的门框，正挡在两人中间。 | Tove picks up the radio. Puts it down. Runs to the little house. Twenty-nine years of doorframe between them. |
 | 3 | 屋里，乌尔莎把两只手贴上去。和石像里的姿势一模一样。 | Inside Ursa puts both hands up. For once the exact pose from the statue. |
 | 4 | 接下来留一幅大画。头顶有一指宽的黑。两只手心同时悬在半空，什么都没碰到。城市还在她头上。 | Leave a large image. A finger’s width of black above. Two palms suspended in the air, touching nothing at all. City still overhead. |
+
+---
+
+[下一回 / Continue · 冬日来电 10 · 一手捂眼睛 / Winter Call 10 · One Hand Over Your Eyes](../northwick/winter-10.md)
