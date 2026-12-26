@@ -6,7 +6,7 @@
 
 Earth Year 217. One country, many local ways of life. Start anywhere. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02)
 
 <a id="vol-01"></a>
 
@@ -91,3 +91,31 @@ An expedition falls into a cave. Below, the weather service predicts seven stran
 一个替英雄演了九年坏人的特技演员，第一次拿到了真正在逃的报酬。
 
 After nine years staging crimes for a hero, a stuntman finally gets paid to run for real.
+
+<a id="vol-02"></a>
+
+## 02　十城加映 / More from the First Ten Cities
+
+### 011 · [洗衣机比我先交了房租 / The Washer Paid Rent Before I Did](../tidehaven/washer.md)
+
+临潮市 / Tidehaven　｜　科技日常 · 八则四格 / Eight invention strips
+
+ERR-218 出门第一天就拿到了长期合同。陈一舟只能给它打零工。
+
+On its first day out, ERR-218 gets a permanent contract. Evan picks up casual work for it.
+
+### 012 · [第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md)
+
+岚谷市 / Langu　｜　屋顶追逐 · 反派成长 / Rooftop chase, a rival’s origin
+
+三步踏板上站着四个人。最想把她推下去的那个，是唯一会接住她的人。
+
+Four people, three steps. The one who wants her gone is the only one who can catch her.
+
+### 013 · [不用像谁 / Nobody’s Double](../shuangqiao/noa.md)
+
+双桥市 / Shuangqiao　｜　爱情 · 双人舞台剧 / Romance, a two-hander
+
+替身接到一份演自己的工作。开场前，甲方承认喜欢的是另一个版本。
+
+A double gets hired to play themself. Before curtain, the client admits falling for a different version.

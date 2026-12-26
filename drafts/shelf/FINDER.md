@@ -8,7 +8,7 @@ Search this page for a name, alias or city. Follow a title for character designs
 
 ### 能力与身体 / Powers and bodies
 
-[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [009 逆落区，今晚下人 / People Falling Up Tonight](../shelf/upfall.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md)
+[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [009 逆落区，今晚下人 / People Falling Up Tonight](../shelf/upfall.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md)
 
 ### 异常与秘密研究 / Anomalies and research
 
@@ -20,11 +20,11 @@ Search this page for a name, alias or city. Follow a title for character designs
 
 ### 身份与权力 / Identity and power
 
-[002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md)
+[002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [003 两扇窗之间 / Between Two Windows](../shelf/window.md) · [004 旱船坞里的女王 / Queen of the Dry Dock](../shelf/dry-dock.md) · [006 市长有十二个不在场证明 / The Mayor’s Twelve Alibis](../shelf/twelve.md) · [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md)
 
 ### 家人、朋友与日常 / Friends, family and daily life
 
-[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [008 我妈退了一层皮 / My Mother Shed a Skin](../shelf/winter-coat.md)
+[001 校运会禁止起飞 / Grounded at the School Games](../shelf/long-jump.md) · [002 离职交接，连人一起 / Please Hand Yourself Over](../shelf/handover.md) · [005 底片里的姐姐 / My Sister in the Negative](../shelf/negative.md) · [008 我妈退了一层皮 / My Mother Shed a Skin](../shelf/winter-coat.md) · [011 洗衣机比我先交了房租 / The Washer Paid Rent Before I Did](../tidehaven/washer.md) · [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) · [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md)
 
 ### 暗案与惊悚 / Crime and suspense
 
@@ -44,3 +44,6 @@ Search this page for a name, alias or city. Follow a title for character designs
 | [008 我妈退了一层皮 / My Mother Shed a Skin](../shelf/winter-coat.md) | 栖日市 / Sunperch | 加洛·乌 / Galo U<br>茉婆 / Granny Mo<br>苏拉·乌 / Sula U<br>苗洁 / Jett Miao |
 | [009 逆落区，今晚下人 / People Falling Up Tonight](../shelf/upfall.md) | 垂海市 / Overdeep | 第六响 · 六 / Six Knocks · Six<br>塔脚 / Pierfoot<br>周让 / Jean Zhou<br>织穹 / Canopy |
 | [010 英雄休息日 / Hero’s Day Off](../shelf/understudy.md) | 凯旋市 / Laurelbend | 荣盛 · 破相 / Sonny Rong · Split Lip<br>赫克托·维尔 · 凯旋公 / Hector Vale · The Laurel<br>芦薇 / Vivi Reed |
+| [011 洗衣机比我先交了房租 / The Washer Paid Rent Before I Did](../tidehaven/washer.md) | 临潮市 / Tidehaven | 陈一舟 · 错误博士 / Evan Chen · Dr. Error<br>唐汐 / Nora Tang<br>滚滚 · ERR-218 / Tumble · ERR-218<br>何九 / June Ho |
+| [012 第四步由谁来走 / Who Takes the Fourth Step](../langu/fourth.md) | 岚谷市 / Langu | 乔岚 · 踏空者 / Lan Qiao · Airwalker<br>凌岸 · 兜底 / Ari Ling · Catchment<br>白禾 / Hana Bai<br>梁卓 / Zhuo Liang |
+| [013 不用像谁 / Nobody’s Double](../shuangqiao/noa.md) | 双桥市 / Shuangqiao | 诺亚·索尔 / Noa Sol<br>露西亚·维加 · 描颜 / Lucía Vega · Traceface |
