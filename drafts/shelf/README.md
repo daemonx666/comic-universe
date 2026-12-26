@@ -49,7 +49,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **请牵好您的星球 / Keep Your Planet on a Lead**　[367](../shelf/on-a-lead.md) → [368](../shelf/home-planet-guru.md)
 - **猎手的心脏 / The Hunter’s Heart**　[369](../shelf/the-second-pulse.md) → [370](../shelf/the-heart-runs.md)
 - **向老朋友开火 / Friendly Fire**　[391](../shelf/the-parasol-shot.md) → [392](../shelf/the-button-trick.md) → [393](../shelf/check-the-other-end.md) → [394](../shelf/white-gloves.md) → [395](../shelf/west-pit.md) → [396](../shelf/pencil-on-the-door.md) → [397](../shelf/the-forty-per-cent.md) → [398](../shelf/my-name-is-ruri.md) → [399](../shelf/red-parasol-two.md) → [400](../shelf/ordinary-meal.md)
-- **寂静之城 · 逐格版 / City of Silence · Panel Script**　[401](../tidehaven/silence-01.md) → [402](../tidehaven/silence-02.md) → [403](../tidehaven/silence-03.md)
+- **寂静之城 · 逐格版 / City of Silence · Panel Script**　[401](../tidehaven/silence-01.md) → [402](../tidehaven/silence-02.md) → [403](../tidehaven/silence-03.md) → [404](../tidehaven/silence-04.md) → [405](../tidehaven/silence-05.md) → [406](../tidehaven/silence-06.md)
 
 <a id="vol-01"></a>
 
@@ -3438,3 +3438,27 @@ A glass breaks on Pier Seven. Nora realizes an entire shift can’t hear one ano
 唐汐有一张能省去半天调查的照片。带它来之前，她先把合照上自己的脸遮住了。
 
 Nora has a photograph that could save them half a day of legwork. Before she brings it in she covers her own face.
+
+### 404 · [寂静之城 · 逐格版 04 · 第三杯冰 / City of Silence · Panel Script 04 · The Third Cup of Ice](../tidehaven/silence-04.md)
+
+临潮市 / Tidehaven　｜　第一案逐格稿 / Case one script · P18–22 · 29 格 / 29 panels
+
+一位摊主能准确回忆那天下午卖出了几杯冰。他记得第三杯没有收钱。
+
+A street vendor can tell you exactly how many cups of ice he sold that afternoon. He remembers he never charged for the third.
+
+### 405 · [寂静之城 · 逐格版 05 · 请坐，座位上有人 / City of Silence · Panel Script 05 · Please Sit, That Seat’s Taken](../tidehaven/silence-05.md)
+
+临潮市 / Tidehaven　｜　第一案逐格稿 / Case one script · P23–28 · 34 格 / 34 panels
+
+消音师给陈一舟空了个座。他知道这个年轻人曾经花了四年，研究别人恨不得立刻去掉的那一点杂音。
+
+Silencer has saved Evan a seat. He knows the younger man spent four years studying the very noise everybody else was eager to remove.
+
+### 406 · [寂静之城 · 逐格版 06 · 寂静之城 / City of Silence · Panel Script 06 · City of Silence](../tidehaven/silence-06.md)
+
+临潮市 / Tidehaven　｜　第一案逐格稿 / Case one script · P29–32 · 18 格 / 18 panels
+
+旧港换了晚班。按惯例，三户人家都该伸手去扶一下窗。
+
+The evening shift has come on in Old Port. It’s the hour when three households reach out to steady their windows.

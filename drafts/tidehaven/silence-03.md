@@ -97,3 +97,7 @@ In 209 Gu always gets a little lower than the person he’s addressing. Save the
 | 4 | 两只手把信塞进邮筒，一人推一边。唐的手先松开。 | Two hands post it, a push at either end. Nora lets go first. |
 | 5 | 回到拍合照那天。顾站在厂门外，忙着给大家看信纸的正面。取景框最右边，一张年轻的脸刚挤进来。 | Day of the group picture. Gu at the yard gate, eager to show everyone the front of the letter. A young face just squeezes into the far right of the finder. |
 | 6 | 现在。相纸被唐收回，陈的拇指在空气里悬了一下。陈「后来呢？」 | Today. Nora takes the print back. Evan’s thumb hangs in the air for a beat. Evan. “What happened then?” |
+
+---
+
+[下一回 / Continue · 寂静之城 · 逐格版 04 · 第三杯冰 / City of Silence · Panel Script 04 · The Third Cup of Ice](../tidehaven/silence-04.md)
