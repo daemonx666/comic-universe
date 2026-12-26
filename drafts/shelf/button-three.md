@@ -85,3 +85,7 @@ An infant registered as the planet Sandcoil. Six spiral mountain ranges inside a
 | 2 | 数万名居民隔着窗户在雾上画画。 | Tens of thousands draw in the mist. |
 | 3 | 镜头从楼外经过。数万个不同模样的蜗牛，一大一小，成双成对。 | Move along the buildings. Tens of thousands of different snails. Always a large one and a small one. |
 | 4 | 最后那扇窗里，两只软软的触角替伏在桌上睡着的父子摘掉眼镜，盖上毛巾。 | At the last window two soft feelers lift away the glasses and tuck a towel over father and son asleep at the table. |
+
+---
+
+[下一回 / Continue · 小小的宇宙 04 · 陪审团请左转 / Pocket Universes 04 · Jury, Turn Left](../shelf/button-four.md)

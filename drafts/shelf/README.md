@@ -35,7 +35,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **纸甲兵 / Paper Paladin**　[234](../shelf/keep-this-side-up.md) → [235](../shelf/rain-on-floor-nine.md) → [236](../shelf/fragile-address.md) → [237](../shelf/deliver-in-person.md)
 - **第七次黎明 / The Seventh Dawn**　[241](../shelf/two-sets-of-vows.md) → [242](../shelf/two-bad-starts.md) → [243](../shelf/one-seven-blue.md) → [244](../shelf/keep-one-eye-open.md) → [245](../shelf/a-medal-for-a-tree.md) → [246](../shelf/wrong-side-of-the-bed.md) → [247](../shelf/house-on-my-roof.md) → [248](../shelf/warm-the-lamps.md) → [249](../shelf/nobody-finished.md) → [250](../shelf/sunday-on-the-water.md)
 - **她总赢一点 / One Better**　[257](../shelf/debut-sentence.md) → [258](../shelf/left-of-zero.md) → [259](../shelf/the-mountain-seat.md) → [260](../shelf/the-last-centimeter.md)
-- **小小的宇宙 / Pocket Universes**　[261](../shelf/button-one.md) → [262](../shelf/button-two.md) → [263](../shelf/button-three.md)
+- **小小的宇宙 / Pocket Universes**　[261](../shelf/button-one.md) → [262](../shelf/button-two.md) → [263](../shelf/button-three.md) → [264](../shelf/button-four.md) → [265](../shelf/button-five.md) → [266](../shelf/button-six.md)
 
 <a id="vol-01"></a>
 
@@ -2248,3 +2248,27 @@ The second planet has no land. Generations of islanders have run hotels on a sea
 第三粒纽扣打了一个嗝。落环市有三万扇窗同时起了一层薄荷味的雾。
 
 The third button burps. Thirty thousand windows in Ringfall mist over with peppermint.
+
+### 264 · [小小的宇宙 04 · 陪审团请左转 / Pocket Universes 04 · Jury, Turn Left](../shelf/button-four.md)
+
+落环市 / Ringfall　｜　外星法庭 / Alien court · 6 页 24 格 / 6 pages, 24 panels
+
+在第四颗星球，向右转三次就要上法庭。环君请来一位专打迷路官司的检察官。
+
+Three right turns land you in court on the fourth planet. The Regent hires a prosecutor who specializes in wrong turns.
+
+### 265 · [小小的宇宙 05 · 停战前一秒 / Pocket Universes 05 · The Last Second of War](../shelf/button-five.md)
+
+落环市 / Ringfall　｜　时间异常 · 太空战争 / Time anomaly, space war · 6 页 24 格 / 6 pages, 24 panels
+
+两支舰队已经停火了九百多次。唯一能走出最后一秒的人，正被两边一起通缉。
+
+Two fleets have laid down arms nine hundred times. The one sailor who can step out of the last second is wanted by both sides.
+
+### 266 · [小小的宇宙 06 · 今天收获爷爷 / Pocket Universes 06 · Granddad Is Ripe](../shelf/button-six.md)
+
+落环市 / Ringfall　｜　奇异生态 · 家庭 / Alien ecology, family · 6 页 24 格 / 6 pages, 24 panels
+
+第六颗行星每年秋天都能收获祖先。今年，果园里多出一个拿着钥匙的地球看门人。
+
+The sixth planet harvests its ancestors every autumn. This year the orchard yields a caretaker with a set of keys to a door on Earth.
