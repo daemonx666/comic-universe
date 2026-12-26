@@ -2635,3 +2635,11 @@ A booth offers ID photos to passengers. Everyone looks serious in the prints. Th
 夜班开始时来了两个卢巴。王队长得把其中一个挂进更衣柜，另一个才算打了卡。
 
 Two Lubas report for nights. Wayne has to hang one in the locker before the other can clock in.
+
+### 310 · [认领整座车站 / Claiming the Terminal](../shelf/claim-the-terminal.md)
+
+旅星市 / Wayfarer　｜　终档 · 旧城异物 / Final file, an old city anomaly
+
+客人能说出总站每一块瓷砖底下藏着什么。要是核对无误，今天早上这座车站就得跟着他走。
+
+A claimant knows what’s under every tile. If his answers check out, the terminal goes home with him at daybreak.

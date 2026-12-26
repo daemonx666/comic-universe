@@ -115,3 +115,7 @@ The locker creaked open. A hand in a suit sleeve held out four identical pages.
 「离职以后，他还算你们站的人吗？」
 
 “Does he still count as staff after you’ve let him go?”
+
+---
+
+[最后一份申请 / Final claim · 认领整座车站 / Claiming the Terminal](../shelf/claim-the-terminal.md)
