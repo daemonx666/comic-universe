@@ -14,6 +14,7 @@ Earth Year 217. One country, many local ways of life. Start anywhere. These are 
 - **天穹拳手 / Skyboxer**　[041](../shelf/altitude.md) → [042](../shelf/hold.md) → [043](../shelf/one-hit.md)
 - **退潮期 / Low Water**　[045](../shelf/molting.md) → [046](../shelf/tare.md)
 - **末班小队 / The Late Shift**　[047](../shelf/rush.md) → [048](../shelf/last-seat.md) → [049](../shelf/slow-lift.md) → [050](../shelf/round-trip.md)
+- **一人侦探社 / One-Person Detective Agency**　[054](../shelf/twoperson.md) → [055](../shelf/sworn.md)
 
 <a id="vol-01"></a>
 
@@ -462,3 +463,19 @@ Two intersections into his commute, he’s engaged to six vehicles.
 房屋拆迁补偿名单写满了已死的人。一开口，整座镇子的石瓦都在说话。
 
 The relocation roll is full of dead names. The roof tiles speak them aloud.
+
+### 054 · [一人侦探社 · 左手证人 / One-Person Detective Agency · Left-Hand Witness](../shelf/twoperson.md)
+
+弦月市 / Crescent City　｜　异形搭档 · 都市推理 / Symbiotic partners, urban noir
+
+侦探被控谋杀。唯一目击者是他的左手，申请出庭指证他。
+
+The detective is accused of murder. His left hand, the only eyewitness, applies to testify against him.
+
+### 055 · [一人侦探社 · 第六根手指 / One-Person Detective Agency · The Sixth Finger](../shelf/sworn.md)
+
+弦月市 / Crescent City　｜　异形搭档 · 法庭推理 / Symbiotic partners, courtroom mystery
+
+证人举手宣誓。法官数到六才发现，有人混进了陪审团。
+
+The witness raises a hand to swear. The judge counts to six and finds a stranger in the jury.
