@@ -2756,3 +2756,27 @@ A reunion on a schoolboy’s back. The villain brings a projector to look for a 
 清洁机器人第一次雇用一个反派。她要找一只失踪三十年的画眉，赏金是一颗还在孵化的卫星。
 
 A cleaner robot hires a villain to find a songbird missing thirty years. The fee is a satellite on the verge of hatching.
+
+### 324 · [小天平 · 她说了几个字 / The Scales · How Many Words?](../shelf/the-weight-of-yes.md)
+
+棕屿市 / Palm Key　｜　反派访谈 · 手语爱情 / Villain interview, signed romance
+
+整座海港都想知道花艺师那天答应了没有。曾经试图把海港送上天的女人说，她手里有完整录像。
+
+The harbor wants to know if the florist said yes. The woman who once tried to throw the harbor into the air claims to have a complete recording.
+
+### 325 · [收藏夹 · 本期赠送本人 / Bookmark · Free With This Issue](../shelf/first-edition-only.md)
+
+洛角市 / Lockhorn　｜　校刊悬疑 · 反派自述 / School press mystery, villain memoir
+
+卖旧书的男人被困在停刊十二年的校报里。最有希望救他出来的人，刚好是那个把他送进警局的女孩。
+
+A dealer is trapped in a school paper discontinued twelve years ago. His best hope is the girl who put him in police custody.
+
+### 326 · [副市长的第十三份辞呈 / Thirteen Letters of Resignation](../shelf/coffee-with-bello.md)
+
+盐冠市 / Saltcrown　｜　政坛黑色喜剧 · 速记 / Political farce, shorthand
+
+停职七天，贝洛·萨瓦终于找到一个可以批准他复职的人。那人正在财政处门口排队领取十一分钟加班费。
+
+Seven days suspended. Bello finally finds someone who can sign him back into office. She’s in line at Finance for eleven minutes’ overtime.

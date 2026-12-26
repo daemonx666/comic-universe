@@ -103,3 +103,7 @@ The flower punches a deep hole. The terminal never rises. Mara has its foundatio
 险情过去以后，岑玛的第一次公开演讲只提一件事。她身后要有一块能让远方的人看见她的脸的屏幕。第一次试播，镜头里有人举着一束鲜花，慢慢跪了下来。她用两只手飞快地说了一长串话。莫里一边笑一边告诉后面的人「这段不给你们翻译」。
 
 At her first public address afterward Mara asks for one thing. A screen behind her so people far off can see her face. First test. Onscreen someone with flowers goes slowly to one knee. Her hands fly through a long answer. Morrie laughs. “You’re not getting an interpretation of that part.”
+
+---
+
+[对手篇 / Opposite number · 小天平 · 她说了几个字 / The Scales · How Many Words?](../shelf/the-weight-of-yes.md)

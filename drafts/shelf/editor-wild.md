@@ -119,3 +119,7 @@ Keira sits on the floor taking apart two hundred magazines, page by page. One se
 - [207 地鼓 · 带我去地球的外面 / Groundbeat · Take Me Outside the Earth](tunnel-drum.md)
 - [208 长膊星 · 这只手先不救人 / Atlas Palm · Keep One Hand Free](atlas-steps.md)
 - [209 四足救援站 · 值夜的有八条腿 / Four-Paw Rescue · Eight Legs on Duty](rescue-four.md)
+
+---
+
+[对手篇 / Opposite number · 收藏夹 · 本期赠送本人 / Bookmark · Free With This Issue](../shelf/first-edition-only.md)

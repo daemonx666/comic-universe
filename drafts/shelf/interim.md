@@ -141,3 +141,7 @@ Oumon and Wren look at the control box. A slip bears twelve signatures. One trai
 “Who signs my overtime for those eleven minutes?”
 
 At noon a queue forms outside Finance. First in line, a reptilian protocol aide requesting four years of translation fees be returned to the zoo.
+
+---
+
+[对手篇 / Opposite number · 副市长的第十三份辞呈 / Thirteen Letters of Resignation](../shelf/coffee-with-bello.md)
