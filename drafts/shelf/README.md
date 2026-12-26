@@ -55,7 +55,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **禁书修复室 / The Banned Book Bindery**　[431](../granville/bindery-01.md) → [432](../granville/bindery-02.md) → [433](../granville/bindery-03.md) → [434](../granville/bindery-04.md) → [435](../granville/bindery-05.md) → [436](../granville/bindery-06.md) → [437](../granville/bindery-07.md) → [438](../granville/bindery-08.md) → [439](../granville/bindery-09.md) → [440](../granville/bindery-10.md)
 - **夜间重播 / Late Repeat**　[441](../neonfall/repeat-01.md) → [442](../neonfall/repeat-02.md) → [443](../neonfall/repeat-03.md) → [444](../neonfall/repeat-04.md) → [445](../neonfall/repeat-05.md) → [446](../neonfall/repeat-06.md) → [447](../neonfall/repeat-07.md) → [448](../neonfall/repeat-08.md) → [449](../neonfall/repeat-09.md) → [450](../neonfall/repeat-10.md)
 - **冬日来电 / Winter Call**　[451](../northwick/winter-01.md) → [452](../northwick/winter-02.md) → [453](../northwick/winter-03.md) → [454](../northwick/winter-04.md) → [455](../northwick/winter-05.md) → [456](../northwick/winter-06.md) → [457](../northwick/winter-07.md) → [458](../northwick/winter-08.md) → [459](../northwick/winter-09.md) → [460](../northwick/winter-10.md)
-- **漂流旅店 / Hotel Adrift**　[461](../san-vela/adrift-01.md) → [462](../san-vela/adrift-02.md) → [463](../san-vela/adrift-03.md) → [464](../san-vela/adrift-04.md) → [465](../san-vela/adrift-05.md) → [466](../san-vela/adrift-06.md)
+- **漂流旅店 / Hotel Adrift**　[461](../san-vela/adrift-01.md) → [462](../san-vela/adrift-02.md) → [463](../san-vela/adrift-03.md) → [464](../san-vela/adrift-04.md) → [465](../san-vela/adrift-05.md) → [466](../san-vela/adrift-06.md) → [467](../san-vela/adrift-07.md) → [468](../san-vela/adrift-08.md) → [469](../san-vela/adrift-09.md)
 
 <a id="vol-01"></a>
 
@@ -3972,3 +3972,27 @@ The six-legged rig believes it’s towing something. When everyone finds themsel
 九零一把听筒推到一只空椅子前。奥斯卡头一次听见自己的姑奶奶，怎么在海底用一只凳子怠慢了最早的房客。
 
 Nine pushes the receiver up to an empty chair. Óscar hears how his great-aunt managed to offend their very first guest with a stool at the bottom of the sea.
+
+### 467 · [漂流旅店 07 · 一把木衣架 / Hotel Adrift 07 · One Wooden Hanger](../san-vela/adrift-07.md)
+
+圣维拉市 / San Vela　｜　圣维拉第二案 · 海上动作喜剧 / San Vela II, a comedy on the high seas · P25–28 · 19 格 / 19 panels
+
+拆船钳能一口咬开船肚子。布鲁诺和一把免费赠送的客房衣架纠缠了四十秒。
+
+Bruno can open a hull in a single bite. A complimentary hotel hanger takes him forty seconds.
+
+### 468 · [漂流旅店 08 · 海上那一份 / Hotel Adrift 08 · Above the Waterline](../san-vela/adrift-08.md)
+
+圣维拉市 / San Vela　｜　圣维拉第二案 · 海上动作喜剧 / San Vela II, a comedy on the high seas · P29–32 · 20 格 / 20 panels
+
+旅店床单拍进海里时，奥斯卡终于想起来自己在这条船上最熟的是哪一份工作。
+
+When the sheets hit the water Óscar remembers the one job aboard he’s actually good at.
+
+### 469 · [漂流旅店 09 · 房客优先 / Hotel Adrift 09 · Guests First](../san-vela/adrift-09.md)
+
+圣维拉市 / San Vela　｜　圣维拉第二案 · 海上动作喜剧 / San Vela II, a comedy on the high seas · P33–36 · 16 格 / 16 panels
+
+布鲁诺的打捞甲在海里能抬起一艘沉船。它最大的毛病，在于窗底下的客人随时可以让这里变成陆地。
+
+Bruno’s suit can lift a wreck in water. Trouble is, the guest beneath the window can turn the place into dry land at will.

@@ -102,3 +102,7 @@ Marta’s words are on a message the old hotel took. Nine plays it back. Water b
 | 3 | 「拿什么跟他打？」伊内斯想了想，从员工宿舍的窗台上拿了一把木头衣架。 | “What’ll you fight him with?” Inés considers. She picks up a wooden hanger off a bunkhouse sill. |
 | 4 | 萨嘉叹口气，把方向盘递给奥斯卡。「往白帆和菜摊中间开。别纠正我客房经理的决定。」 | Saja sighs. Hands the wheel to Óscar. “Between sails and market boats. No second-guessing the manager.” |
 | 5 | 一绿一青两个身影一头扎进深海。奥斯卡低头，手里的方向盘上有一只寄居蟹。他问它「你会吗？」 | Green and teal dive together. Óscar looks down. A hermit crab on the wheel. “Any idea how?” |
+
+---
+
+[下一回 / Continue · 漂流旅店 07 · 一把木衣架 / Hotel Adrift 07 · One Wooden Hanger](../san-vela/adrift-07.md)
