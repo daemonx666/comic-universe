@@ -55,7 +55,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **禁书修复室 / The Banned Book Bindery**　[431](../granville/bindery-01.md) → [432](../granville/bindery-02.md) → [433](../granville/bindery-03.md) → [434](../granville/bindery-04.md) → [435](../granville/bindery-05.md) → [436](../granville/bindery-06.md) → [437](../granville/bindery-07.md) → [438](../granville/bindery-08.md) → [439](../granville/bindery-09.md) → [440](../granville/bindery-10.md)
 - **夜间重播 / Late Repeat**　[441](../neonfall/repeat-01.md) → [442](../neonfall/repeat-02.md) → [443](../neonfall/repeat-03.md) → [444](../neonfall/repeat-04.md) → [445](../neonfall/repeat-05.md) → [446](../neonfall/repeat-06.md) → [447](../neonfall/repeat-07.md) → [448](../neonfall/repeat-08.md) → [449](../neonfall/repeat-09.md) → [450](../neonfall/repeat-10.md)
 - **冬日来电 / Winter Call**　[451](../northwick/winter-01.md) → [452](../northwick/winter-02.md) → [453](../northwick/winter-03.md) → [454](../northwick/winter-04.md) → [455](../northwick/winter-05.md) → [456](../northwick/winter-06.md) → [457](../northwick/winter-07.md) → [458](../northwick/winter-08.md) → [459](../northwick/winter-09.md) → [460](../northwick/winter-10.md)
-- **漂流旅店 / Hotel Adrift**　[461](../san-vela/adrift-01.md) → [462](../san-vela/adrift-02.md) → [463](../san-vela/adrift-03.md)
+- **漂流旅店 / Hotel Adrift**　[461](../san-vela/adrift-01.md) → [462](../san-vela/adrift-02.md) → [463](../san-vela/adrift-03.md) → [464](../san-vela/adrift-04.md) → [465](../san-vela/adrift-05.md) → [466](../san-vela/adrift-06.md)
 
 <a id="vol-01"></a>
 
@@ -3948,3 +3948,27 @@ The shipbreaker lets sixteen beds seventeen times. Tenant seventeen has chartere
 奥斯卡只卖掉了漂上来的碎片。布鲁诺给他的报价单最后印着一艘能把沉在水底的东西也变成漂浮物的船。
 
 Óscar sold the pieces that came to the surface. At the foot of Bruno’s offer a picture of a vessel that can make nearly anything float.
+
+### 464 · [漂流旅店 04 · 头一位客人 / Hotel Adrift 04 · The Very First Guest](../san-vela/adrift-04.md)
+
+圣维拉市 / San Vela　｜　圣维拉第二案 · 海上动作喜剧 / San Vela II, a comedy on the high seas · P13–16 · 19 格 / 19 panels
+
+布鲁诺带了六个帮手，没一个要工钱。伊内斯跟其中最小的游了一会儿，看到它在给一只眼睛量尺寸。
+
+Bruno brought six helpers who work for nothing. Inés follows the smallest. It appears to be taking measurements for an eye.
+
+### 465 · [漂流旅店 05 · 扯掉那条尾巴 / Hotel Adrift 05 · Pull Off That Tail](../san-vela/adrift-05.md)
+
+圣维拉市 / San Vela　｜　圣维拉第二案 · 海上动作喜剧 / San Vela II, a comedy on the high seas · P17–20 · 19 格 / 19 panels
+
+这艘六足船一直以为自己在拖东西。等到所有人都站上墙壁，它才发现自己才是那件行李。
+
+The six-legged rig believes it’s towing something. When everyone finds themselves standing on a wall it becomes apparent which end of the line is luggage.
+
+### 466 · [漂流旅店 06 · 一号房的客诉 / Hotel Adrift 06 · A Complaint from Room One](../san-vela/adrift-06.md)
+
+圣维拉市 / San Vela　｜　圣维拉第二案 · 海上动作喜剧 / San Vela II, a comedy on the high seas · P21–24 · 19 格 / 19 panels
+
+九零一把听筒推到一只空椅子前。奥斯卡头一次听见自己的姑奶奶，怎么在海底用一只凳子怠慢了最早的房客。
+
+Nine pushes the receiver up to an empty chair. Óscar hears how his great-aunt managed to offend their very first guest with a stool at the bottom of the sea.

@@ -91,3 +91,7 @@ Resolve the contract misunderstanding aboard. Danger comes from Bruno’s other 
 | 3 | 伊内斯跳进水里。从底下看船，六条收回去的橙色大腿中间，有第二副很小的黄铜钳。 | Inés over the side. From below, among the six folded legs, a second, much smaller set of brass claws. |
 | 4 | 它们正把一道绷紧的拖索绕着船底往上送。拖索的另一端伸到深得发黑的水里。 | Feeding a taut tow line round the hull. Other end down into the black of deep water. |
 | 5 | 一道巨大到她没法在取景框里装全的白痕从下面经过。是鲸背上断在海里的半排白墙。 | A white streak goes by below, too large to fit in her viewfinder. What’s left of a line of white walls on the whale’s back. |
+
+---
+
+[下一回 / Continue · 漂流旅店 04 · 头一位客人 / Hotel Adrift 04 · The Very First Guest](../san-vela/adrift-04.md)
