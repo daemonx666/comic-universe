@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23)
 
 ## 连载顺序 / Reading order
 
@@ -31,6 +31,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **千人龙 / The Thousandfold Dragon**　[178](../shelf/last-scale.md) → [179](../shelf/dragon-zero.md) → [180](../shelf/dragon-dance.md)
 - **星期日大使 / The Sunday Ambassador**　[187](../shelf/foreign-post.md) → [188](../shelf/four-clocks.md) → [189](../shelf/missing-shadow.md) → [190](../shelf/home-post.md)
 - **败者专车 / A Ride for the Loser**　[211](../shelf/loser-fare.md) → [212](../shelf/fare-two.md) → [213](../shelf/home-bound.md)
+- **怪物家谱 / A Family of Monsters**　[221](../shelf/second-widow.md) → [222](../shelf/hollow-coat.md) → [223](../shelf/furnace-visiting-hour.md)
 
 <a id="vol-01"></a>
 
@@ -1879,3 +1880,31 @@ A monster attacks the office tower at three every Friday. Somebody’s been feed
 替全城最有名的蒙面人改衣服，最麻烦的地方是不能让她离开试衣间。她一开门，就有六家电视台问她为什么不去救人。
 
 The difficult part of fitting the city’s most famous masked rescuer is getting her out of the changing booth. Six news crews at the door want to know why she isn’t saving anyone.
+
+<a id="vol-23"></a>
+
+## 23　怪物家谱 / A Family of Monsters
+
+### 221 · [怪物家谱 Ⅰ · 请节哀，闵先生 / A Family of Monsters I · Our Condolences, Mr. Min](../shelf/second-widow.md)
+
+鎏河市 / Goldrun　｜　葬礼悬疑 · 变异家族 / Funeral mystery, mutant family
+
+八十二岁的铁林躺在棺材里，三十三岁的铁林站在门外，问还来不来得及见他太太。
+
+Ironwood, eighty-two, lies in his coffin. Ironwood, thirty-three, stands outside asking if he’s too late to see his wife.
+
+### 222 · [怪物家谱 Ⅱ · 把外套脱了 / A Family of Monsters II · Take Off Your Coat](../shelf/hollow-coat.md)
+
+鎏河市 / Goldrun　｜　密室 · 家庭喜剧 / Locked room, family comedy
+
+第三代里藏得下整间暗房的那个人，坚持自己只替奶奶保管了几件冬衣。
+
+The grandson who could hide an entire darkroom inside his chest insists he’s only storing some winter clothes for Grandma.
+
+### 223 · [怪物家谱 Ⅲ · 一场火算几场 / A Family of Monsters III · How Many Fires?](../shelf/furnace-visiting-hour.md)
+
+鎏河市 / Goldrun　｜　牢房对谈 · 纵火旧案 / Prison interview, cold case
+
+父亲认了两场纵火。法庭只判过他一场，女儿只记得另一场。
+
+Her father admits to two fires. The court tried him for one. His daughter only remembers the other.
