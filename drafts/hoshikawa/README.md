@@ -1,0 +1,65 @@
+# 09 · 星川市 / Hoshikawa
+
+[十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon
+
+# 《请替我输一次》
+
+## 城市
+
+河道旁挤着精密零件作坊。灯节最后一夜，每家派一只掌心大的机械兽，在跨河细线上赛跑。
+
+## 主角 · 偏针
+
+森灯里（Akari Mori），22 岁，钟表学徒，普通人。右手轻颤，她把每个齿轮做得略有不同，组出的机械雀走起来总像在跳舞。
+
+## 对手 · 常胜
+
+神田胜（Masaru Kanda），连续十年夺冠的厂主。他打算用最后一场胜利换来所有作坊的独家生产权。
+
+## 开场
+
+决赛前，冠军把自己的机械狐送到灯里桌上。狐腹里反复顶出一张纸条，写着「请替我输一次」。
+
+## 转折
+
+纸条来自冠军的女儿，也是机械狐真正的设计师。她只能在父亲赢的奖杯底座刻下自己的名字。她希望狐狸输掉这场，好让合同落空。灯里拒绝暗中改坏对手。比赛过半，全场整齐的机械兽却同时卡住，只有机械雀还在走。
+
+## 结局
+
+灯里发现参赛者都被迫换上了冠军厂的统一擒纵轮，同一个误差让它们在同一处停下。机械雀的自制偏心轴刚好抵消了误差。她让雀停在终点前，把自己的零件盒推给所有人。各家换回自制轮，裁判同意重赛。机械狐以女儿的名字报名，堂堂正正输给了雀。独家合同流产。
+
+## 最后一格
+
+领奖台下，两位姑娘交换零件。机械狐头一次学会了跳舞。
+
+---
+
+# Lose One for Me
+
+## City
+
+Precision workshops crowd the river. On the lantern festival’s final night each races a palm-sized mechanical animal across a wire.
+
+## Lead · Offbeat
+
+Akari Mori, 22, a human watchmaker’s apprentice, has a slight hand tremor. Each gear differs a little. Her sparrow seems to dance.
+
+## Opponent · Unbeaten
+
+Ten-time champion Masaru Kanda wants one more victory to secure exclusive production rights for every workshop.
+
+## Opening
+
+Before the final the champion sends his mechanical fox to Akari’s bench. A slip keeps emerging from its belly. “Lose one for me.”
+
+## Turn
+
+The message is from his daughter, the fox’s true designer. Her only credit is hidden under her father’s trophies. She wants the fox to lose so the deal falls through. Akari refuses to sabotage it. Midrace every animal jams in unison except the dancing sparrow.
+
+## Resolution
+
+Kanda forced everyone to fit identical escapement wheels. The same flaw stops them at the same spot. The sparrow’s handmade off-center axle compensates for the flaw. Akari halts her sparrow short of the finish and shares her parts box. The workshops refit handmade wheels. In the rerun the fox enters under the daughter’s name and loses fairly to the sparrow. The monopoly deal collapses.
+
+## Last panel
+
+Below the podium the two women swap parts. The fox learns to dance.

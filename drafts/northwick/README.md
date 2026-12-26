@@ -1,0 +1,65 @@
+# 06 · 诺斯维克市 / Northwick
+
+[十城草稿 / City drafts](../README.md) · 地球历 217 年 / Earth Year 217 · 非正史 / Non-canon
+
+# 《极夜来信》
+
+## 城市
+
+极夜持续数月，街道按灯塔颜色命名。冬天最后一班邮车兼送药品和家书。
+
+## 主角 · 灯邮差
+
+西格丽·达尔（Sigrid Dahl），52 岁，普通人，曾是极地测绘员，如今做邮差。她认得每扇门外的风声，却有六年没敲过妹妹家的门。
+
+## 对手 · 守冬人
+
+埃里克·霍尔姆（Erik Holm），老站长。雪崩夺走过他的同事，他私自截留了所有请求恢复东岸邮路的信。
+
+## 开场
+
+春分将近，西格丽在待退回的邮袋里发现十二封未投递的信，收信人全是她自己。寄信地址是早已从冬季地图抹去的东岸宿舍。
+
+## 转折
+
+站长承认东岸还有住户。旧雪道确实危险，妹妹信中却画出另一条路，沿途温室在同一天轮流亮灯。要看见最后一段路，必须有人留在总站替她们点灯。
+
+## 结局
+
+西格丽放下单独出车的念头，把信铺在候车室。居民一起接通温室走廊，站长亲自点亮最后一盏灯，承认扣信并交还邮袋。东岸收到药品，恢复了有人值守的步行邮路。
+
+## 最后一格
+
+敲开妹妹家的门，她终于想起准备了六年的开场白。「这封要签收。」
+
+---
+
+# Letters in the Polar Night
+
+## City
+
+Months of polar night give streets the colors of their beacons. The last winter mail run carries medicine and letters.
+
+## Lead · Lamplighter
+
+Sigrid Dahl, 52, a former polar surveyor and ordinary human mail carrier, knows the wind at every doorstep. She has avoided her sister’s door for six years.
+
+## Opponent · Winterkeeper
+
+Erik Holm lost a colleague in an avalanche. The postmaster has quietly withheld every appeal to restore the East Bank route.
+
+## Opening
+
+As the equinox approaches, Sigrid finds twelve undelivered letters in the returns bag, all addressed to her. They come from dormitories erased from winter maps.
+
+## Turn
+
+Holm admits people still live there. The snow road is unsafe, but her sister’s letters map a chain of greenhouses that light up in sequence. Someone must stay at the depot to light the last stretch.
+
+## Resolution
+
+Sigrid abandons her solo run and lays out the mail in the waiting room. Residents open the greenhouse passages. Holm lights the last beacon, admits withholding mail and hands over the bag. Medicine reaches the East Bank and a staffed walking route opens.
+
+## Last panel
+
+At her sister’s door Sigrid remembers the line she rehearsed for six years. “I need a signature.”
