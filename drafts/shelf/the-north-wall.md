@@ -141,3 +141,7 @@ Thank God for her first rule. Get a grip on somebody. Worry about the direction 
 我们手拉着手，绳子扯落一整排屏幕。地上的小狗和郁叔叔的脸，一起黑了。
 
 Her hand in mine, our line ripped down a wall of screens. The puppies and Uncle Hal went dark together.
+
+---
+
+[下一回 / Continue · 飞行学校 Ⅹ · 星期四也停 / The Flight School X · Now Stopping Thursdays](../shelf/thursday-service.md)
