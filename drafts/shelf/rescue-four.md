@@ -105,3 +105,7 @@ Two egrets set Old Bell Hill carefully beside the station. Gail walks down and s
 动物管理员带来的笼子正好用来装四份热饭。他请彭嘉再写一封信，告诉市里今后应该怎么给这批救援员发工资。她看了看地上倒影里还在等那一份的白鹭，把「四」改成了「五」。
 
 The cage proves just right for four hot dinners. The officer asks Gail for another letter. Tell the city how to pay its new rescue workers. A reflection still waiting for a meal in a puddle. She changes FOUR to FIVE.
+
+---
+
+[周末篇 / Weekend story · 四足救援站 · 工资怎么算 / Four-Paw Rescue · Payday](../shelf/rescue-payday.md)

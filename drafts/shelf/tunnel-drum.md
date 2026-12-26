@@ -115,3 +115,7 @@ The mountain settles. Doors, windows, mulberries in courtyards and lost traveler
 马遥找到家的第一天，门外有人搭起帐篷。地鼓从帐篷里伸出脑袋，十分客气地问她「我到家还有四千多公里。你这儿缺不缺合租的人？」
 
 Mara’s first day home a tent appears outside. Groundbeat pokes his head out. Very politely. “Four thousand kilometers left for me. Need a roommate?”
+
+---
+
+[周末篇 / Weekend story · 地鼓 · 到床为止四千公里 / Groundbeat · Four Thousand Kilometres to Bed](../shelf/rent-by-the-mile.md)

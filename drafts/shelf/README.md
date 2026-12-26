@@ -2373,3 +2373,19 @@ A wooden duck drags a surgeon back to her toy shop. A regular at the window woul
 市长周六回母校上最后一节代课。台下只有一名三十八岁的学生，他带来了一把已经生锈的儿童剪刀。
 
 The mayor returns to school on Saturday for one last lesson. Her only pupil is thirty-eight. He brings a rusty pair of children’s scissors.
+
+### 279 · [地鼓 · 到床为止四千公里 / Groundbeat · Four Thousand Kilometres to Bed](../shelf/rent-by-the-mile.md)
+
+垒石市 / Cairnwell　｜　地底人 · 合租爱情喜剧 / Subterranean life, roommate romance
+
+周末两天，马遥帮合租人搬家。第一天扛着床走了两步，第二天差点走出地球。
+
+Mara helps her roommate move over the weekend. Two steps with the bed on Saturday. Nearly off the planet on Sunday.
+
+### 280 · [四足救援站 · 工资怎么算 / Four-Paw Rescue · Payday](../shelf/rescue-payday.md)
+
+跳石市 / Skippingstone　｜　四格 × 6 / 6 four-panel strips
+
+第一次发薪，财务要五张证件照。最难拍的那一位住在水里。
+
+Five staff photos needed for payroll. The hardest one to take lives in the water.

@@ -30,7 +30,7 @@ Medical examiner. Mayor for sixty seconds once. Brought his three daughters and 
 
 ---
 
-[前篇 / Earlier · 我否决我的死刑 / I Veto My Own Death](red-ink.md)
+[前篇 / Earlier · 我否决我的死刑 / I Veto My Execution](red-ink.md)
 
 ## 点名 / Roll call
 
