@@ -995,3 +995,27 @@ College life for a small sea begins with a turn fetching water.
 黎珊休假第一天，整条街的人都在找她。她在楼上。
 
 Everyone on the block is looking for Sunny on her first day off. She’s upstairs.
+
+### 117 · [我们家的小份 / A Small Order at Our Place](../shelf/family-size.md)
+
+鲸门市 / Baleengate　｜　四格 × 6 / 6 four-panel strips
+
+尹潮好不容易把妈妈请到自己打工的馆子，老板一看，连夜改了菜单。
+
+Joe finally gets his mother to visit the restaurant where he works. The owner revises the menu overnight.
+
+### 118 · [借我一块橡皮 / Pass the Eraser](../shelf/borrow-a-pencil.md)
+
+松浦市 / Pinewater　｜　四格 × 6 / 6 four-panel strips
+
+罗沛这学期进步最大的项目，是替最后一排的同学把橡皮扔回去。
+
+Pei’s biggest improvement this term is in throwing erasers back to the last row.
+
+### 119 · [试运行的第一个月 / Our First Month on Trial](../shelf/test-run.md)
+
+簧城市 / Reed City　｜　四格 × 6 / 6 four-panel strips
+
+蓝尔想知道，和一辆公交车约会，送花该送一捧还是四十七捧。
+
+When dating a bus, do you buy one bouquet or forty-seven? Laner would like to know.
