@@ -119,3 +119,7 @@ On the back. “Picking yours up at midnight, Mr. Huo. Please wash it first.”
 试验台 B-7 接住了第一列载客快车。更换蜂窝缓冲段需要三周。第二次撞击无保护。甲一暂借一只展览用的左靴装在右边，只能向后滑行。
 
 B-7 caught its first passenger train. Three weeks to replace the honeycomb. No protection for a second hit. Display left boot fitted to suit one in place of the right. Reverse only.
+
+---
+
+[下一回 / Continue · 铁雨 Ⅳ · 两只左脚 / Iron Rain IV · Two Left Feet](../shelf/both-left-feet.md)

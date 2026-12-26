@@ -41,7 +41,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **错误博士 · 最后一个普通人 / Dr. Error · The Last Ordinary Human**　[291](../tidehaven/ordinary-one.md) → [292](../tidehaven/ordinary-two.md) → [293](../tidehaven/ordinary-three.md) → [294](../tidehaven/ordinary-four.md) → [295](../tidehaven/ordinary-five.md) → [296](../tidehaven/ordinary-six.md) → [297](../tidehaven/ordinary-seven.md) → [298](../tidehaven/ordinary-eight.md) → [299](../tidehaven/ordinary-nine.md) → [300](../tidehaven/ordinary-ten.md)
 - **飞行学校 / The Flight School**　[311](../shelf/southbound-bus.md) → [312](../shelf/weigh-in-at-dusk.md) → [313](../shelf/the-test-pilot.md) → [314](../shelf/wash-the-window.md) → [315](../shelf/haircut-on-the-cliff.md) → [316](../shelf/kito-in-a-cloud.md) → [317](../shelf/stunt-double-school.md) → [318](../shelf/stand-on-the-ceiling.md) → [319](../shelf/the-north-wall.md) → [320](../shelf/thursday-service.md)
 - **雪线以下 / Below the Snow Line**　[331](../shelf/seven-in-the-snow.md) → [332](../shelf/claw-outside.md) → [333](../shelf/jam-in-the-glove.md) → [334](../shelf/salt-by-the-bed.md) → [335](../shelf/seventeen-nights.md) → [336](../shelf/hans-eight.md) → [337](../shelf/let-me-wear-you.md) → [338](../shelf/seventeen-straps.md) → [339](../shelf/turn-the-bear-around.md) → [340](../shelf/below-the-snow.md)
-- **铁雨 / Iron Rain**　[341](../shelf/the-twelfth-rail.md) → [342](../shelf/tear-it-up.md) → [343](../shelf/four-seconds-of-braking.md)
+- **铁雨 / Iron Rain**　[341](../shelf/the-twelfth-rail.md) → [342](../shelf/tear-it-up.md) → [343](../shelf/four-seconds-of-braking.md) → [344](../shelf/both-left-feet.md) → [345](../shelf/platform-twelve.md) → [346](../shelf/one-building-to-go.md)
 
 <a id="vol-01"></a>
 
@@ -2926,3 +2926,27 @@ Fran starts every morning by breaking something her company made. Today she give
 城里最快的装甲躺在地上，右脚被锤扁。整间工厂里只剩下一件东西能跑过列车。
 
 The city’s fastest suit lies on the floor with one crushed foot. Only one thing in the shop can outrun a train.
+
+### 344 · [铁雨 Ⅳ · 两只左脚 / Iron Rain IV · Two Left Feet](../shelf/both-left-feet.md)
+
+铁栈市 / Ironreach　｜　倒行追车 · 空轨甲 / Reverse chase, rail armor
+
+霍朔追着小偷倒滑了半座城。一个捡废铁的女孩坐在他肚子上给他报路。
+
+Sol chases a thief backward across half the city. A scrap dealer sits on his belly giving directions.
+
+### 345 · [铁雨 Ⅴ · 空车进站 / Iron Rain V · The Empty Train Arrives](../shelf/platform-twelve.md)
+
+铁栈市 / Ironreach　｜　高空劫案 · 失踪列车 / Heist above the city, missing train
+
+十二号车厢从云端开下来，停靠在全市最难接近的保险库门口。里面的人买了十二张儿童票。
+
+Car twelve comes down through the clouds and stops at the most inaccessible vault in town. Its occupants bought twelve children’s tickets.
+
+### 346 · [铁雨 Ⅵ · 请给我打包一栋楼 / Iron Rain VI · One Building to Go](../shelf/one-building-to-go.md)
+
+铁栈市 / Ironreach　｜　城市追逐 · 金库 / Urban chase, gold vault
+
+脱轨者不要黄金，只要打包黄金的那栋楼。霍朔在这栋楼里发现了自己从未做出来的第十三号装甲。
+
+Derailer wants the wrapping, not the gold. Inside the moving building Sol finds the thirteenth suit he never built.
