@@ -15,6 +15,7 @@ Earth Year 217. One country, many local ways of life. Start anywhere. These are 
 - **退潮期 / Low Water**　[045](../shelf/molting.md) → [046](../shelf/tare.md)
 - **末班小队 / The Late Shift**　[047](../shelf/rush.md) → [048](../shelf/last-seat.md) → [049](../shelf/slow-lift.md) → [050](../shelf/round-trip.md)
 - **一人侦探社 / One-Person Detective Agency**　[054](../shelf/twoperson.md) → [055](../shelf/sworn.md)
+- **代理家乡 / Acting Homeland**　[059](../shelf/envoy.md) → [060](../shelf/port.md)
 
 <a id="vol-01"></a>
 
@@ -503,3 +504,19 @@ A tourist taps on the glass. A tourist on the other side films it.
 一位伪装成人类的女拳手参加专收外星人的比赛，报名时却因「长得太假」被拒绝。
 
 An alien passing as human tries to enter an aliens-only bout. The promoter calls her disguise unconvincing.
+
+### 059 · [代理家乡 Ⅰ · 请你代表地球投降 / Acting Homeland I · Surrender on Behalf of Earth](../shelf/envoy.md)
+
+槛海市 / Sillwater　｜　星际政治 · 内阁悬疑 / First contact, cabinet intrigue
+
+地球第一次收到外星通牒。坐在谈判桌这一边的官员发现，落款用的是她十八岁时的笔迹。
+
+Earth’s first offworld ultimatum bears the negotiator’s own eighteen-year-old handwriting.
+
+### 060 · [代理家乡 Ⅱ · 在一颗星球下雨以前 / Acting Homeland II · Until It Rains](../shelf/port.md)
+
+槛海市 / Sillwater　｜　星际工程 · 成年爱情 / Interstellar engineering, late romance
+
+她能签字交出去的只有一座公共码头。她打算把这座码头修到四十三年前。
+
+She can sign away one public quay. She intends to build it forty-three years into the past.
