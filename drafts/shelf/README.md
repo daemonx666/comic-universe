@@ -25,7 +25,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **牙签与大磕巴 / Toothpick and Chatter**　[129](../shelf/loose-tooth.md) → [130](../shelf/full-set.md)
 - **拖星人 / Starhauler**　[131](../shelf/parking-ticket.md) → [132](../shelf/bead-seat.md) → [133](../shelf/mile-minus-one.md) → [134](../shelf/call-the-yard.md) → [135](../shelf/deep-water.md)
 - **眼底枪手 / The Gun Behind Your Eye**　[139](../shelf/first-look.md) → [140](../shelf/photo-finish.md)
-- **两面营业 / Double Shift**　[161](../shelf/always-open.md) → [162](../shelf/folding-door.md) → [163](../shelf/freezer-b.md) → [164](../shelf/spare-finger.md) → [165](../shelf/lost-seven.md) → [166](../shelf/employee-of-night.md)
+- **两面营业 / Double Shift**　[161](../shelf/always-open.md) → [162](../shelf/folding-door.md) → [163](../shelf/freezer-b.md) → [164](../shelf/spare-finger.md) → [165](../shelf/lost-seven.md) → [166](../shelf/employee-of-night.md) → [167](../shelf/four-bottles.md) → [168](../shelf/exit-sign.md) → [169](../shelf/last-audience.md)
 
 <a id="vol-01"></a>
 
@@ -1422,3 +1422,27 @@ The fan from the funeral starts turning again. The old man behind the counter wa
 有两个人出席了长昼便利的新闻发布会。两人都叫郝惟，两边都说自己是盗版。
 
 Two men appear at Longday’s press conference. Both named Will Howe. Each insists he’s the knockoff.
+
+### 167 · [两面营业 07 · 四只奶瓶 / Double Shift 07 · Four Bottles](../shelf/four-bottles.md)
+
+双眠市 / Twinwake　｜　地底家庭 · 母亲视角 / A mother below ground
+
+小桐的头两个孩子出生只差四分钟。第三个和第四个出生在十七年前的街上，可能只比他们小一首歌。
+
+Tully’s first two babies were born four minutes apart. The third and fourth were born on a street from seventeen years ago. They may be younger by one song.
+
+### 168 · [两面营业 08 · 出口在你背上 / Double Shift 08 · The Exit’s on Your Back](../shelf/exit-sign.md)
+
+双眠市 / Twinwake　｜　街头追逐 · 场景脚本 / Street chase, scene script
+
+两名老板把整条街的出口画在一个正在逃跑的女人背上。只要她停下来，就有人替她把门锁死。
+
+The two bosses put the exit to a whole street on a running woman’s back. If she stops, somebody can lock it.
+
+### 169 · [两面营业 09 · 灯灭以前，谁在看戏 / Double Shift 09 · The Last Spectator](../shelf/last-audience.md)
+
+双眠市 / Twinwake　｜　密室 · 夜班终场 / Locked room, closing night
+
+一间黑屋子里有三个郝惟、两个荀露和一条从来没见过自己尾巴的狗。灯要灭了。
+
+Three Will Howes, two Lous and a dog that’s never seen its own tail are locked in the dark. Time to cut the lights.

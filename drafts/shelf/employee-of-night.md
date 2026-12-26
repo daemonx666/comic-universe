@@ -199,3 +199,7 @@ The coin wobbles and falls. On the little slip behind it, a letter of resignatio
 「本人郝惟，申请辞去本剧最后一个角色。来人。麻烦你把灯关了。我累了。」
 
 “I, Will Howe, resign the final role in this play. Whoever’s reading this. Please turn off the lights. I’m tired.”
+
+---
+
+[下一间 / Next stop · 两面营业 07 · 四只奶瓶 / Double Shift 07 · Four Bottles](../shelf/four-bottles.md)
