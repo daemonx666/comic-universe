@@ -119,3 +119,7 @@ Her first unveiled self-portrait hangs at her stall. Both languages on the back 
 36 岁，高挑，黑色长辫，猩红披肩，腰挂一串黄铜钥匙。市场租务主管。收走摊主钥匙后，急着让接手的人先交租。
 
 Tall 36-year-old with long black braid, scarlet shawl and ring of brass keys on belt. The leasing chief takes the keys and demands rent from incoming tenants before the dispute is settled.
+
+---
+
+[24 页逐格脚本 / 24-page panel script · 借来的脸 / A Borrowed Face](../shuangqiao/borrowed-face.md)

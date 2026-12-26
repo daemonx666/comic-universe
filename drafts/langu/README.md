@@ -111,3 +111,7 @@ Broad-shouldered 51-year-old man, glossy slick black hair, tailored navy overcoa
 32 岁，瘦长脸，灰色工程夹克，橙色安全帽，手里攥着拆下的电梯面板。封路工头，靠拆掉谷底按钮赶工，听证时面板成了实物证据。
 
 Lanky 32-year-old man, long face, gray engineering jacket, orange hard hat, gripping a detached panel of round elevator buttons. The foreman removes the bottom button to meet his deadline. The panel becomes evidence at the hearing.
+
+---
+
+[24 页逐格脚本 / 24-page panel script · 没有底层的电梯 / The Lift With No Ground Floor](../langu/ground-floor.md)

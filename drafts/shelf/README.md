@@ -1213,3 +1213,19 @@ Two guns, three pairs of eyes and six cicadas. Who Mo can save depends on which 
 陈一舟问谁愿意进无声大厅。一个人摇了头。这是他拿走备用钥匙以后的十分钟。
 
 Evan asks for volunteers to enter the Silent Hall. One man shakes his head. These are the ten minutes after he takes the spare key.
+
+### 142 · [没有底层的电梯 / The Lift With No Ground Floor](../langu/ground-floor.md)
+
+岚谷市 / Langu　｜　24 页漫画脚本 / 24-page comic script
+
+一座峡谷有三十多层。一份早餐从谷底送到了山顶，回来时连谷底都没有了。
+
+A canyon thirty stories deep. By the time a breakfast makes the trip up and back, the valley floor is gone.
+
+### 143 · [借来的脸 / A Borrowed Face](../shuangqiao/borrowed-face.md)
+
+双桥市 / Shuangqiao　｜　24 页漫画脚本 / 24-page comic script
+
+十二个摊主在镜头前签字退租。只有画肖像的人发现，十二张脸用的是同一双手。
+
+Twelve vendors give up their leases on camera. Only a portrait artist notices the same hands beneath all twelve faces.
