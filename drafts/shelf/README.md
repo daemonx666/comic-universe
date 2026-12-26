@@ -1337,3 +1337,19 @@ A fire inspector rescues the whole council chamber from a handbag. A month later
 桥上有十九个人。英雄救了十九个。负责替他挑记者的女人又数了一遍，说他漏了一个。
 
 Nineteen people on the bridge. The hero saved nineteen. The woman choosing his first interviewer counts again and says he missed one.
+
+### 157 · [窑骑士 Ⅱ · 第四条腿先到家 / Kiln Knight II · The Fourth Leg Gets Home First](../shelf/kiln-two.md)
+
+素川市 / Glazeford　｜　科技动作 · 复制英雄 / Tech action, a duplicate hero
+
+新铠甲的保修卡上有一行小字。破损包换，连人一起。
+
+The new suit comes with a warranty. Full replacement in case of damage, wearer included.
+
+### 158 · [请以字幕为准 / In Case of Discrepancy, Trust the Subtitles](../shelf/caption-track.md)
+
+玻山市 / Glassfell　｜　秘密研究 · 文字寄生 / Secret research, a textual parasite
+
+他们在没有语言的生物身上发现了人类的字幕。影片播到第七分钟，字幕开始纠正研究员的台词。
+
+They found human subtitles under an animal without language. Seven minutes into the film, the captions start correcting the scientists.

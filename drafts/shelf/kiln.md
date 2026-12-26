@@ -165,3 +165,7 @@ One hound after another trots through rain, carrying tanks of blue carp from dif
 Alta cancels her commission and receives an order for a new kiln. A paw has already signed for it. Water still seeps from the fourth toe.
 
 **系列底线 / Design rule**　每期允许新烧一套甲，每套只撑一次大战。下一期成本必须从本期的工作里赚，外观会留下雇主的痕迹。 / One newly fired suit per major fight. Each one must be paid for by the previous job and carry visible traces of that employer.
+
+---
+
+[第二回 / Part two · 窑骑士 Ⅱ · 第四条腿先到家 / Kiln Knight II · The Fourth Leg Gets Home First](../shelf/kiln-two.md)
