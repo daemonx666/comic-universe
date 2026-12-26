@@ -111,3 +111,7 @@ Below the podium the two women swap parts. The fox learns to dance.
 ---
 
 [地球历 242 年 · 假设未来 / Possible future · 242 · 裁判的第三只脚 / The Judge’s Third Foot](../shelf/inspection-day.md)
+
+---
+
+[地方传说 / Local legend · 元年异闻 · 不会过河的鱼 / Year One · A Fish That Couldn’t Cross the River](../hoshikawa/year-one.md)

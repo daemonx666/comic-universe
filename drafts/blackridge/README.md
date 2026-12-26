@@ -127,3 +127,7 @@ Balding 55-year-old man with thick brows, coal-black overcoat, gold watch chain,
 ---
 
 [地球历 242 年 · 假设未来 / Possible future · 242 · 水底没有第十三班 / No Thirteenth Shift Underwater](../shelf/open-lane.md)
+
+---
+
+[地方传说 / Local legend · 元年异闻 · 黑岩第一顿热饭 / Year One · The First Hot Supper](../blackridge/year-one.md)

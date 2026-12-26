@@ -119,3 +119,7 @@ In the wedding photo taken aboard the boat, a vast tail rises behind the guests.
 ---
 
 [地球历 242 年 · 假设未来 / Possible future · 242 · 银婚那天请勿潜水 / No Diving on Our Silver Anniversary](../shelf/silver-anniversary.md)
+
+---
+
+[地方传说 / Local legend · 元年异闻 · 岛今天几岁 / Year One · How Old Is the Island Today?](../san-vela/year-one.md)

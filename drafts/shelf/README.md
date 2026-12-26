@@ -3208,3 +3208,27 @@ The first billboard in Neonfall was the size of a raindrop. Someone sold boats i
 没有太阳的第三个月，北边三个聚落同时亮起一盏绿灯。邮车误打误撞，开进了第四个。
 
 Third month without sun. Three settlements show the same green light. The mail cart blunders into a fourth.
+
+### 377 · [元年异闻 · 岛今天几岁 / Year One · How Old Is the Island Today?](../san-vela/year-one.md)
+
+圣维拉市 / San Vela　｜　热带群岛 · 海兽传说 / Tropical archipelago, sea beast
+
+圣维拉的接生婆被请去海边接生。家属递给她一张海图，圈出了一整座岛。
+
+A midwife is called to the shore. The family hands her a chart with an entire island ringed in red.
+
+### 378 · [元年异闻 · 黑岩第一顿热饭 / Year One · The First Hot Supper](../blackridge/year-one.md)
+
+黑岩市 / Blackridge　｜　矿镇传说 · 无异能 / Mining legend, ordinary people
+
+山上的人开始轮班以后，饭馆老板学会了看石头点菜。最难伺候的一位，坐在离店门半里厚的山里。
+
+When the mine went to shifts the cook took orders from the stone. His hardest customer sat behind half a mile of mountain.
+
+### 379 · [元年异闻 · 不会过河的鱼 / Year One · A Fish That Couldn’t Cross the River](../hoshikawa/year-one.md)
+
+星川市 / Hoshikawa　｜　工坊寓言 · 机械兽 / Workshop fable, clockwork animal
+
+星川最早的一条机械鱼，毕生最大的梦想是学会爬树。
+
+The oldest mechanical fish anyone in Hoshikawa remembers wanted above all else to climb a tree.
