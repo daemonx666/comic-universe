@@ -21,6 +21,7 @@ The main era begins in Earth Year 217. Prequels carry individual dates. One coun
 - **白线研究所 / White Line Institute**　[101](../shelf/ceiling.md) → [102](../shelf/voice-test.md) → [103](../shelf/rabbit.md) → [104](../shelf/vacancy.md) → [105](../shelf/canteen.md) → [106](../shelf/shoebox.md) → [107](../shelf/hillside.md) → [108](../shelf/fourth-person.md) → [109](../shelf/first-person.md) → [110](../shelf/lunch-break.md)
 - **英雄下班后 · 六十则四格 / Off-Duty Heroes · Sixty strips**　[111](../shelf/warranty.md) → [112](../shelf/onboarding.md) → [113](../shelf/night-school.md) → [114](../shelf/leftovers.md) → [115](../shelf/shoreleave.md) → [116](../shelf/ceiling-fan.md) → [117](../shelf/family-size.md) → [118](../shelf/borrow-a-pencil.md) → [119](../shelf/test-run.md) → [120](../shelf/another-bowl.md)
 - **后坐力 / Recoil**　[121](../shelf/kickback-one.md) → [122](../shelf/kickback-two.md) → [123](../shelf/kickback-three.md) → [124](../shelf/kickback-four.md)
+- **六月大盗 / The June Job**　[127](../shelf/thief-in-june.md) → [128](../shelf/thief-in-winter.md)
 
 <a id="vol-01"></a>
 
@@ -1081,3 +1082,19 @@ A weather presenter takes lessons in fitting the sky into a shoebox. Her photogr
 港防指挥送走十二条空船救了一座城。有人控告他谋杀了十二位船长。
 
 The harbor commander sacrificed twelve empty boats to save a city. Now he stands accused of killing twelve captains.
+
+### 127 · [六月大盗 上 · 开往冬天的车 / The June Job I · Train to Winter](../shelf/thief-in-june.md)
+
+白杉市 / Silverpine　｜　蜥蜴人 · 押送惊险 / Reptilian caper on rails
+
+押送员知道囚犯会在午夜换一张脸。他担心的是自己会先认出她。
+
+The officer knows his prisoner will change faces at midnight. He’s worried he might recognize her too soon.
+
+### 128 · [六月大盗 下 · 请摘下王冠 / The June Job II · Crowns Off](../shelf/thief-in-winter.md)
+
+白杉市 / Silverpine　｜　冬夜追捕 · 终局 / Winter pursuit, endgame
+
+车上有三十六个孩子和三十六只纸杯。到下一站的时候，退任州长的勋章就要多长出一圈。
+
+Thirty-six children and thirty-six paper cups. By the next stop the retired governor’s medal will have another growth ring.
