@@ -6,7 +6,7 @@
 
 Earth Year 217. One country, many local ways of life. Start anywhere. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07)
 
 ## 连载顺序 / Reading order
 
@@ -520,3 +520,31 @@ Earth’s first offworld ultimatum bears the negotiator’s own eighteen-year-ol
 她能签字交出去的只有一座公共码头。她打算把这座码头修到四十三年前。
 
 She can sign away one public quay. She intends to build it forty-three years into the past.
+
+<a id="vol-07"></a>
+
+## 07　一日英雄 / Heroes for a Day
+
+### 061 · [最后一个上岸的人 / Last One Out of the Water](../shelf/whistle.md)
+
+松浦市 / Pinewater　｜　普通人 · 海湾救援 / Human rescue drama
+
+一张照片让全国以为她在袖手旁观。把镜头再往左移一点，才看见她守住的那只手。
+
+The photograph shows her standing idle. Pan a little left to see the hand she won’t let go.
+
+### 062 · [恐龙尾巴的最后一班车 / The Last Bus for a Dinosaur Tail](../shelf/tail.md)
+
+雨埠市 / Rainport　｜　修车工 · 无对白喜剧 / Mechanics, pantomime
+
+爷爷想带一条铁恐龙去看海。折叠座椅只同意让尾巴先上车。
+
+Grandad wants his iron dinosaur to see the sea. The folding seat will take the tail first.
+
+### 063 · [我想领一个坏天气 / I’d Like to Adopt Some Bad Weather](../shelf/rough.md)
+
+贝巷市 / Bellwick　｜　露宿者 · 城市奇幻 / Street-level fantasy
+
+救助站只让他在猫和风暴之间选一个留下。季冬说，这事得先问问猫。
+
+The shelter will take his cat or his storm. Don says they need to ask the cat first.
