@@ -1,5 +1,7 @@
 # 01 · 临潮市 / Tidehaven
 
+[临潮市三案与阅读顺序 / Three cases in reading order](CASES.md)
+
 [前传 / Prequel · 陀螺转了十六年 / Sixteen Years of Spin](top.md) · [加映 / Encore · 洗衣机比我先交了房租 / The Washer Paid Rent Before I Did](washer.md)
 
 [56 页分镜草稿 A / 56-page treatment A](city-of-silence.md)

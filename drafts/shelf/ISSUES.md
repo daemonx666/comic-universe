@@ -33,6 +33,8 @@ The 242 column looks twenty-five years ahead. Each city’s future is an indepen
 
 ### 临潮市 / Tidehaven
 
+[临潮三案与第三案逐回页码 / Three cases and page index for case three](../tidehaven/CASES.md)
+
 先读《寂静之城》，再回头看林桥为什么在第 40 页摇头。《我就在门外》的第 20 页与首篇的第 49–50 页是同一个回答。
 
 Read City of Silence first, then come back to Kit shaking his head on page 40. Page 20 of Right Outside meets the same reply on pages 49–50 of the main story.
