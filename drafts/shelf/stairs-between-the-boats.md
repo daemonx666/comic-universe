@@ -159,3 +159,7 @@ Mum in the kitchen asking the girl about another egg. She declined.
 「从船底下带着她们游了那么远，我一直拿左手划。我想睡一会儿。船怎么还不来？」
 
 “Swam such a long way with those girls. Left arm all the way. Need a bit of sleep. What’s keeping the boat?”
+
+---
+
+[下一回 / Continue · 没有通缉照的人 Ⅳ · 水上学校 / No Picture on the Poster IV · A School Afloat](../shelf/floating-school.md)

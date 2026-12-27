@@ -59,7 +59,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **山中有火 / Fire Under the Mountain**　[471](../blackridge/ember-01.md) → [472](../blackridge/ember-02.md) → [473](../blackridge/ember-03.md) → [474](../blackridge/ember-04.md) → [475](../blackridge/ember-05.md) → [476](../blackridge/ember-06.md) → [477](../blackridge/ember-07.md) → [478](../blackridge/ember-08.md) → [479](../blackridge/ember-09.md) → [480](../blackridge/ember-10.md)
 - **逆流赛季 / Racing Upstream**　[481](../hoshikawa/upstream-01.md) → [482](../hoshikawa/upstream-02.md) → [483](../hoshikawa/upstream-03.md) → [484](../hoshikawa/upstream-04.md) → [485](../hoshikawa/upstream-05.md) → [486](../hoshikawa/upstream-06.md) → [487](../hoshikawa/upstream-07.md) → [488](../hoshikawa/upstream-08.md) → [489](../hoshikawa/upstream-09.md) → [490](../hoshikawa/upstream-10.md)
 - **日落之前 / Before Sundown**　[491](../azran/sundown-01.md) → [492](../azran/sundown-02.md) → [493](../azran/sundown-03.md) → [494](../azran/sundown-04.md) → [495](../azran/sundown-05.md) → [496](../azran/sundown-06.md) → [497](../azran/sundown-07.md) → [498](../azran/sundown-08.md) → [499](../azran/sundown-09.md) → [500](../azran/sundown-10.md)
-- **没有通缉照的人 / No Picture on the Poster**　[521](../shelf/thirteenth-key.md) → [522](../shelf/family-portrait-in-wax.md) → [523](../shelf/stairs-between-the-boats.md)
+- **没有通缉照的人 / No Picture on the Poster**　[521](../shelf/thirteenth-key.md) → [522](../shelf/family-portrait-in-wax.md) → [523](../shelf/stairs-between-the-boats.md) → [524](../shelf/floating-school.md) → [525](../shelf/the-boatman-smiles.md) → [526](../shelf/the-one-who-waits.md)
 
 <a id="vol-01"></a>
 
@@ -4456,3 +4456,27 @@ Mum says there’s one sure way to tell thirteen daughters apart. First cover up
 被绑走的老摄影师说，那个女人把他推到了海里。年轻的杜芙说，她刚从海里出来的时候，老摄影师正躺在两条船之间的楼梯上。
 
 The photographer says a woman pushed him into the harbour. Young Dove says when she climbed out he was lying on the stairs between two boats.
+
+### 524 · [没有通缉照的人 Ⅳ · 水上学校 / No Picture on the Poster IV · A School Afloat](../shelf/floating-school.md)
+
+照港市 / Flashwater　｜　港口悬案 · 追船 / Harbour mystery, pursuit
+
+杜芙不是今晚才出生。那个替她发入学通知的男人，不让她把日历翻到第二天。
+
+Dove wasn’t born this evening. The man who admitted her to school wouldn’t let her turn the calendar page.
+
+### 525 · [没有通缉照的人 Ⅴ · 两份口供都说得通 / No Picture on the Poster V · Both Stories Fit](../shelf/the-boatman-smiles.md)
+
+照港市 / Flashwater　｜　港口悬案 · 湖面追踪 / Harbour mystery, a search on the lake
+
+九年前学校招收救生艇驾驶员，有道考题是水里五个人，艇上还能再坐三个，怎么办。我的一个妹妹到现在还在答这道题。
+
+The lifeboat exam used to ask what you do if five people need a ride and the boat has room for three. My sister is still working on it.
+
+### 526 · [没有通缉照的人 Ⅵ · 谁在等到一 / No Picture on the Poster VI · The One Who Waits for One](../shelf/the-one-who-waits.md)
+
+照港市 / Flashwater　｜　港口悬案 · 还原现场 / Harbour mystery, reconstruction
+
+我也有三枚蓝耳钉。要是耳钉能拿来认亲，我们家的全家福只需要画一只耳朵。
+
+I have three blue studs too. If studs were enough for identification you could fit the whole family into a drawing of one ear.
