@@ -58,7 +58,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **漂流旅店 / Hotel Adrift**　[461](../san-vela/adrift-01.md) → [462](../san-vela/adrift-02.md) → [463](../san-vela/adrift-03.md) → [464](../san-vela/adrift-04.md) → [465](../san-vela/adrift-05.md) → [466](../san-vela/adrift-06.md) → [467](../san-vela/adrift-07.md) → [468](../san-vela/adrift-08.md) → [469](../san-vela/adrift-09.md) → [470](../san-vela/adrift-10.md)
 - **山中有火 / Fire Under the Mountain**　[471](../blackridge/ember-01.md) → [472](../blackridge/ember-02.md) → [473](../blackridge/ember-03.md) → [474](../blackridge/ember-04.md) → [475](../blackridge/ember-05.md) → [476](../blackridge/ember-06.md) → [477](../blackridge/ember-07.md) → [478](../blackridge/ember-08.md) → [479](../blackridge/ember-09.md) → [480](../blackridge/ember-10.md)
 - **逆流赛季 / Racing Upstream**　[481](../hoshikawa/upstream-01.md) → [482](../hoshikawa/upstream-02.md) → [483](../hoshikawa/upstream-03.md) → [484](../hoshikawa/upstream-04.md) → [485](../hoshikawa/upstream-05.md) → [486](../hoshikawa/upstream-06.md) → [487](../hoshikawa/upstream-07.md) → [488](../hoshikawa/upstream-08.md) → [489](../hoshikawa/upstream-09.md) → [490](../hoshikawa/upstream-10.md)
-- **日落之前 / Before Sundown**　[491](../azran/sundown-01.md) → [492](../azran/sundown-02.md) → [493](../azran/sundown-03.md) → [494](../azran/sundown-04.md) → [495](../azran/sundown-05.md) → [496](../azran/sundown-06.md)
+- **日落之前 / Before Sundown**　[491](../azran/sundown-01.md) → [492](../azran/sundown-02.md) → [493](../azran/sundown-03.md) → [494](../azran/sundown-04.md) → [495](../azran/sundown-05.md) → [496](../azran/sundown-06.md) → [497](../azran/sundown-07.md) → [498](../azran/sundown-08.md) → [499](../azran/sundown-09.md)
 
 <a id="vol-01"></a>
 
@@ -4227,3 +4227,27 @@ To get someone back from a hound you need to know which hand fed it. Maryam give
 盐渠的桥从正中间断成两截。通往对岸的窄路却还在，只能容一个人和两头骆驼。
 
 The salt bridge is broken clean in two. A ledge still goes round to the other bank. Just room for a guide and two camels.
+
+### 497 · [日落之前 07 · 请借我一条裙子 / Before Sundown 07 · A Skirt on Loan](../azran/sundown-07.md)
+
+阿兹兰市 / Azran　｜　阿兹兰第二案 · 沙漠劫持 / Azran II, a desert ransom · P25–28 · 20 格 / 20 panels
+
+织影人向母亲借过两次裙子。头一次她十一岁，母亲差点丢了饭碗。第二次，母亲让她把那把大剪子也拿来。
+
+Layla has borrowed her mother’s skirt twice. At eleven she nearly cost Maryam her job. This time Maryam asks her to bring the big scissors too.
+
+### 498 · [日落之前 08 · 往前半步 / Before Sundown 08 · Half a Step Forward](../azran/sundown-08.md)
+
+阿兹兰市 / Azran　｜　阿兹兰第二案 · 沙漠劫持 / Azran II, a desert ransom · P29–32 · 20 格 / 20 panels
+
+正午王脚下的路只剩一只半鞋那么宽。一位当了四十多年领舞的女人，偏要他往前走。
+
+A shoe and a half between the Noon King and open air. A woman with forty years of leading dances asks him to step forward.
+
+### 499 · [日落之前 09 · 少了一个 / Before Sundown 09 · One Short](../azran/sundown-09.md)
+
+阿兹兰市 / Azran　｜　阿兹兰第二案 · 沙漠劫持 / Azran II, a desert ransom · P33–36 · 20 格 / 20 panels
+
+莉玛习惯从队尾数人。最后那个位置一空，她手里的金子就落了地。
+
+Rima has always counted from the rear. When there’s nobody in the last place the first thing she lets slip is the gold.

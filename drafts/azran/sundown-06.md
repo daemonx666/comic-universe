@@ -109,3 +109,7 @@ On page 23 frame camel, mounting block, brink and six hostages together. Foot to
 | 3 | 骆驼蹄下压着一块长着黑耳朵的布。第七只狗被踩住了。它没跟着领队动，其余六个也就停着。 | Black ears pinned under a camel hoof. Seventh dog trapped. It didn’t follow its mistress. The other six stayed still. |
 | 4 | 玛也姆把手压在裙子上，轻轻碰了碰女儿的肩。「小狗要跟的是大狗。大狗才肯跟人走。」 | Maryam presses a hand to her skirt. A touch on her daughter’s shoulder. “Little dogs follow the big one. Only the big one follows a person.” |
 | 5 | 莱拉隔着风展开新娘送的丝绦，剪刀尖朝着自己的膝盖。「娘，这回得借您一整条裙子。」 | Layla unfurls the bridal ties in the wind. Scissors toward her own knees. “Mama, I’m going to need your whole skirt.” |
+
+---
+
+[下一回 / Continue · 日落之前 07 · 请借我一条裙子 / Before Sundown 07 · A Skirt on Loan](../azran/sundown-07.md)
