@@ -57,7 +57,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **冬日来电 / Winter Call**　[451](../northwick/winter-01.md) → [452](../northwick/winter-02.md) → [453](../northwick/winter-03.md) → [454](../northwick/winter-04.md) → [455](../northwick/winter-05.md) → [456](../northwick/winter-06.md) → [457](../northwick/winter-07.md) → [458](../northwick/winter-08.md) → [459](../northwick/winter-09.md) → [460](../northwick/winter-10.md)
 - **漂流旅店 / Hotel Adrift**　[461](../san-vela/adrift-01.md) → [462](../san-vela/adrift-02.md) → [463](../san-vela/adrift-03.md) → [464](../san-vela/adrift-04.md) → [465](../san-vela/adrift-05.md) → [466](../san-vela/adrift-06.md) → [467](../san-vela/adrift-07.md) → [468](../san-vela/adrift-08.md) → [469](../san-vela/adrift-09.md) → [470](../san-vela/adrift-10.md)
 - **山中有火 / Fire Under the Mountain**　[471](../blackridge/ember-01.md) → [472](../blackridge/ember-02.md) → [473](../blackridge/ember-03.md) → [474](../blackridge/ember-04.md) → [475](../blackridge/ember-05.md) → [476](../blackridge/ember-06.md) → [477](../blackridge/ember-07.md) → [478](../blackridge/ember-08.md) → [479](../blackridge/ember-09.md) → [480](../blackridge/ember-10.md)
-- **逆流赛季 / Racing Upstream**　[481](../hoshikawa/upstream-01.md) → [482](../hoshikawa/upstream-02.md) → [483](../hoshikawa/upstream-03.md)
+- **逆流赛季 / Racing Upstream**　[481](../hoshikawa/upstream-01.md) → [482](../hoshikawa/upstream-02.md) → [483](../hoshikawa/upstream-03.md) → [484](../hoshikawa/upstream-04.md) → [485](../hoshikawa/upstream-05.md) → [486](../hoshikawa/upstream-06.md)
 
 <a id="vol-01"></a>
 
@@ -4118,3 +4118,27 @@ Ten oily paw prints at the end of a drawing. Paper Carp takes them for a fine lo
 豆雀过河比赤狐早了一大截。到了对岸才发现，自己还在原来的窗台上。
 
 Pip beats Russet across by quite a distance. On the other bank the sparrow finds the same windowsill it left.
+
+### 484 · [逆流赛季 04 · 鸟嘴合上时 / Racing Upstream 04 · When the Beak Shuts](../hoshikawa/upstream-04.md)
+
+星川市 / Hoshikawa　｜　星川第二季 · 机械童话 / Hoshikawa II, clockwork fable · P11–14 · 19 格 / 19 panels
+
+纸鲤连着图纸被吞了进去。赤狐打了一个看起来很像逃跑的滚，跑到了更大的鸟嘴里。
+
+Carp and plans go down together. Russet makes a very convincing show of running away and rolls straight into a bigger beak.
+
+### 485 · [逆流赛季 05 · 她的第五条腿 / Racing Upstream 05 · The Fifth Leg](../hoshikawa/upstream-05.md)
+
+星川市 / Hoshikawa　｜　星川第二季 · 机械童话 / Hoshikawa II, clockwork fable · P15–18 · 18 格 / 18 panels
+
+十年图纸中最没用的一条腿，正好能让一只四条腿都悬在半空的狐狸脱身。
+
+The least useful leg in ten years of drawings is exactly what a fox needs when the other four can’t touch the floor.
+
+### 486 · [逆流赛季 06 · 一百个裁缝 / Racing Upstream 06 · A Hundred Tailors](../hoshikawa/upstream-06.md)
+
+星川市 / Hoshikawa　｜　星川第二季 · 机械童话 / Hoshikawa II, clockwork fable · P19–22 · 15 格 / 15 panels
+
+豆雀一头钻进一百张嘴。出来的时候，带回了一件刚熨好的小外套。
+
+Pip goes headfirst into a hundred mouths. Comes back out in a freshly pressed jacket.

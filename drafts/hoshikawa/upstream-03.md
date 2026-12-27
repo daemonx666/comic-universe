@@ -86,3 +86,7 @@ Pages 7–30 have no lettering. Omit balloons, labels, sound effects, numerals, 
 | 格 | 画面、动作与对白 | Panel, action and dialogue |
 | --- | --- | --- |
 | 1 | 整页。左下角是一把只比纸鲤短一点的小剪子。右上方一把覆盖整条河的大剪子，落下时把所有灯都分成两群。两片银白的喙正好在豆雀和图纸之间交叉。老狮子把两只眼睛用爪子捂住了。 | Full page. At lower left, scissors barely shorter than a carp. From upper right a pair as wide as the river. Lamps part in two flocks under them. Two silver mandibles crossing precisely between Pip and the plans. Old lion covers both eyes with its paws. |
+
+---
+
+[下一回 / Continue · 逆流赛季 04 · 鸟嘴合上时 / Racing Upstream 04 · When the Beak Shuts](../hoshikawa/upstream-04.md)
