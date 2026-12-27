@@ -5012,3 +5012,11 @@ A dead man on the ceiling of a top-floor flat. The woman downstairs insists he w
 地球人降落在外星的第二十九年，探险队长的女儿发现，爸爸当年没飞出去，往地下钻了八百公里。
 
 Twenty-nine years after the landing on an alien world, the expedition leader’s daughter learns that Dad went eight hundred kilometres into the ground.
+
+### 590 · [二十三点五十九 · 出租一夜 / 11.59 pm · Night for Hire](../shelf/night-for-hire.md)
+
+永晌市 / Highnoon　｜　地底奇幻 · 夜班英雄 / Underground fantasy, hero on nights
+
+一座从来没有黑过的城市，最后一个出租夜晚的人要退休了。九户人家在门口排队，请他最后一次关灯。
+
+In a city where it’s never been dark the last man renting out nights is retiring. Nine households queue for one last lights-out.
