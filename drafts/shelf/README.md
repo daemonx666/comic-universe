@@ -4819,3 +4819,27 @@ School hires a monster photographer. Everyone looks lovely in the class photo ex
 一套会替官员开会的西服，第一次在公开听证会上站起来反对穿它的人。
 
 A suit that attends meetings for officials stands up in a public hearing to oppose the man inside.
+
+### 567 · [第三侧台 · 她走丢的十六秒 / Stage Left Again · Sixteen Missing Seconds](../shelf/the-third-wing.md)
+
+雾廊市 / Mist Arcade　｜　科技系 · 舞台惊悚 / Tech, backstage horror · 4 页 20 格 / 4 pages, 20 panels
+
+威亚师接住从高空坠落的舞者。演出还有十六秒。台上那一个她，怎么还在跳？
+
+A rigger catches the falling dancer. Sixteen seconds left in the show. Why is she still dancing on stage?
+
+### 568 · [七层衣架 · 上门女婿 / Seventh Hanger · Marrying In](../shelf/six-too-many.md)
+
+栖日市 / Sunperch　｜　科技系 · 跨族婚礼 / Tech, interspecies wedding · 4 页 17 格 / 4 pages, 17 panels
+
+人类女婿想借齐岳父七层旧衣，给婚宴添一场传统舞。他没料到，旧衣之间会吵架。
+
+A human groom borrows all seven of his father-in-law’s shed coats for a traditional wedding dance. They don’t get along.
+
+### 569 · [翻面客 · 别往天上扔锚 / The Turnover · Don’t Anchor in the Sky](../shelf/turn-the-map.md)
+
+垂海市 / Overdeep　｜　科技系 · 双向冒险 / Tech, two-way adventure · 4 页 18 格 / 4 pages, 18 panels
+
+垂海市的信差从海面这一侧捡到一只偷信的手。书翻过来，海面另一侧，有位妈妈正在够女儿寄来的一封信。
+
+An Overdeep courier catches a hand stealing a letter on this side of the sea. Turn the book over. On the other side a mother is reaching for a letter from her daughter.
