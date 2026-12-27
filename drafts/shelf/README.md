@@ -56,7 +56,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **夜间重播 / Late Repeat**　[441](../neonfall/repeat-01.md) → [442](../neonfall/repeat-02.md) → [443](../neonfall/repeat-03.md) → [444](../neonfall/repeat-04.md) → [445](../neonfall/repeat-05.md) → [446](../neonfall/repeat-06.md) → [447](../neonfall/repeat-07.md) → [448](../neonfall/repeat-08.md) → [449](../neonfall/repeat-09.md) → [450](../neonfall/repeat-10.md)
 - **冬日来电 / Winter Call**　[451](../northwick/winter-01.md) → [452](../northwick/winter-02.md) → [453](../northwick/winter-03.md) → [454](../northwick/winter-04.md) → [455](../northwick/winter-05.md) → [456](../northwick/winter-06.md) → [457](../northwick/winter-07.md) → [458](../northwick/winter-08.md) → [459](../northwick/winter-09.md) → [460](../northwick/winter-10.md)
 - **漂流旅店 / Hotel Adrift**　[461](../san-vela/adrift-01.md) → [462](../san-vela/adrift-02.md) → [463](../san-vela/adrift-03.md) → [464](../san-vela/adrift-04.md) → [465](../san-vela/adrift-05.md) → [466](../san-vela/adrift-06.md) → [467](../san-vela/adrift-07.md) → [468](../san-vela/adrift-08.md) → [469](../san-vela/adrift-09.md) → [470](../san-vela/adrift-10.md)
-- **山中有火 / Fire Under the Mountain**　[471](../blackridge/ember-01.md) → [472](../blackridge/ember-02.md) → [473](../blackridge/ember-03.md)
+- **山中有火 / Fire Under the Mountain**　[471](../blackridge/ember-01.md) → [472](../blackridge/ember-02.md) → [473](../blackridge/ember-03.md) → [474](../blackridge/ember-04.md) → [475](../blackridge/ember-05.md) → [476](../blackridge/ember-06.md)
 
 <a id="vol-01"></a>
 
@@ -4033,3 +4033,27 @@ The inspector’s car outruns the mountain wind. One question she didn’t ask. 
 三年前，七个工人做过试验，一个从此失了踪。她欠下的面钱，后来每个月都有个穿体面衣服的人替她垫上。
 
 Three years ago seven workers went through a trial. One went missing. A man in a good shirt has been settling her bill at the noodle shop ever since.
+
+### 474 · [山中有火 04 · 山两头的午饭 / Fire Under the Mountain 04 · Lunch on Both Sides of the Mountain](../blackridge/ember-04.md)
+
+黑岩市 / Blackridge　｜　黑岩第二案 · 追缉西部片 / Blackridge II, a fugitive western · P13–16 · 21 格 / 21 panels
+
+一边是还烫嘴的面，一边是一只三年没装过饭的空盒子。两个做父亲的都知道，那一餐本来该由谁来吃。
+
+Hot noodles on one side. A tin that hasn’t held a lunch in three years on the other. Both fathers know who was meant to eat that meal.
+
+### 475 · [山中有火 05 · 一个出去 / Fire Under the Mountain 05 · One Comes Out](../blackridge/ember-05.md)
+
+黑岩市 / Blackridge　｜　黑岩第二案 · 追缉西部片 / Blackridge II, a fugitive western · P17–20 · 20 格 / 20 panels
+
+医务室那天只记下六个由辛火背出来的工友。她又跑了第七趟，背上却什么也没有。
+
+The infirmary recorded six workers on the day of the trial. Ember made one more trip with nobody on her back.
+
+### 476 · [山中有火 06 · 热的时候才看得见 / Fire Under the Mountain 06 · Only Visible Hot](../blackridge/ember-06.md)
+
+黑岩市 / Blackridge　｜　黑岩第二案 · 追缉西部片 / Blackridge II, a fugitive western · P21–24 · 21 格 / 21 panels
+
+七个受试者的手心下面，有个人把自己的名字也烧了进去。那只手从来没有碰过这堵墙。
+
+Beneath seven test subjects’ palms somebody fired one more name into the clay. That hand never touched the wall.

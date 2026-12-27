@@ -103,3 +103,7 @@ Star slag is a fictional radiation source. A fish-eye glint in the bubbles. The 
 | 3 | 「是她爸？」姚砾问。麦青摇头。「辛火她爸。」 | “Her father?” Leo asks. Qing shakes her head. “Ember’s father.” |
 | 4 | 小小的回忆。辛崇来付面钱，袖子一直盖到手掌，走时用那只手将一块带气泡的瓷砖轻轻敲了两敲。 | Brief memory. Silas paying. Cuff over the whole palm. On his way out two light taps on a tile with a bubble. |
 | 5 | 姚砾俯身看。柜台下面贴了一整排这样的砖。最早那块上面，气泡里埋着一只小小的火苗。 | Leo bends. A whole row of those tiles under the counter. In the oldest, a small flame inside a bubble. |
+
+---
+
+[下一回 / Continue · 山中有火 04 · 山两头的午饭 / Fire Under the Mountain 04 · Lunch on Both Sides of the Mountain](../blackridge/ember-04.md)
