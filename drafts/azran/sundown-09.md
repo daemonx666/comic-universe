@@ -103,3 +103,7 @@ Rescue doesn’t erase the ransom. Rima still pays out and takes up line. Maryam
 | 3 | 莱拉「那就别停。你带下面那六双，我带你的手。」 | Layla. “Keep going, then. You take the six pairs down there. I’ll take your hands.” |
 | 4 | 她把莉玛掌心翻转，自己钻到对面，像小时候母亲领她学舞那样把掌心贴了上去。没有人再用力。 | She turns Rima’s hands over and scoots round to meet them. Palm to palm the way her mother taught her. Nobody pushing now. |
 | 5 | 天边，太阳下面终于少了一小角。 | At the horizon a small bite out of the bottom of the sun. |
+
+---
+
+[下一回 / Continue · 日落之前 10 · 第二支舞 / Before Sundown 10 · The Second Dance](../azran/sundown-10.md)

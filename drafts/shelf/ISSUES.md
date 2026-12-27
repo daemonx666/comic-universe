@@ -279,3 +279,24 @@ No lettering on pages 7–30. Follow the wind, reflections and threads to the fo
 | 488 | [四十五年后的河灯 / A Lantern, Forty-Five Years On](../hoshikawa/upstream-08.md) | P27–30 | 17 |
 | 489 | [改大一点 / Bigger Type](../hoshikawa/upstream-09.md) | P31–33 | 15 |
 | 490 | [两行字 / Two Lines](../hoshikawa/upstream-10.md) | P34–36 | 17 |
+
+## 阿兹兰市 / Azran　·　[日落之前 / Before Sundown](../azran/sundown-01.md)
+
+40 页、201 格 / 40 pages, 201 panels
+
+母亲在第 2 页教给新娘的那一步，第 29 页要用来救人。[《日食那天，影子没有回来》](../azran/eclipse.md)沿用同一批人物，另作夜市传说阅读。
+
+The step Maryam teaches on page 2 comes back on page 29. [When the Shadows Stayed Out](../azran/eclipse.md) has the same cast in an independent market legend.
+
+| 回 / Part | 标题 / Title | 页 / Pages | 格 / Panels |
+| --- | --- | --- | --- |
+| 491 | [七双鞋 / Seven Pairs of Shoes](../azran/sundown-01.md) | P01–04 | 20 |
+| 492 | [从这里拆开 / Cut Here](../azran/sundown-02.md) | P05–08 | 20 |
+| 493 | [称得出吗 / What Does It Weigh?](../azran/sundown-03.md) | P09–12 | 20 |
+| 494 | [带路费 / A Guide’s Fee](../azran/sundown-04.md) | P13–16 | 20 |
+| 495 | [第一只先跑 / The One That Leads](../azran/sundown-05.md) | P17–20 | 20 |
+| 496 | [放下金子 / Put the Gold Down](../azran/sundown-06.md) | P21–24 | 20 |
+| 497 | [请借我一条裙子 / A Skirt on Loan](../azran/sundown-07.md) | P25–28 | 20 |
+| 498 | [往前半步 / Half a Step Forward](../azran/sundown-08.md) | P29–32 | 20 |
+| 499 | [少了一个 / One Short](../azran/sundown-09.md) | P33–36 | 20 |
+| 500 | [第二支舞 / The Second Dance](../azran/sundown-10.md) | P37–40 | 21 |
