@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40) · [寂静之城 · 逐格版 / City of Silence · Panel script](#vol-41) · [岚谷 · 云上的地址 / Langu · Address Above the Clouds](#vol-42) · [双桥 · 第三张脸 / Shuangqiao · A Third Face](#vol-43) · [格兰维尔 · 禁书修复室 / Granville · The Banned Book Bindery](#vol-44) · [霓光 · 夜间重播 / Neonfall · Late Repeat](#vol-45) · [诺斯维克 · 冬日来电 / Northwick · Winter Call](#vol-46) · [圣维拉 · 漂流旅店 / San Vela · Hotel Adrift](#vol-47) · [黑岩 · 山中有火 / Blackridge · Fire Under the Mountain](#vol-48) · [星川 · 逆流赛季 / Hoshikawa · Racing Upstream](#vol-49) · [阿兹兰 · 日落之前 / Azran · Before Sundown](#vol-50) · [第一次作恶 / First Offence](#vol-51) · [恋爱中的超人类 / Superhumans in Love](#vol-52) · [没有通缉照的人 / No Picture on the Poster](#vol-53) · [转校生来自地外 / Our Transfer Student Is from Space](#vol-54)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40) · [寂静之城 · 逐格版 / City of Silence · Panel script](#vol-41) · [岚谷 · 云上的地址 / Langu · Address Above the Clouds](#vol-42) · [双桥 · 第三张脸 / Shuangqiao · A Third Face](#vol-43) · [格兰维尔 · 禁书修复室 / Granville · The Banned Book Bindery](#vol-44) · [霓光 · 夜间重播 / Neonfall · Late Repeat](#vol-45) · [诺斯维克 · 冬日来电 / Northwick · Winter Call](#vol-46) · [圣维拉 · 漂流旅店 / San Vela · Hotel Adrift](#vol-47) · [黑岩 · 山中有火 / Blackridge · Fire Under the Mountain](#vol-48) · [星川 · 逆流赛季 / Hoshikawa · Racing Upstream](#vol-49) · [阿兹兰 · 日落之前 / Azran · Before Sundown](#vol-50) · [第一次作恶 / First Offence](#vol-51) · [恋爱中的超人类 / Superhumans in Love](#vol-52) · [没有通缉照的人 / No Picture on the Poster](#vol-53) · [转校生来自地外 / Our Transfer Student Is from Space](#vol-54) · [市民来电 / Calls from the Public](#vol-55)
 
 ## 连载顺序 / Reading order
 
@@ -61,6 +61,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **日落之前 / Before Sundown**　[491](../azran/sundown-01.md) → [492](../azran/sundown-02.md) → [493](../azran/sundown-03.md) → [494](../azran/sundown-04.md) → [495](../azran/sundown-05.md) → [496](../azran/sundown-06.md) → [497](../azran/sundown-07.md) → [498](../azran/sundown-08.md) → [499](../azran/sundown-09.md) → [500](../azran/sundown-10.md)
 - **没有通缉照的人 / No Picture on the Poster**　[521](../shelf/thirteenth-key.md) → [522](../shelf/family-portrait-in-wax.md) → [523](../shelf/stairs-between-the-boats.md) → [524](../shelf/floating-school.md) → [525](../shelf/the-boatman-smiles.md) → [526](../shelf/the-one-who-waits.md) → [527](../shelf/somebody-blinked.md) → [528](../shelf/fifth-man-in-the-water.md) → [529](../shelf/clip-ons.md) → [530](../shelf/a-second-before-one.md)
 - **转校生来自地外 / Our Transfer Student Is from Space**　[531](../shelf/desk-for-one.md) → [532](../shelf/absent-with-lid-open.md) → [533](../shelf/serve-on-my-back.md) → [534](../shelf/family-seating.md) → [535](../shelf/everything-with-a-leg.md) → [536](../shelf/green-table-speaks.md) → [537](../shelf/thirty-six-season-tickets.md) → [538](../shelf/cone-doubles.md) → [539](../shelf/nobody-moves-the-desk.md) → [540](../shelf/four-paces-home.md)
+- **市民来电 / Calls from the Public**　[541](../shelf/horns-at-the-lights.md) → [542](../shelf/an-apology-bought-in-bulk.md) → [543](../shelf/room-for-a-violin.md)
 
 <a id="vol-01"></a>
 
@@ -4597,3 +4598,31 @@ The school honours Mimi with a statue. She sends it to morning study in her plac
 一个学期结束，校报摄影师终于学会了给小满拍照。照片上有两个她，只有一个位置。
 
 At the end of term the school photographer learns how to take Mimi’s picture. Two of her share a single seat.
+
+<a id="vol-55"></a>
+
+## 55　市民来电 / Calls from the Public
+
+### 541 · [市民来电 Ⅰ · 师傅，麻烦别按喇叭 / Calls from the Public I · Easy on the Horn](../shelf/horns-at-the-lights.md)
+
+九埠市 / Ninewharf　｜　广播剧 · 超人系 / Radio play, superhuman
+
+出租车司机在北口堵了四十九分钟。他求前后两排同行，再忍三分钟。
+
+A cabbie has been stuck at North Gate for forty-nine minutes. He asks the cabs ahead and behind to hold out for three more.
+
+### 542 · [市民来电 Ⅱ · 这声对不起多少钱 / Calls from the Public II · How Much for Sorry?](../shelf/an-apology-bought-in-bulk.md)
+
+九埠市 / Ninewharf　｜　广播剧 · 商业异能 / Radio play, corporate powers
+
+以前他欠过一笔钱，把一句真心话卖给了公司。女儿在客服热线听到了。
+
+A man in debt once sold his employer a heartfelt sentence. His daughter hears it on a customer service line.
+
+### 543 · [市民来电 Ⅲ · 今晚谁把桥搬走了 / Calls from the Public III · Who Took the Bridge?](../shelf/room-for-a-violin.md)
+
+九埠市 / Ninewharf　｜　广播剧 · 街头奇遇 / Radio play, street fantasy
+
+桥洞里住了一位会变房间的流浪汉。今晚有人连桥带家一起偷走，他只来得及拎出一个空琴盒。
+
+A rough sleeper makes rooms under a bridge. Tonight somebody steals his home, bridge and all. All he saves is an empty violin case.
