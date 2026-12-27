@@ -4395,3 +4395,27 @@ The morning after they take Brass Gate away, a drummer and a sparring partner st
 经营整座城的星期二要多少钱？一位常年上夜班的清洁员攒了四个月，买下一整天，什么话也没说。
 
 What does a Tuesday in charge of the whole city cost? A night cleaner saves for four months. Buys the entire day. Issues not a word.
+
+### 517 · [老焦，要不要私奔 / Run Away with Me, Joe?](../shelf/second-floor-kites.md)
+
+青草港市 / Greenport　｜　恋爱中的超人类 · 老年冒险 / Superhumans in love, an adventure at seventy
+
+一对七十多岁的老头决定从各自子女家里私奔。一个会飞，另一个会变风筝。他们谁也不会放线。
+
+Two men in their seventies plan to run away from their grown children’s homes. One can fly. One can turn into a kite. Neither knows how to let out line.
+
+### 518 · [我等你放下枪 / When You Put the Gun Down](../shelf/frost-on-the-mic.md)
+
+钟砂市 / Hourglass Bay　｜　恋爱中的超人类 · 对手戏 / Superhumans in love, a standoff
+
+一位银行劫匪和谈判员约好了，哪天工作时间以外听见对方的声音，就把那天当成他们的第一天。
+
+A bank robber and a negotiator agree their first day together will be the first time they hear each other’s voice off duty.
+
+### 519 · [爸爸的衣服都在天上 / Dad’s Clothes Are in the Sky](../shelf/your-dad-the-raincoats.md)
+
+橙岛市 / Amber Isle　｜　恋爱中的超人类 · 三封家书 / Superhumans in love, three letters home
+
+为追到一个会飞的裁缝，岛上脾气最好的巨人穿了九年全城最丑的雨衣。女儿替他把那件雨衣告到了美术课上。
+
+Courting a flying tailor, the kindest giant on the island wore the ugliest raincoat in town for nine years. His daughter puts it on trial in art class.
