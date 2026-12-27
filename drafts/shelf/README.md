@@ -63,7 +63,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **转校生来自地外 / Our Transfer Student Is from Space**　[531](../shelf/desk-for-one.md) → [532](../shelf/absent-with-lid-open.md) → [533](../shelf/serve-on-my-back.md) → [534](../shelf/family-seating.md) → [535](../shelf/everything-with-a-leg.md) → [536](../shelf/green-table-speaks.md) → [537](../shelf/thirty-six-season-tickets.md) → [538](../shelf/cone-doubles.md) → [539](../shelf/nobody-moves-the-desk.md) → [540](../shelf/four-paces-home.md)
 - **市民来电 / Calls from the Public**　[541](../shelf/horns-at-the-lights.md) → [542](../shelf/an-apology-bought-in-bulk.md) → [543](../shelf/room-for-a-violin.md) → [544](../shelf/a-vote-against-me.md) → [545](../shelf/tail-number-seventeen.md) → [546](../shelf/the-seventh-receiver.md) → [547](../shelf/organ-up-six-flights.md) → [548](../shelf/trains-before-the-whistle.md) → [549](../shelf/please-let-me-in.md) → [550](../shelf/a-stop-called-here.md)
 - **零号病区的访客 / Visitors to Ward Zero**　[551](../shelf/bring-back-a-hand.md) → [552](../shelf/one-bowl-too-many.md) → [553](../shelf/a-horse-in-the-windpipe.md) → [554](../shelf/get-your-shoes-on.md) → [555](../shelf/names-you-only-hear-at-home.md) → [556](../shelf/before-the-next-knock.md) → [557](../shelf/the-light-on-his-face.md) → [558](../shelf/a-finger-in-the-paint.md) → [559](../shelf/the-man-in-the-jacket.md) → [560](../shelf/two-different-sizes.md)
-- **城市怪兽保育员 / The City Monster Keepers**　[571](../shelf/keeper-of-the-small-end.md) → [572](../shelf/faster-than-a-streetlight.md) → [573](../shelf/vanguard-comes-to-school.md) → [574](../shelf/the-missing-page-of-the-field-guide.md) → [575](../shelf/pillion.md) → [576](../shelf/live-cargo.md) → [577](../shelf/where-the-zebras-swim.md) → [578](../shelf/teeth-have-wings.md) → [579](../shelf/ride-without-a-plate.md)
+- **城市怪兽保育员 / The City Monster Keepers**　[571](../shelf/keeper-of-the-small-end.md) → [572](../shelf/faster-than-a-streetlight.md) → [573](../shelf/vanguard-comes-to-school.md) → [574](../shelf/the-missing-page-of-the-field-guide.md) → [575](../shelf/pillion.md) → [576](../shelf/live-cargo.md) → [577](../shelf/where-the-zebras-swim.md) → [578](../shelf/teeth-have-wings.md) → [579](../shelf/ride-without-a-plate.md) → [580](../shelf/ten-hours-of-light.md)
 
 <a id="vol-01"></a>
 
@@ -4928,3 +4928,11 @@ Ray can do without the eighteen vehicles. The drivers’ extravagant pay covers 
 怕高的见习生上了北桥最高的那道拱。驾驶员从下面伸来一根手指，让他把头盔扣好。
 
 The trainee who hates heights takes the highest arch of North Bridge. A finger reaches up from below to check his helmet.
+
+### 580 · [城市怪兽保育员 Ⅹ · 今天的灯还差多久 / The City Monster Keepers X · How Much Light Do We Owe You?](../shelf/ten-hours-of-light.md)
+
+高架市 / Hightrestle　｜　怪兽冒险 · 下班 / Kaiju adventure, end of shift
+
+今夜放学，三十七号第一次在路口等了个红灯。大芬有一件比追捕怪兽猎手还难的差事。
+
+After school Dax waits through his first red light in ages. Fenn has a tougher job than catching a hunter.

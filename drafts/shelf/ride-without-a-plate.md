@@ -197,3 +197,7 @@ In the dark Vanguard bellowed. “Let me out!”
 邵栗用肩膀把他抵在一颗大得像公交站牌的门牙上，低声说「她听不见。你拿脚使劲踩两下试试。」
 
 Kit pinned him against a front tooth the size of a bus stop sign. Whispered, “She can’t hear you. Try stamping your feet.”
+
+---
+
+[下一回 / Continue · 城市怪兽保育员 Ⅹ · 今天的灯还差多久 / The City Monster Keepers X · How Much Light Do We Owe You?](../shelf/ten-hours-of-light.md)
