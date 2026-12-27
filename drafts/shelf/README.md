@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40) · [寂静之城 · 逐格版 / City of Silence · Panel script](#vol-41) · [岚谷 · 云上的地址 / Langu · Address Above the Clouds](#vol-42) · [双桥 · 第三张脸 / Shuangqiao · A Third Face](#vol-43) · [格兰维尔 · 禁书修复室 / Granville · The Banned Book Bindery](#vol-44) · [霓光 · 夜间重播 / Neonfall · Late Repeat](#vol-45) · [诺斯维克 · 冬日来电 / Northwick · Winter Call](#vol-46) · [圣维拉 · 漂流旅店 / San Vela · Hotel Adrift](#vol-47) · [黑岩 · 山中有火 / Blackridge · Fire Under the Mountain](#vol-48) · [星川 · 逆流赛季 / Hoshikawa · Racing Upstream](#vol-49) · [阿兹兰 · 日落之前 / Azran · Before Sundown](#vol-50) · [第一次作恶 / First Offence](#vol-51) · [恋爱中的超人类 / Superhumans in Love](#vol-52) · [没有通缉照的人 / No Picture on the Poster](#vol-53) · [转校生来自地外 / Our Transfer Student Is from Space](#vol-54) · [市民来电 / Calls from the Public](#vol-55) · [零号病区的访客 / Visitors to Ward Zero](#vol-56) · [手搓英雄 / Heroes Built by Hand](#vol-57)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40) · [寂静之城 · 逐格版 / City of Silence · Panel script](#vol-41) · [岚谷 · 云上的地址 / Langu · Address Above the Clouds](#vol-42) · [双桥 · 第三张脸 / Shuangqiao · A Third Face](#vol-43) · [格兰维尔 · 禁书修复室 / Granville · The Banned Book Bindery](#vol-44) · [霓光 · 夜间重播 / Neonfall · Late Repeat](#vol-45) · [诺斯维克 · 冬日来电 / Northwick · Winter Call](#vol-46) · [圣维拉 · 漂流旅店 / San Vela · Hotel Adrift](#vol-47) · [黑岩 · 山中有火 / Blackridge · Fire Under the Mountain](#vol-48) · [星川 · 逆流赛季 / Hoshikawa · Racing Upstream](#vol-49) · [阿兹兰 · 日落之前 / Azran · Before Sundown](#vol-50) · [第一次作恶 / First Offence](#vol-51) · [恋爱中的超人类 / Superhumans in Love](#vol-52) · [没有通缉照的人 / No Picture on the Poster](#vol-53) · [转校生来自地外 / Our Transfer Student Is from Space](#vol-54) · [市民来电 / Calls from the Public](#vol-55) · [零号病区的访客 / Visitors to Ward Zero](#vol-56) · [手搓英雄 / Heroes Built by Hand](#vol-57) · [城市怪兽保育员 / The City Monster Keepers](#vol-58)
 
 ## 连载顺序 / Reading order
 
@@ -63,6 +63,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **转校生来自地外 / Our Transfer Student Is from Space**　[531](../shelf/desk-for-one.md) → [532](../shelf/absent-with-lid-open.md) → [533](../shelf/serve-on-my-back.md) → [534](../shelf/family-seating.md) → [535](../shelf/everything-with-a-leg.md) → [536](../shelf/green-table-speaks.md) → [537](../shelf/thirty-six-season-tickets.md) → [538](../shelf/cone-doubles.md) → [539](../shelf/nobody-moves-the-desk.md) → [540](../shelf/four-paces-home.md)
 - **市民来电 / Calls from the Public**　[541](../shelf/horns-at-the-lights.md) → [542](../shelf/an-apology-bought-in-bulk.md) → [543](../shelf/room-for-a-violin.md) → [544](../shelf/a-vote-against-me.md) → [545](../shelf/tail-number-seventeen.md) → [546](../shelf/the-seventh-receiver.md) → [547](../shelf/organ-up-six-flights.md) → [548](../shelf/trains-before-the-whistle.md) → [549](../shelf/please-let-me-in.md) → [550](../shelf/a-stop-called-here.md)
 - **零号病区的访客 / Visitors to Ward Zero**　[551](../shelf/bring-back-a-hand.md) → [552](../shelf/one-bowl-too-many.md) → [553](../shelf/a-horse-in-the-windpipe.md) → [554](../shelf/get-your-shoes-on.md) → [555](../shelf/names-you-only-hear-at-home.md) → [556](../shelf/before-the-next-knock.md) → [557](../shelf/the-light-on-his-face.md) → [558](../shelf/a-finger-in-the-paint.md) → [559](../shelf/the-man-in-the-jacket.md) → [560](../shelf/two-different-sizes.md)
+- **城市怪兽保育员 / The City Monster Keepers**　[571](../shelf/keeper-of-the-small-end.md) → [572](../shelf/faster-than-a-streetlight.md) → [573](../shelf/vanguard-comes-to-school.md)
 
 <a id="vol-01"></a>
 
@@ -4851,3 +4852,31 @@ An Overdeep courier catches a hand stealing a letter on this side of the sea. Tu
 广告公司造了一套只在镜头前才有力气的英雄装甲。开幕当天，一位临时工把摄像机掉了个头。
 
 An ad agency builds armour that’s only strong on camera. At the launch a temp turns the camera round.
+
+<a id="vol-58"></a>
+
+## 58　城市怪兽保育员 / The City Monster Keepers
+
+### 571 · [城市怪兽保育员 Ⅰ · 你管小的 / The City Monster Keepers I · You Take the Little Ones](../shelf/keeper-of-the-small-end.md)
+
+高架市 / Hightrestle　｜　怪兽冒险 · 见习第一天 / Kaiju adventure, first day
+
+面试那天，他们问邵栗愿不愿意照顾比他年纪小的同事。他说愿意。没人问他怕不怕高。
+
+At the interview they asked Kit how he felt about looking after younger colleagues. Fine by him. Nobody asked how he felt about heights.
+
+### 572 · [城市怪兽保育员 Ⅱ · 跑得过路灯的人 / The City Monster Keepers II · The Boy Who Beat a Streetlight](../shelf/faster-than-a-streetlight.md)
+
+高架市 / Hightrestle　｜　怪兽冒险 · 接力选手 / Kaiju adventure, the relay
+
+三十七号的秘密藏在一只牙套里。每过一个路口，就有一个小东西抢先替他赢一回。
+
+Number Thirty-Seven keeps a secret in his mouthguard. At every crossing something tiny wins the race for him.
+
+### 573 · [城市怪兽保育员 Ⅲ · 尖兵来校门口了 / The City Monster Keepers III · Vanguard at the School Gate](../shelf/vanguard-comes-to-school.md)
+
+高架市 / Hightrestle　｜　怪兽冒险 · 城市明星 / Kaiju adventure, local celebrity
+
+十年前，大芬从极光电站里抱出来的幸存者，当上了这座城最后一名怪兽猎手。
+
+The man Fenn carried alive out of the Aurora plant ten years ago became the city’s last monster hunter.
