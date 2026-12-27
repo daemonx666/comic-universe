@@ -103,3 +103,7 @@ The seventh dog left its mark under the scale when the bag was delivered. Let Sa
 | 3 | 「做六双新鞋要多少钱？做六条背带要多少钱？要是有一双腿肯替六个人走路，就都用不着买。」 | “What would six pairs of new shoes cost? Six sets of straps? All it takes is one pair of legs willing to do the walking for six and you save the lot.” |
 | 4 | 莱拉「你说萨米尔雇过她。」玛也姆「第一年，倒是她雇了萨米尔。」 | Layla. “You’re saying Samir hired her.” Maryam. “First year, it was her hiring him.” |
 | 5 | 母亲把空着的另一只手握给女儿看。「让他替她去收钱。」 | She closes the other hand for her daughter to see. “To do her collecting.” |
+
+---
+
+[下一回 / Continue · 日落之前 04 · 带路费 / Before Sundown 04 · A Guide’s Fee](../azran/sundown-04.md)

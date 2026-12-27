@@ -58,7 +58,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **漂流旅店 / Hotel Adrift**　[461](../san-vela/adrift-01.md) → [462](../san-vela/adrift-02.md) → [463](../san-vela/adrift-03.md) → [464](../san-vela/adrift-04.md) → [465](../san-vela/adrift-05.md) → [466](../san-vela/adrift-06.md) → [467](../san-vela/adrift-07.md) → [468](../san-vela/adrift-08.md) → [469](../san-vela/adrift-09.md) → [470](../san-vela/adrift-10.md)
 - **山中有火 / Fire Under the Mountain**　[471](../blackridge/ember-01.md) → [472](../blackridge/ember-02.md) → [473](../blackridge/ember-03.md) → [474](../blackridge/ember-04.md) → [475](../blackridge/ember-05.md) → [476](../blackridge/ember-06.md) → [477](../blackridge/ember-07.md) → [478](../blackridge/ember-08.md) → [479](../blackridge/ember-09.md) → [480](../blackridge/ember-10.md)
 - **逆流赛季 / Racing Upstream**　[481](../hoshikawa/upstream-01.md) → [482](../hoshikawa/upstream-02.md) → [483](../hoshikawa/upstream-03.md) → [484](../hoshikawa/upstream-04.md) → [485](../hoshikawa/upstream-05.md) → [486](../hoshikawa/upstream-06.md) → [487](../hoshikawa/upstream-07.md) → [488](../hoshikawa/upstream-08.md) → [489](../hoshikawa/upstream-09.md) → [490](../hoshikawa/upstream-10.md)
-- **日落之前 / Before Sundown**　[491](../azran/sundown-01.md) → [492](../azran/sundown-02.md) → [493](../azran/sundown-03.md)
+- **日落之前 / Before Sundown**　[491](../azran/sundown-01.md) → [492](../azran/sundown-02.md) → [493](../azran/sundown-03.md) → [494](../azran/sundown-04.md) → [495](../azran/sundown-05.md) → [496](../azran/sundown-06.md)
 
 <a id="vol-01"></a>
 
@@ -4203,3 +4203,27 @@ The dogs will only step on shade. Open a gap in the road and all seven people ca
 六柄伞上秤，两家钱庄关门。贾利勒从秤底摸到了第七个东西。
 
 Six parasols on the scales. Two counting houses bolt their doors. Then Jalil discovers a seventh item under the pan.
+
+### 494 · [日落之前 04 · 带路费 / Before Sundown 04 · A Guide’s Fee](../azran/sundown-04.md)
+
+阿兹兰市 / Azran　｜　阿兹兰第二案 · 沙漠劫持 / Azran II, a desert ransom · P13–16 · 20 格 / 20 panels
+
+萨米尔刚开始替人收钱那会儿特别没出息。一大队人跟着他走到家门口，他还得向母亲借钱给领队发薪。
+
+Samir was a terrible collector starting out. A whole caravan followed him home and he still had to borrow from his mother to pay the guide.
+
+### 495 · [日落之前 05 · 第一只先跑 / Before Sundown 05 · The One That Leads](../azran/sundown-05.md)
+
+阿兹兰市 / Azran　｜　阿兹兰第二案 · 沙漠劫持 / Azran II, a desert ransom · P17–20 · 20 格 / 20 panels
+
+要从一条野狗嘴里把人要回来，得先知道它究竟是哪只手养的。玛也姆给女儿上了一堂很短的舞蹈课。
+
+To get someone back from a hound you need to know which hand fed it. Maryam gives her daughter a very short dance lesson.
+
+### 496 · [日落之前 06 · 放下金子 / Before Sundown 06 · Put the Gold Down](../azran/sundown-06.md)
+
+阿兹兰市 / Azran　｜　阿兹兰第二案 · 沙漠劫持 / Azran II, a desert ransom · P21–24 · 20 格 / 20 panels
+
+盐渠的桥从正中间断成两截。通往对岸的窄路却还在，只能容一个人和两头骆驼。
+
+The salt bridge is broken clean in two. A ledge still goes round to the other bank. Just room for a guide and two camels.
