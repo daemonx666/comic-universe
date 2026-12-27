@@ -4371,3 +4371,27 @@ On their first date, Nell wins the blessing of her girlfriend’s entire people.
 一场婚礼有两位伴郎。一位正在台上给新郎做见证，另一位在楼下用一只机械手接住了跳窗的新娘。
 
 Two best men at one wedding. One upstairs bearing witness. Another in the street catching the bride in a mechanical hand.
+
+### 514 · [两个人的出口 / Exit for Two](../shelf/exit-on-the-right.md)
+
+槐庭市 / Sophora　｜　恋爱中的超人类 · 微光奇谈 / Superhumans in love, a luminous haunting
+
+跟一位上过紧急出口牌的人谈恋爱，最难的一件事是请他留下来。
+
+The hardest thing about dating a man who used to live on an exit sign is asking him to stay.
+
+### 515 · [数到十一再起来 / Get Up at Eleven](../shelf/count-me-in-at-eleven.md)
+
+风箱市 / Bellows　｜　恋爱中的超人类 · 拳馆第二天 / Superhumans in love, morning at the gym
+
+铜关被带走的第二天，送葬鼓手和老陪练拆掉拳台，准备卖掉底下的木头。拆到最后一块，他们看见了一张画了八遍的小桌子。
+
+The morning after they take Brass Gate away, a drummer and a sparring partner start selling off the ring for timber. On the very last board somebody’s drawn the same little table eight times.
+
+### 516 · [星期三零时零一分 / One Minute into Wednesday](../shelf/wednesday-at-zero.md)
+
+七街市 / Sevenstreets　｜　恋爱中的超人类 · 办公室便笺 / Superhumans in love, office notes
+
+经营整座城的星期二要多少钱？一位常年上夜班的清洁员攒了四个月，买下一整天，什么话也没说。
+
+What does a Tuesday in charge of the whole city cost? A night cleaner saves for four months. Buys the entire day. Issues not a word.
