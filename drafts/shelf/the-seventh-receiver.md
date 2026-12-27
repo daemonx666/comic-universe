@@ -175,3 +175,7 @@ Roma takes out a slip of paper. Her hand shakes. First time he’s seen that.
 **豆子是我女儿。她上礼拜就搬出去住了。刚才来电话那个说话的样子，像几岁？**
 
 **Dottie’s my daughter. She moved out last week. How old did she sound?**
+
+---
+
+[下一回 / Continue · 市民来电 Ⅶ · 把管风琴搬上六楼 / Calls from the Public VII · An Organ Up Six Flights](../shelf/organ-up-six-flights.md)

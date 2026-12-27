@@ -61,7 +61,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **日落之前 / Before Sundown**　[491](../azran/sundown-01.md) → [492](../azran/sundown-02.md) → [493](../azran/sundown-03.md) → [494](../azran/sundown-04.md) → [495](../azran/sundown-05.md) → [496](../azran/sundown-06.md) → [497](../azran/sundown-07.md) → [498](../azran/sundown-08.md) → [499](../azran/sundown-09.md) → [500](../azran/sundown-10.md)
 - **没有通缉照的人 / No Picture on the Poster**　[521](../shelf/thirteenth-key.md) → [522](../shelf/family-portrait-in-wax.md) → [523](../shelf/stairs-between-the-boats.md) → [524](../shelf/floating-school.md) → [525](../shelf/the-boatman-smiles.md) → [526](../shelf/the-one-who-waits.md) → [527](../shelf/somebody-blinked.md) → [528](../shelf/fifth-man-in-the-water.md) → [529](../shelf/clip-ons.md) → [530](../shelf/a-second-before-one.md)
 - **转校生来自地外 / Our Transfer Student Is from Space**　[531](../shelf/desk-for-one.md) → [532](../shelf/absent-with-lid-open.md) → [533](../shelf/serve-on-my-back.md) → [534](../shelf/family-seating.md) → [535](../shelf/everything-with-a-leg.md) → [536](../shelf/green-table-speaks.md) → [537](../shelf/thirty-six-season-tickets.md) → [538](../shelf/cone-doubles.md) → [539](../shelf/nobody-moves-the-desk.md) → [540](../shelf/four-paces-home.md)
-- **市民来电 / Calls from the Public**　[541](../shelf/horns-at-the-lights.md) → [542](../shelf/an-apology-bought-in-bulk.md) → [543](../shelf/room-for-a-violin.md) → [544](../shelf/a-vote-against-me.md) → [545](../shelf/tail-number-seventeen.md) → [546](../shelf/the-seventh-receiver.md)
+- **市民来电 / Calls from the Public**　[541](../shelf/horns-at-the-lights.md) → [542](../shelf/an-apology-bought-in-bulk.md) → [543](../shelf/room-for-a-violin.md) → [544](../shelf/a-vote-against-me.md) → [545](../shelf/tail-number-seventeen.md) → [546](../shelf/the-seventh-receiver.md) → [547](../shelf/organ-up-six-flights.md) → [548](../shelf/trains-before-the-whistle.md) → [549](../shelf/please-let-me-in.md)
 
 <a id="vol-01"></a>
 
@@ -4650,3 +4650,27 @@ A station guard has lost her tail. Commuters hear it say it’s on its way to a 
 导播能同时听六条热线。今晚，一个女人要求他在直播间咬碎一块春卷皮。
 
 The producer can follow six calls at a time. Tonight a woman asks him to bite into a spring roll on air.
+
+### 547 · [市民来电 Ⅶ · 把管风琴搬上六楼 / Calls from the Public VII · An Organ Up Six Flights](../shelf/organ-up-six-flights.md)
+
+九埠市 / Ninewharf　｜　广播剧 · 两个声部 / Radio play, two voices
+
+两个豆子在同一时间开口，一个从电话里，一个从导播耳朵里。她们唱反调的本事一样好。
+
+Two Dotties speak at once, one on the phone, one inside the producer’s ear. Neither will let the other get the last word.
+
+### 548 · [市民来电 Ⅷ · 事故发生在昨天的明天 / Calls from the Public VIII · Tomorrow’s Crash Was Yesterday](../shelf/trains-before-the-whistle.md)
+
+九埠市 / Ninewharf　｜　广播剧 · 市政悬疑 / Radio play, civic thriller
+
+调度处处长承认，全城过去十七年里每一场被避开的列车事故，都有一个人提前坐在了车上。
+
+The commissioner admits that in every rail crash the city prevented over seventeen years, someone was already on board.
+
+### 549 · [市民来电 Ⅸ · 请放我进去 / Calls from the Public IX · Let Me In](../shelf/please-let-me-in.md)
+
+九埠市 / Ninewharf　｜　广播剧 · 夜车 / Radio play, night train
+
+列车已经停开，车厢里却有一百多个声音同时要求下车。汤贝克拍了两下心口。
+
+The train has been cancelled. Over a hundred voices inside are asking to get off. Beck taps his chest twice.
