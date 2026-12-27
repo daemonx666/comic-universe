@@ -266,3 +266,7 @@ Leave one panel’s width between palms about to meet. Daylight outside. Undergr
 | 1 | 麦穗翻过母亲那块新牌。 | Maisie turns her mother’s new tag over. |
 | 2 | 金属背面有半个小小的手掌，连拇指边上的一道倒刺都在。 | Half a little palm on the back, right down to a hangnail by the thumb. |
 | 3 | 她把自己的手补上了。 | She fills in the rest with her hand. |
+
+---
+
+[黑岩第二案 / Blackridge II · 山中有火 01 · 把我爸还给我 / Fire Under the Mountain 01 · Give Me Back My Father](../blackridge/ember-01.md)

@@ -131,3 +131,7 @@ Balding 55-year-old man with thick brows, coal-black overcoat, gold watch chain,
 ---
 
 [地方传说 / Local legend · 元年异闻 · 黑岩第一顿热饭 / Year One · The First Hot Supper](../blackridge/year-one.md)
+
+---
+
+[黑岩第二案 / Blackridge II · 山中有火 01 · 把我爸还给我 / Fire Under the Mountain 01 · Give Me Back My Father](../blackridge/ember-01.md)
