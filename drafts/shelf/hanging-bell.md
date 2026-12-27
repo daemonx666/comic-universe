@@ -213,3 +213,7 @@ In the ring Dot flips the scoreboard hard. On the back is the prize she’d writ
 **外公抱我一次。可以欠。**
 
 **ONE HUG FROM GRANDPA. AN IOU IS FINE.**
+
+---
+
+[感情线备选 / A possible love story · 数到十一再起来 / Get Up at Eleven](../shelf/count-me-in-at-eleven.md)

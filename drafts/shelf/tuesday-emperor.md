@@ -115,3 +115,7 @@ Gina circled a whole year’s worth of days off. Delighted, the girl asked who g
 「那得看谁付得起钱了。」
 
 “Depends who can pay.”
+
+---
+
+[感情线备选 / A possible love story · 星期三零时零一分 / One Minute into Wednesday](../shelf/wednesday-at-zero.md)

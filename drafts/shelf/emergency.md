@@ -75,3 +75,7 @@ Kit walks out holding a girl wrapped in his fire coat. Before the door swings sh
 The girl casts no shadow and glows only after dark. She refuses to go upstairs to bed. On her first night she stands flat against the front door pointing the way for eight hours.
 
 Pearl has filed a missing property report for one doll. Last seen on a citywide evacuation map.
+
+---
+
+[感情线备选 / A possible love story · 两个人的出口 / Exit for Two](../shelf/exit-on-the-right.md)
