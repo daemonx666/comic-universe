@@ -4287,3 +4287,27 @@ Everyone at school agreed I drew the best maps. After the class trip our teacher
 在没有国境线的地球上，荣誉卫队最后一位骑兵将军向一千八百只鸽子宣战。战争持续了三天，最后人类失去了广场。
 
 On an Earth without national borders the last mounted general of the guard declares war on eighteen hundred pigeons. Three days later humanity loses the square.
+
+### 504 · [驾驶员已送达 / Pilot Delivered](../shelf/outliving-the-pilot.md)
+
+杉芦市 / Reedwood　｜　反派起源 · 动力甲遗嘱 / A villain’s beginning, a suit’s last will
+
+巨富临终前订制一套装甲，要求它把自己活着送回老家。二十年后，老家门口有人在卖参观门票。
+
+A tycoon commissions a suit to take him home alive. Twenty years on somebody’s selling tickets at the gate.
+
+### 505 · [感冒是我亲戚 / My Cousin the Common Cold](../shelf/passport-of-a-sneeze.md)
+
+辉浦市 / Dawnharbor　｜　反派起源 · 外星移民喜剧 / A villain’s beginning, an immigrant comedy
+
+外星人莫芮在地球结了三次婚，三任丈夫都对她过敏。她卖给第四任的结婚保证书上写着「这次只在周末出现」。
+
+Mori married three times on Earth. All three husbands were allergic to her. The warranty she sells husband number four says weekends only.
+
+### 506 · [请准我跪下 / Permission to Kneel](../shelf/mayor-on-his-knees.md)
+
+白桦市 / Whitebirch　｜　反派起源 · 政治寓言 / A villain’s beginning, political fable
+
+省长有个特权。他只要当众跪下，周围的人就要替他承受膝盖落地的那一下。换届前三天，他把地毯全撤了。
+
+The governor has one privilege. When he kneels in public, the people present take the impact for him. Three days before the handover he has every carpet removed.
