@@ -4335,3 +4335,11 @@ The drunks on one street settle their differences without powers. The most law-a
 继承父亲的天文台那晚，谢桥第一次明白，沙漠上最漂亮的红日是从什么地方借来的。她没有如期归还。
 
 The night she inherits an observatory, Jo Shea discovers where the best red sun in the desert comes from. She keeps it past its due time.
+
+### 510 · [第一张底片 / The First Negative](../shelf/first-page-missing.md)
+
+银箔市 / Silversheet　｜　反派起源 · 口述影展 / A villain’s beginning, a gallery talk
+
+每个人第一次做坏事时，陆园的照相机都会吐出一张相片。二十年来，被他挂上墙的人没有一个提过异议。因为他们都记不得了。
+
+Lucian’s camera prints the first bad thing a person ever did. In twenty years nobody he’s put on the wall has objected. None of them remember it.
