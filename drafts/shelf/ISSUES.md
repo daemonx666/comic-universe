@@ -1,6 +1,6 @@
 # 十城阅读表 · Reading the first ten cities
 
-[草稿入口 / Drafts](../README.md) · [新作书架 / Shelf](README.md) · [十城群像 / Lineups](../CAST.md) · [题材和角色 / Finder](FINDER.md)
+[草稿入口 / Drafts](../README.md) · [新作书架 / Shelf](README.md) · [十城长篇选读 / 401–500](PICKS5.md) · [十城群像 / Lineups](../CAST.md) · [题材和角色 / Finder](FINDER.md)
 
 从临潮市进入地球历 217 年。其余九城可任意挑选。每城都有独立结局，前传与加映供读完后回看。编号沿用新作书架。所有稿件均为双语创作草案。
 
