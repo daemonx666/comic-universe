@@ -4419,3 +4419,11 @@ A bank robber and a negotiator agree their first day together will be the first 
 为追到一个会飞的裁缝，岛上脾气最好的巨人穿了九年全城最丑的雨衣。女儿替他把那件雨衣告到了美术课上。
 
 Courting a flying tailor, the kindest giant on the island wore the ugliest raincoat in town for nine years. His daughter puts it on trial in art class.
+
+### 520 · [下次约在原地 / Same Place Next Time](../shelf/the-hill-that-walked-me-home.md)
+
+金川湾市 / Aure Bay　｜　恋爱中的超人类 · 长跑 / Superhumans in love, a very long run
+
+失恋以后，阿锦决心走出这座城。她走了整整十九年，家乡在后头拔腿就追。
+
+After a broken engagement Jin set out to walk away from town. She walked for nineteen years. The town got up and followed.
