@@ -8,6 +8,23 @@
 
 In Tidehaven the first service might be a ferry, a shift bus or a train over the pass. In Langu it usually means the one lift that can take two full baskets of greens.
 
+<a id="world-map"></a>
+## 地球共同体世界地图 / World map
+
+[![地球历 217 年全国地形、13 地区界与 150 城 / Earth Year 217, relief, 13 regions and 150 cities](world-map.jpg)](world-map.jpg)
+
+[高清原图 / Full map · 6400 × 4400](world-map.jpg) · [离线地图与双语索引 / Offline map and bilingual index](world-map.html) · [150 城原稿出处 / Gazetteer](atlas.md)
+
+**从 E3 到 H4。** 找到 E3 的星标朗山城，顺河向东，经过格兰维尔市，就能在 H4 的河口看到橘红双圈标出的临潮市。向南越过镜海区，在 H6 的岛链里找圣维拉市。下载上方 HTML 文件后，用浏览器打开即可按中英文地名或图格搜索、拖动、缩放和打印。点选城市可看原稿线索。查车船用时请看[行程表](#routes)。
+
+**From E3 to H4.** Start at the star in E3, Mount Clarion. Follow the river east through Granville to the orange rings of Tidehaven at the estuary in H4. Look south past the Mirror Coast for San Vela in the islands of H6. Download the HTML file and open it in a browser to search by either name or grid square, pan, zoom and print. Select a city for a detail from the drafts. For travel times see the [timetable](#routes).
+
+**设定草案。** 地区归属与中英文名称沿用地名册。海岸、区界走向、地形细节、水域名称和具体城址为本图提案。图格只供检索。地下标记按地表方位或往来关系落图，空心菱形只标方位，详见[地下通行](../people/README.md#below)。
+
+**Setting draft.** Names and regional groupings follow the gazetteer. Coastlines, boundary courses, terrain details, water names and precise city positions are proposed here. Grid squares serve as a finder. Underground symbols show a surface bearing or a point of contact. An open diamond marks a bearing only. See [access below ground](../people/README.md#below).
+
+<sub>制图依据为本仓库的地区、行程、族群和城市资料。Codex 辅助绘制原创地形、编排双语地名和制作离线索引，待人工审定。 / Based on this repository’s regions, routes, peoples and city notes. Codex assisted with original terrain, bilingual lettering and the offline index. Pending editorial review. [CC BY-NC-SA 4.0](../../LICENSE)</sub>
+
 <a id="standing"></a>
 ## 一国十三地 / Thirteen regions in one country
 
