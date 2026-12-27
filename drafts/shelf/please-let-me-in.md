@@ -167,3 +167,7 @@ Seltzer. “Let me in.”
 「靳穆在不在？叫他别往车厢里头跑。听见了吧？往外跑。儿子。跑啊。」
 
 “Is Maurice Jin there? Tell him to stay out of the carriage. You hear me? Other way. Son. Run.”
+
+---
+
+[下一回 / Continue · 市民来电 Ⅹ · 北口，到了 / Calls from the Public X · This Is North Gate](../shelf/a-stop-called-here.md)
