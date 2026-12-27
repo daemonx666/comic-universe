@@ -103,3 +103,7 @@ Fifty-eight. Keeper of the equipment room. Pencil behind each ear. Repairs thing
 | 2 | 小满老老实实掏出三张饺子票。「我认。」 | Mimi hands over three dumpling tickets. “Fair.” |
 | 3 | 他递第二张。全班吓得伸长脖子。 | Another bill. Whole class cranes in horror. |
 | 4 | 「铜桌右前脚不平，垫纸一张，收费两毛。」 | “Right front bronze leg uneven. One paper shim. Twenty cents.” |
+
+---
+
+[下一回 / Continue · 转校生来自地外 10 · 离你四步 / Our Transfer Student Is from Space 10 · Four Paces from You](../shelf/four-paces-home.md)
