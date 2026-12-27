@@ -237,3 +237,24 @@ Six weeks after the wedding. Don’t mix up the inn on page 4 with the hotel on 
 | 468 | [海上那一份 / Above the Waterline](../san-vela/adrift-08.md) | P29–32 | 20 |
 | 469 | [房客优先 / Guests First](../san-vela/adrift-09.md) | P33–36 | 16 |
 | 470 | [请留在酒店 / Please Leave in Room](../san-vela/adrift-10.md) | P37–40 | 22 |
+
+## 黑岩市 / Blackridge　·　[山中有火 / Fire Under the Mountain](../blackridge/ember-01.md)
+
+40 页、205 格 / 40 pages, 205 panels
+
+《第十三次交班》之后的独立故事。第 2 页的鞋、第 13 页的气泡砖都值得回看。戴忠的往事延伸至[假设未来篇](../shelf/open-lane.md)。
+
+A separate case after The Thirteenth Shift. Look back at the shoes on page 2 and the bubble tile on page 13. Owen’s history carries into [a possible future](../shelf/open-lane.md).
+
+| 回 / Part | 标题 / Title | 页 / Pages | 格 / Panels |
+| --- | --- | --- | --- |
+| 471 | [把我爸还给我 / Give Me Back My Father](../blackridge/ember-01.md) | P01–04 | 20 |
+| 472 | [追错了人 / After the Wrong Man](../blackridge/ember-02.md) | P05–08 | 20 |
+| 473 | [火苗耳坠 / A Little Flame](../blackridge/ember-03.md) | P09–12 | 20 |
+| 474 | [山两头的午饭 / Lunch on Both Sides of the Mountain](../blackridge/ember-04.md) | P13–16 | 21 |
+| 475 | [一个出去 / One Comes Out](../blackridge/ember-05.md) | P17–20 | 20 |
+| 476 | [热的时候才看得见 / Only Visible Hot](../blackridge/ember-06.md) | P21–24 | 21 |
+| 477 | [石头里没有影子 / No Shadows in Stone](../blackridge/ember-07.md) | P25–28 | 19 |
+| 478 | [到桥上来 / Come Out on the Bridge](../blackridge/ember-08.md) | P29–32 | 20 |
+| 479 | [最后一个往下走 / Last One Down](../blackridge/ember-09.md) | P33–36 | 22 |
+| 480 | [未告知 / Did Not Inform](../blackridge/ember-10.md) | P37–40 | 22 |

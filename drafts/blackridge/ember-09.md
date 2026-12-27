@@ -105,3 +105,7 @@ On page 34 keep the shot on the point of contact. A fresh route for the last cro
 | 4 | 辛崇低头看两眼脚下空荡荡的铁道。又看一眼女儿。「带我下去，辛火。」 | Silas looks twice at the empty rails. Then at his daughter. “Take me down, Ember.” |
 | 5 | 她按住他裤脚上方露出的皮肤。姚砾在金禾帮助下一点点展开手。两个人一起消失在那颗石牙里。 | Her hand on bare skin above his shoe. With help from Hollis, Leo opens his fingers. Both figures disappear into the stone. |
 | 6 | 同一片岩石下方。麦青接住辛崇，探长的同事给他裹上隔热外衣。辛火最后一个出来，一只手还搭在父亲后脑上，怕他磕着。 | Under the same rock Qing catches Silas. Officers get a thermal coat round him. Ember last out. One hand still behind her father’s head so he won’t bump it. |
+
+---
+
+[下一回 / Continue · 山中有火 10 · 未告知 / Fire Under the Mountain 10 · Did Not Inform](../blackridge/ember-10.md)

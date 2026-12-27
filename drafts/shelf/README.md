@@ -56,7 +56,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **夜间重播 / Late Repeat**　[441](../neonfall/repeat-01.md) → [442](../neonfall/repeat-02.md) → [443](../neonfall/repeat-03.md) → [444](../neonfall/repeat-04.md) → [445](../neonfall/repeat-05.md) → [446](../neonfall/repeat-06.md) → [447](../neonfall/repeat-07.md) → [448](../neonfall/repeat-08.md) → [449](../neonfall/repeat-09.md) → [450](../neonfall/repeat-10.md)
 - **冬日来电 / Winter Call**　[451](../northwick/winter-01.md) → [452](../northwick/winter-02.md) → [453](../northwick/winter-03.md) → [454](../northwick/winter-04.md) → [455](../northwick/winter-05.md) → [456](../northwick/winter-06.md) → [457](../northwick/winter-07.md) → [458](../northwick/winter-08.md) → [459](../northwick/winter-09.md) → [460](../northwick/winter-10.md)
 - **漂流旅店 / Hotel Adrift**　[461](../san-vela/adrift-01.md) → [462](../san-vela/adrift-02.md) → [463](../san-vela/adrift-03.md) → [464](../san-vela/adrift-04.md) → [465](../san-vela/adrift-05.md) → [466](../san-vela/adrift-06.md) → [467](../san-vela/adrift-07.md) → [468](../san-vela/adrift-08.md) → [469](../san-vela/adrift-09.md) → [470](../san-vela/adrift-10.md)
-- **山中有火 / Fire Under the Mountain**　[471](../blackridge/ember-01.md) → [472](../blackridge/ember-02.md) → [473](../blackridge/ember-03.md) → [474](../blackridge/ember-04.md) → [475](../blackridge/ember-05.md) → [476](../blackridge/ember-06.md) → [477](../blackridge/ember-07.md) → [478](../blackridge/ember-08.md) → [479](../blackridge/ember-09.md)
+- **山中有火 / Fire Under the Mountain**　[471](../blackridge/ember-01.md) → [472](../blackridge/ember-02.md) → [473](../blackridge/ember-03.md) → [474](../blackridge/ember-04.md) → [475](../blackridge/ember-05.md) → [476](../blackridge/ember-06.md) → [477](../blackridge/ember-07.md) → [478](../blackridge/ember-08.md) → [479](../blackridge/ember-09.md) → [480](../blackridge/ember-10.md)
 
 <a id="vol-01"></a>
 
@@ -4081,3 +4081,11 @@ Past noon in Blackridge every shadow falls the same way. Up on the bridge one ke
 一截瓷桥快要从山上掉下去。岩针把还能动的那只手交给了一个他这辈子最不想救的人。
 
 A porcelain bridge pulls away from the hill. Stone Needle offers his good hand to the one man he would least like to save.
+
+### 480 · [山中有火 10 · 未告知 / Fire Under the Mountain 10 · Did Not Inform](../blackridge/ember-10.md)
+
+黑岩市 / Blackridge　｜　黑岩第二案 · 追缉西部片 / Blackridge II, a fugitive western · P37–40 · 22 格 / 22 panels
+
+一张领物单，一笔面钱，两枚形状略有不同的耳坠。颜老先生终于知道该到哪儿接女儿了。
+
+An effects receipt, a noodle bill and two slightly different earrings. At last Mr. Yan knows where to go for his daughter.
