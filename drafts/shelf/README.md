@@ -60,7 +60,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **逆流赛季 / Racing Upstream**　[481](../hoshikawa/upstream-01.md) → [482](../hoshikawa/upstream-02.md) → [483](../hoshikawa/upstream-03.md) → [484](../hoshikawa/upstream-04.md) → [485](../hoshikawa/upstream-05.md) → [486](../hoshikawa/upstream-06.md) → [487](../hoshikawa/upstream-07.md) → [488](../hoshikawa/upstream-08.md) → [489](../hoshikawa/upstream-09.md) → [490](../hoshikawa/upstream-10.md)
 - **日落之前 / Before Sundown**　[491](../azran/sundown-01.md) → [492](../azran/sundown-02.md) → [493](../azran/sundown-03.md) → [494](../azran/sundown-04.md) → [495](../azran/sundown-05.md) → [496](../azran/sundown-06.md) → [497](../azran/sundown-07.md) → [498](../azran/sundown-08.md) → [499](../azran/sundown-09.md) → [500](../azran/sundown-10.md)
 - **没有通缉照的人 / No Picture on the Poster**　[521](../shelf/thirteenth-key.md) → [522](../shelf/family-portrait-in-wax.md) → [523](../shelf/stairs-between-the-boats.md) → [524](../shelf/floating-school.md) → [525](../shelf/the-boatman-smiles.md) → [526](../shelf/the-one-who-waits.md) → [527](../shelf/somebody-blinked.md) → [528](../shelf/fifth-man-in-the-water.md) → [529](../shelf/clip-ons.md) → [530](../shelf/a-second-before-one.md)
-- **转校生来自地外 / Our Transfer Student Is from Space**　[531](../shelf/desk-for-one.md) → [532](../shelf/absent-with-lid-open.md) → [533](../shelf/serve-on-my-back.md) → [534](../shelf/family-seating.md) → [535](../shelf/everything-with-a-leg.md) → [536](../shelf/green-table-speaks.md)
+- **转校生来自地外 / Our Transfer Student Is from Space**　[531](../shelf/desk-for-one.md) → [532](../shelf/absent-with-lid-open.md) → [533](../shelf/serve-on-my-back.md) → [534](../shelf/family-seating.md) → [535](../shelf/everything-with-a-leg.md) → [536](../shelf/green-table-speaks.md) → [537](../shelf/thirty-six-season-tickets.md) → [538](../shelf/cone-doubles.md) → [539](../shelf/nobody-moves-the-desk.md)
 
 <a id="vol-01"></a>
 
@@ -4565,3 +4565,27 @@ At the school fundraiser a dealer bids for Mimi’s legs. He has no idea where h
 大价钱买回来的球台，到家后一动不动。庞老板特地请来一位翻译。
 
 The dealer’s expensive new table won’t budge. He sends for an interpreter.
+
+### 537 · [转校生来自地外 07 · 三十六张终身票 / Our Transfer Student Is from Space 07 · Thirty-Six Lifetime Passes](../shelf/thirty-six-season-tickets.md)
+
+唱松市 / Singing Pine　｜　四格 × 6 / 6 four-panel strips
+
+小满有一位参加过十七届星际运动会的舅舅。给他颁奖那次，有三十六个人同时站了起来。
+
+Mimi’s uncle is a veteran of seventeen Interplanetary Games. Thirty-six people stood up to let him receive his medal.
+
+### 538 · [转校生来自地外 08 · 松塔混双 / Our Transfer Student Is from Space 08 · Mixed Doubles with Pine Cones](../shelf/cone-doubles.md)
+
+唱松市 / Singing Pine　｜　四格 × 6 / 6 four-panel strips
+
+有三十六个座位和三十七名观众，谁来跑最后一棒？
+
+Thirty-six seats. Thirty-seven spectators. Who’ll run the last leg?
+
+### 539 · [转校生来自地外 09 · 不要搬动课桌 / Our Transfer Student Is from Space 09 · Please Leave This Desk Alone](../shelf/nobody-moves-the-desk.md)
+
+唱松市 / Singing Pine　｜　四格 × 6 / 6 four-panel strips
+
+学校要给英雄立雕像。小满把雕像推到教室替自己上早自习。
+
+The school honours Mimi with a statue. She sends it to morning study in her place.

@@ -103,3 +103,7 @@ Mimi’s uncle. Retired grandstand on the interplanetary sports circuit. Folds t
 | 2 | 小木片叹口气。「你把舅舅那一头抬起来，我才好出来。」 | The chip sighs. “Lift that end so your uncle can get out.” |
 | 3 | 三人抬。木片往外挪，越挪越长。 | Three lift. The chip slides free. Keeps coming. |
 | 4 | 旧货店橱窗外，等车的队伍齐刷刷坐下。镜头远处，长椅还在往巷口伸。 | Outside the shop the bus queue sits as one. Far down the street the bench is still unfolding. |
+
+---
+
+[下一回 / Continue · 转校生来自地外 07 · 三十六张终身票 / Our Transfer Student Is from Space 07 · Thirty-Six Lifetime Passes](../shelf/thirty-six-season-tickets.md)
