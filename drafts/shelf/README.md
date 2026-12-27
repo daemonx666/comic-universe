@@ -4795,3 +4795,27 @@ She expenses a raincoat. Finance wants proof it can fly in sunshine. That’s th
 流浪拟音师造出了一身能假扮成一支军乐队的衣服。他的第一位观众是只耳背的猫。
 
 A street performer builds a suit that can pass for an entire marching band. His first audience is a hard-of-hearing cat.
+
+### 564 · [吃水线 · 口袋里的船 / Plimsoll · Ship in a Pocket](../shelf/deep-pocket.md)
+
+铆江市 / Rivermark　｜　科技系 · 港区劫案 / Tech, harbour heist · 4 页 19 格 / 4 pages, 19 panels
+
+船厂的女高管把一条渡轮装进口袋。窃贼拽着她的腰带，打算连人带船一起提走。
+
+A shipyard executive puts a ferry in her pocket. The thief has her by the belt and means to take the pair.
+
+### 565 · [缺一格 · 怪物的好脸 / Frame Skip · My Good Side](../shelf/one-frame-short.md)
+
+钴岬市 / Cobalt Head　｜　科技系 · 学生怪谈 / Tech, a student monster story · 4 页 19 格 / 4 pages, 19 panels
+
+学校请来一位专拍怪物的摄影师。她的合影里每个人都很漂亮，除了一个从来没见过本人的同学。
+
+School hires a monster photographer. Everyone looks lovely in the class photo except a student nobody’s ever met.
+
+### 566 · [全勤先生 · 请本人到场 / Perfect Attendance · In Person, Please](../shelf/the-suit-that-sits.md)
+
+盐冠市 / Saltcrown　｜　科技系 · 官场黑色喜剧 / Tech, political farce · 4 页 18 格 / 4 pages, 18 panels
+
+一套会替官员开会的西服，第一次在公开听证会上站起来反对穿它的人。
+
+A suit that attends meetings for officials stands up in a public hearing to oppose the man inside.
