@@ -59,7 +59,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **山中有火 / Fire Under the Mountain**　[471](../blackridge/ember-01.md) → [472](../blackridge/ember-02.md) → [473](../blackridge/ember-03.md) → [474](../blackridge/ember-04.md) → [475](../blackridge/ember-05.md) → [476](../blackridge/ember-06.md) → [477](../blackridge/ember-07.md) → [478](../blackridge/ember-08.md) → [479](../blackridge/ember-09.md) → [480](../blackridge/ember-10.md)
 - **逆流赛季 / Racing Upstream**　[481](../hoshikawa/upstream-01.md) → [482](../hoshikawa/upstream-02.md) → [483](../hoshikawa/upstream-03.md) → [484](../hoshikawa/upstream-04.md) → [485](../hoshikawa/upstream-05.md) → [486](../hoshikawa/upstream-06.md) → [487](../hoshikawa/upstream-07.md) → [488](../hoshikawa/upstream-08.md) → [489](../hoshikawa/upstream-09.md) → [490](../hoshikawa/upstream-10.md)
 - **日落之前 / Before Sundown**　[491](../azran/sundown-01.md) → [492](../azran/sundown-02.md) → [493](../azran/sundown-03.md) → [494](../azran/sundown-04.md) → [495](../azran/sundown-05.md) → [496](../azran/sundown-06.md) → [497](../azran/sundown-07.md) → [498](../azran/sundown-08.md) → [499](../azran/sundown-09.md) → [500](../azran/sundown-10.md)
-- **没有通缉照的人 / No Picture on the Poster**　[521](../shelf/thirteenth-key.md) → [522](../shelf/family-portrait-in-wax.md) → [523](../shelf/stairs-between-the-boats.md) → [524](../shelf/floating-school.md) → [525](../shelf/the-boatman-smiles.md) → [526](../shelf/the-one-who-waits.md) → [527](../shelf/somebody-blinked.md) → [528](../shelf/fifth-man-in-the-water.md) → [529](../shelf/clip-ons.md)
+- **没有通缉照的人 / No Picture on the Poster**　[521](../shelf/thirteenth-key.md) → [522](../shelf/family-portrait-in-wax.md) → [523](../shelf/stairs-between-the-boats.md) → [524](../shelf/floating-school.md) → [525](../shelf/the-boatman-smiles.md) → [526](../shelf/the-one-who-waits.md) → [527](../shelf/somebody-blinked.md) → [528](../shelf/fifth-man-in-the-water.md) → [529](../shelf/clip-ons.md) → [530](../shelf/a-second-before-one.md)
 
 <a id="vol-01"></a>
 
@@ -4504,3 +4504,11 @@ Nine years learning the answer to a lifeboat problem. Tonight we discovered the 
 卡在耳朵上的小东西有了来历。真正让人难以解释的，是四月为什么从一开始就想让十二个人都成为嫌疑人。
 
 We learn what the little clips are for. There’s a harder question. Why did April want all twelve of us under suspicion?
+
+### 530 · [没有通缉照的人 Ⅹ · 等一等再笑 / No Picture on the Poster X · A Second Before One](../shelf/a-second-before-one.md)
+
+照港市 / Flashwater　｜　港口悬案 · 尾声 / Harbour mystery, conclusion
+
+她们重新拍了一次全家福。快门响以前，有一个人想要一张单人照。
+
+A new family portrait. Before the shutter clicks somebody asks for a photograph all to herself.

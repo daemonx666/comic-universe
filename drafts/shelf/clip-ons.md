@@ -179,3 +179,7 @@ I got out Mum’s favourite photograph of the pear cooler. Thirteen people. Head
 「你给我指一下，她是哪一位？」
 
 “Show me which one.”
+
+---
+
+[下一回 / Continue · 没有通缉照的人 Ⅹ · 等一等再笑 / No Picture on the Poster X · A Second Before One](../shelf/a-second-before-one.md)
