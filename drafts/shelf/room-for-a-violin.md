@@ -191,3 +191,7 @@ Girl, on the mobile. “Mister! I was wrong. Those last two were good!”
 【一个空饭盒从半空掉下来。另一只饭盒还在原处。宝山费了很长时间，才把嘴里一小口饭咽下去。】
 
 [An empty carton falls from mid-air. The other stays put. It takes Buster a very long time to swallow one mouthful of rice.]
+
+---
+
+[下一回 / Continue · 市民来电 Ⅳ · 拜托，别选我 / Calls from the Public IV · Please Don’t Vote for Me](../shelf/a-vote-against-me.md)

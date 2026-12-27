@@ -61,7 +61,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **日落之前 / Before Sundown**　[491](../azran/sundown-01.md) → [492](../azran/sundown-02.md) → [493](../azran/sundown-03.md) → [494](../azran/sundown-04.md) → [495](../azran/sundown-05.md) → [496](../azran/sundown-06.md) → [497](../azran/sundown-07.md) → [498](../azran/sundown-08.md) → [499](../azran/sundown-09.md) → [500](../azran/sundown-10.md)
 - **没有通缉照的人 / No Picture on the Poster**　[521](../shelf/thirteenth-key.md) → [522](../shelf/family-portrait-in-wax.md) → [523](../shelf/stairs-between-the-boats.md) → [524](../shelf/floating-school.md) → [525](../shelf/the-boatman-smiles.md) → [526](../shelf/the-one-who-waits.md) → [527](../shelf/somebody-blinked.md) → [528](../shelf/fifth-man-in-the-water.md) → [529](../shelf/clip-ons.md) → [530](../shelf/a-second-before-one.md)
 - **转校生来自地外 / Our Transfer Student Is from Space**　[531](../shelf/desk-for-one.md) → [532](../shelf/absent-with-lid-open.md) → [533](../shelf/serve-on-my-back.md) → [534](../shelf/family-seating.md) → [535](../shelf/everything-with-a-leg.md) → [536](../shelf/green-table-speaks.md) → [537](../shelf/thirty-six-season-tickets.md) → [538](../shelf/cone-doubles.md) → [539](../shelf/nobody-moves-the-desk.md) → [540](../shelf/four-paces-home.md)
-- **市民来电 / Calls from the Public**　[541](../shelf/horns-at-the-lights.md) → [542](../shelf/an-apology-bought-in-bulk.md) → [543](../shelf/room-for-a-violin.md)
+- **市民来电 / Calls from the Public**　[541](../shelf/horns-at-the-lights.md) → [542](../shelf/an-apology-bought-in-bulk.md) → [543](../shelf/room-for-a-violin.md) → [544](../shelf/a-vote-against-me.md) → [545](../shelf/tail-number-seventeen.md) → [546](../shelf/the-seventh-receiver.md)
 
 <a id="vol-01"></a>
 
@@ -4626,3 +4626,27 @@ A man in debt once sold his employer a heartfelt sentence. His daughter hears it
 桥洞里住了一位会变房间的流浪汉。今晚有人连桥带家一起偷走，他只来得及拎出一个空琴盒。
 
 A rough sleeper makes rooms under a bridge. Tonight somebody steals his home, bridge and all. All he saves is an empty violin case.
+
+### 544 · [市民来电 Ⅳ · 拜托，别选我 / Calls from the Public IV · Please Don’t Vote for Me](../shelf/a-vote-against-me.md)
+
+九埠市 / Ninewharf　｜　广播剧 · 校园反派 / Radio play, school villain
+
+全市吉祥物选举，一位穿海獭服的高中生请求大家在最后五分钟投给对手。
+
+Five minutes to go in the city mascot election. A high schooler dressed as an otter asks everyone to vote for his rival.
+
+### 545 · [市民来电 Ⅴ · 十七号尾巴出站了吗 / Calls from the Public V · Has Tail Seventeen Left the Station?](../shelf/tail-number-seventeen.md)
+
+九埠市 / Ninewharf　｜　广播剧 · 蜥蜴人家庭 / Radio play, a lizard family
+
+地铁安检员丢了尾巴。有人在站台上听见尾巴说，它要去参加一个人的婚礼。
+
+A station guard has lost her tail. Commuters hear it say it’s on its way to a wedding.
+
+### 546 · [市民来电 Ⅵ · 听你吃饭的人 / Calls from the Public VI · The One Listening to You Eat](../shelf/the-seventh-receiver.md)
+
+九埠市 / Ninewharf　｜　广播剧 · 秘密研究 / Radio play, secret experiment
+
+导播能同时听六条热线。今晚，一个女人要求他在直播间咬碎一块春卷皮。
+
+The producer can follow six calls at a time. Tonight a woman asks him to bite into a spring roll on air.
