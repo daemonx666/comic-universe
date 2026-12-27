@@ -4843,3 +4843,11 @@ A human groom borrows all seven of his father-in-law’s shed coats for a tradit
 垂海市的信差从海面这一侧捡到一只偷信的手。书翻过来，海面另一侧，有位妈妈正在够女儿寄来的一封信。
 
 An Overdeep courier catches a hand stealing a letter on this side of the sea. Turn the book over. On the other side a mother is reaching for a letter from her daughter.
+
+### 570 · [逆行灯 · 上镜的权利 / Wrong Way · A Right to Be Seen](../shelf/direction-of-travel.md)
+
+凯旋市 / Laurelbend　｜　科技系 · 英雄产业 / Tech, the hero business · 4 页 20 格 / 4 pages, 20 panels
+
+广告公司造了一套只在镜头前才有力气的英雄装甲。开幕当天，一位临时工把摄像机掉了个头。
+
+An ad agency builds armour that’s only strong on camera. At the launch a temp turns the camera round.
