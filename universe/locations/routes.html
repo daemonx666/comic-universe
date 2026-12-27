@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>地球历 217 年 · 换乘图 / Earth 217 · Passenger connections</title>
+<style>
+:root {
+  --paper:#f5f5f5; --ink:#2d3142; --muted:#4f5d75; --accent:#bf4520;
+  --rule:#bfc0c0; --sand:#ececec;
+  --sans:"Geist","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --serif:"Instrument Serif","Songti SC","STSong",Georgia,serif;
+  --mono:"Geist Mono","SFMono-Regular",Menlo,monospace;
+}
+* {box-sizing:border-box}
+html {scroll-padding-top:20px}
+body {margin:0; color:var(--ink); background:var(--paper); font:16px/1.6 var(--sans)}
+main {width:min(100%,1376px); margin:auto; padding:0 48px 40px}
+header {border-top:6px solid var(--ink); padding:20px 0 16px; margin-top:24px}
+.rail, nav, .mast, .legend, .section-head {display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap}
+.rail {font:600 12px/1.6 var(--mono); letter-spacing:.08em; color:var(--muted)}
+h1,h2,h3,p,figure {margin:0}
+h1,h2 {font:600 clamp(36px,5vw,68px)/1.16 var(--serif); letter-spacing:-.03em}
+.mast {align-items:flex-end; margin:18px 0 0}
+h1 span,h2 span,.eng {display:block; font-weight:400; letter-spacing:0; color:var(--muted)}
+h1 span {font:italic 400 clamp(22px,3vw,38px)/1.2 var(--serif); margin-top:4px}
+nav {gap:0; align-items:stretch}
+a {text-decoration:none; border-bottom:1px solid currentColor; color:var(--ink); padding:10px 0}
+nav a {padding:10px 14px; border:1px solid var(--ink); font-size:14px}
+nav a+a {border-left:0}
+a:hover,a:focus-visible {color:var(--paper); background:var(--ink)}
+:focus-visible {outline:3px solid var(--accent); outline-offset:4px}
+.lede {margin:20px 0 0; font-size:15px}
+.eng {font-size:.92em; line-height:1.5}
+section {margin-top:22px}
+.section-head {border-top:2px solid var(--ink); padding:20px 0 14px}
+.section-head>div {display:flex; align-items:stretch; gap:20px}
+.number {background:var(--ink); color:var(--paper); min-width:64px; display:grid; place-items:center; font:600 34px/1 var(--sans)}
+h2 {font-size:28px; line-height:1.4}
+h2 span {font:500 15px/1.5 var(--sans)}
+.legend {justify-content:flex-start; gap:8px 18px; font-size:13px; color:var(--muted)}
+.legend span {display:inline-flex; align-items:center; gap:7px}
+.legend i {display:inline-block; width:25px; border-top:3px solid var(--muted)}
+.legend i.sea {border-top:2px dashed var(--ink)}
+.legend i.transfer {height:13px; width:13px; border:3px double var(--ink); background:var(--ink); border-radius:50%; outline-offset:-4px; outline:2px solid var(--paper)}
+.legend i.cap {height:13px; width:13px; border:4px solid var(--ink)}
+.legend i.fast {border-top:5px solid var(--accent)}
+.diagram {width:100%; overflow-x:auto; border:1px solid var(--rule); border-inline:0}
+svg {display:block; width:100%; min-width:1280px}
+.mobile {display:none}
+details {margin-top:16px; margin-bottom:42px}
+summary {cursor:pointer; width:fit-content; padding:8px 0; font-weight:600}
+summary:hover {color:var(--accent)}
+.line {display:grid; grid-template-columns:48px minmax(200px,1fr) minmax(210px,1.05fr) minmax(220px,1.2fr); gap:16px; padding:15px 0; border-top:1px solid var(--rule); font-size:14px}
+.line b {font:600 15px/1.6 var(--mono)}
+.line h3 {font-size:15px}
+.line .time {font:500 12px/1.6 var(--mono); color:var(--muted)}
+#A5 b,#A5 h3 {color:var(--accent)}
+footer {display:flex; justify-content:space-between; gap:24px; align-items:center; border-top:2px solid var(--ink); padding:16px 0; color:var(--muted); font-size:14px}
+footer a {flex:none}
+@media (max-width:1375px) {
+  main {padding-inline:24px}
+  .mobile {display:block; font-size:13px; color:var(--muted); margin-bottom:10px}
+}
+@media (max-width:920px) {
+  .line {grid-template-columns:44px 1fr; gap:8px}
+  .line p {grid-column:2}
+  h2 {font-size:22px}
+  .number {min-width:48px; font-size:24px}
+  .section-head>div {gap:12px}
+  .legend {font-size:12px}
+}
+@media (max-width:560px) {
+  main {padding-inline:16px}
+  .mast {margin-top:10px}
+  .rail {font-size:10px; gap:4px}
+  nav {width:100%}
+  nav a {flex:1; text-align:center; padding-inline:6px}
+  .section-head {padding:12px 0}
+  .lede {font-size:14px}
+}
+@page {size:A4 landscape; margin:10mm}
+@media print {
+  body {background:white}
+  main {padding:0; width:100%}
+  header, details, footer, .mobile {display:none}
+  section {break-after:page; margin:0}
+  section:last-of-type {break-after:auto}
+  .diagram {overflow:visible; max-height:none}
+  svg {min-width:0; width:100%}
+  .section-head {padding:4px 0 10px}
+}
+</style>
+</head>
+<body>
+<main id="top">
+<header>
+  <div class="rail"><span>地球共同体 · COMMONWEALTH OF EARTH</span><span>地球历 217 年 / EY 217　·　设定草案 / DRAFT 0.2</span></div>
+  <div class="mast">
+    <h1>地区换乘图<span lang="en">Passenger connections</span></h1>
+    <nav aria-label="索引 / Index"><a href="#north">A　北段 / North</a><a href="#south">B　南段 / South</a><a href="#A5">临潮线 / A5</a></nav>
+  </div>
+  <p class="lede">示意图不按比例。两图在临潮和岚谷接续。图中时长为双向单段行程，不含停站与候车。<span class="eng" lang="en">Change sheets at Tidehaven or Langu. Times apply in either direction and exclude stops and transfers. Schematic, not to scale.</span></p>
+</header>
+<section id="north" aria-labelledby="north-section">
+  <div class="section-head">
+    <div><strong class="number">A</strong><h2 id="north-section">北方、山口与东岸<span lang="en">The north, the pass and the east coast</span></h2></div>
+    <aside class="legend" aria-label="图例 / Key">
+      <span><i></i>铁路 / Rail</span>
+      <span><i class="fast"></i>临潮线 / A5</span><span><i class="cap"></i>首都 / Capital</span>
+      <span><i class="transfer"></i>图内换乘 / Transfer</span>
+    </aside>
+  </div>
+  <p class="mobile">横向滚动查看全图，或读<a href="#lines-A">逐段行程 / Route list</a> · Scroll for the full map.</p>
+  <figure>
+    <div tabindex="0" class="diagram" role="region" aria-label="北方、山口与东岸 / The north, the pass and the east coast">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="north-title north-desc">
+  <title id="north-title">北方、山口与东岸 / The north, the pass and the east coast</title>
+  <desc id="north-desc">从临潮沿 A5 线向西，经叠泉过山口到岚谷，也可转往朗山城。The Tidehaven Line runs west through Wellspring to Langu, with a branch to Mount Clarion.</desc>
+  <rect width="1280" height="720" fill="#f5f5f5"/>
+  <path data-leg="A1-1" d="M 108 160 H 308 Q 316 160 316 152 V 120 Q 316 112 324 112 H 588" fill="none" stroke="#4f5d75" stroke-width="4"/>
+  <path data-leg="A1-2" d="M 612 112 H 1172" fill="none" stroke="#4f5d75" stroke-width="4"/>
+  <path data-leg="A2-1" d="M 96 172 V 360" fill="none" stroke="#4f5d75" stroke-width="4"/>
+  <path data-leg="A2-2" d="M 96 384 V 592" fill="none" stroke="#4f5d75" stroke-width="4"/>
+  <path data-leg="A3-1" d="M 600 124 V 340" fill="none" stroke="#4f5d75" stroke-width="4"/>
+  <path data-leg="A3-2" d="M 612 352 H 1172" fill="none" stroke="#4f5d75" stroke-width="4"/>
+  <path data-leg="A3-3" d="M 1184 364 V 592" fill="none" stroke="#4f5d75" stroke-width="4"/>
+  <path data-leg="A4-1" d="M 600 364 V 592" fill="none" stroke="#4f5d75" stroke-width="4"/>
+  <path data-leg="A5-1" d="M 1172 604 H 612" fill="none" stroke="#bf4520" stroke-width="7"/>
+  <path data-leg="A5-2" d="M 588 604 H 108" fill="none" stroke="#bf4520" stroke-width="7"/>
+  <rect x="396" y="88" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="840" y="88" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="108" y="260" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="108" y="482" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="612" y="226" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="840" y="328" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="1068" y="472" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="612" y="472" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="840" y="580" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="296" y="580" width="104" height="12" fill="#f5f5f5"/>
+  <text x="448" y="98" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#4f5d75">A1 · 4H10M</text>
+  <text x="892" y="98" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#4f5d75">A1 · 9H20M</text>
+  <text x="160" y="270" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#4f5d75">A2 · 3H35M</text>
+  <text x="160" y="492" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#4f5d75">A2 · 3H10M</text>
+  <text x="664" y="236" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#4f5d75">A3 · 3H40M</text>
+  <text x="892" y="338" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#4f5d75">A3 · 1H15M</text>
+  <text x="1120" y="482" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#4f5d75">A3 · 4H30M</text>
+  <text x="664" y="482" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#4f5d75">A4 · 2H25M</text>
+  <text x="892" y="590" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#bf4520">A5 · 1H50M</text>
+  <text x="348" y="590" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#bf4520">A5 · 2H20M</text>
+  <g data-place="11"><circle cx="1184" cy="604" r="12" fill="#f5f5f5" stroke="#bf4520" stroke-width="4"/><circle cx="1184" cy="604" r="5" fill="#bf4520"/><text x="1160" y="560" text-anchor="end" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#bf4520">临潮市</text><text x="1160" y="584" text-anchor="end" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#bf4520">Tidehaven</text><text x="1160" y="637" text-anchor="end" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">东澜区 · Donglan Region</text></g>
+  <g data-place="12"><circle cx="96" cy="604" r="12" fill="#f5f5f5" stroke="#2d3142" stroke-width="4"/><circle cx="96" cy="604" r="5" fill="#2d3142"/><text x="120" y="560" text-anchor="start" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#2d3142">岚谷市</text><text x="120" y="584" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">Langu</text><text x="120" y="637" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">西岭省 · Xiling Province</text></g>
+  <g data-place="14"><circle cx="1184" cy="352" r="12" fill="#f5f5f5" stroke="#2d3142" stroke-width="4"/><text x="1160" y="308" text-anchor="end" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#2d3142">格兰维尔市</text><text x="1160" y="332" text-anchor="end" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">Granville</text><text x="1160" y="385" text-anchor="end" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">格兰维尔州 · Granville State</text></g>
+  <g data-place="16"><circle cx="1184" cy="112" r="12" fill="#f5f5f5" stroke="#2d3142" stroke-width="4"/><text x="1160" y="68" text-anchor="end" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#2d3142">诺斯维克市</text><text x="1160" y="92" text-anchor="end" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">Northwick</text><text x="1160" y="145" text-anchor="end" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">北灯州 · Northlight State</text></g>
+  <g data-place="18"><circle cx="96" cy="372" r="12" fill="#f5f5f5" stroke="#2d3142" stroke-width="4"/><text x="120" y="328" text-anchor="start" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#2d3142">黑岩市</text><text x="120" y="352" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">Blackridge</text><text x="120" y="405" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">铁脊省 · Ironspine Province</text></g>
+  <g data-place="33"><circle cx="96" cy="160" r="12" fill="#f5f5f5" stroke="#2d3142" stroke-width="4"/><circle cx="96" cy="160" r="5" fill="#2d3142"/><text x="120" y="116" text-anchor="start" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#2d3142">白桦市</text><text x="120" y="140" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">Whitebirch</text><text x="120" y="193" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">西北林省 · Northwest Forests Province</text></g>
+  <g data-place="86"><circle cx="600" cy="112" r="12" fill="#f5f5f5" stroke="#2d3142" stroke-width="4"/><circle cx="600" cy="112" r="5" fill="#2d3142"/><text x="624" y="68" text-anchor="start" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#2d3142">北阙市</text><text x="624" y="92" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">Northgate</text><text x="624" y="145" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">北原区 · Northmoor Region</text></g>
+  <g data-place="96"><circle cx="600" cy="604" r="12" fill="#f5f5f5" stroke="#2d3142" stroke-width="4"/><circle cx="600" cy="604" r="5" fill="#2d3142"/><text x="624" y="560" text-anchor="start" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#2d3142">叠泉市</text><text x="624" y="584" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">Wellspring</text><text x="624" y="637" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">东澜区 · Donglan Region</text></g>
+  <g data-place="123"><rect x="588" y="340" width="24" height="24" rx="2" fill="#2d3142"/><rect x="595" y="347" width="10" height="10" fill="#f5f5f5"/><text x="624" y="308" text-anchor="start" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#2d3142">朗山城</text><text x="624" y="332" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">Mount Clarion</text><text x="624" y="385" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">格兰维尔州 · Granville State</text></g>
+
+  <path d="M 56 664 H 1224" stroke="#bfc0c0" fill="none"/>
+  <text x="56" y="697" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#bf4520">A5   临潮线 · Tidehaven Line</text><text x="1224" y="697" text-anchor="end" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">山口在叠泉与岚谷之间   /   The pass lies between Wellspring and Langu.</text>
+</svg>
+    </div>
+  </figure>
+  <details open id="lines-A">
+    <summary>行程与换乘 · Routes and transfers</summary>
+    <article class="line" id="A1">
+      <b>A1</b>
+      <h3>北林线<span lang="en" class="eng">Forest Line</span></h3>
+      <p>白桦市 → 北阙市 → 诺斯维克市<span lang="en" class="eng">Whitebirch → Northgate → Northwick</span><span class="time">4h 10m  /  9h 20m</span></p>
+      <p>白桦换南下矿线。北阙往北灯州的末段冬季改卧铺，极夜前须等清雪车。<span lang="en" class="eng">Change at Whitebirch for the ore line. North of Northgate the last leg takes sleepers in winter and may wait for the plough.</span></p>
+    </article>
+    <article class="line" id="A2">
+      <b>A2</b>
+      <h3>铁脊线<span lang="en" class="eng">Ironspine Line</span></h3>
+      <p>白桦市 → 黑岩市 → 岚谷市<span lang="en" class="eng">Whitebirch → Blackridge → Langu</span><span class="time">3h 35m  /  3h 10m</span></p>
+      <p>林场枕木南下，空车把修好的刀具和矿灯带回。夜间货运优先。<span lang="en" class="eng">Sleepers south. Repaired tools and mine lamps back. Freight gets priority at night.</span></p>
+    </article>
+    <article class="line" id="A3">
+      <b>A3</b>
+      <h3>议会线<span lang="en" class="eng">Assembly Line</span></h3>
+      <p>北阙市 → 朗山城 → 格兰维尔市 → 临潮市<span lang="en" class="eng">Northgate → Mount Clarion → Granville → Tidehaven</span><span class="time">3h 40m  /  1h 15m  /  4h 30m</span></p>
+      <p>跨日的票写到站日。朗山城下车办事，去格兰维尔看戏只需再坐一站快车。<span lang="en" class="eng">Tickets mark the arrival date. Get off at Mount Clarion for government business or stay aboard one more express stop for theatre.</span></p>
+    </article>
+    <article class="line" id="A4">
+      <b>A4</b>
+      <h3>山泉支线<span lang="en" class="eng">Spring Branch</span></h3>
+      <p>朗山城 → 叠泉市<span lang="en" class="eng">Mount Clarion → Wellspring</span><span class="time">2h 25m</span></p>
+      <p>首都往山口的换乘车。随车字幕先报叠泉的两个叫法。<span lang="en" class="eng">A connection from the capital to the pass. Both local names for Wellspring appear on board.</span></p>
+    </article>
+    <article class="line" id="A5">
+      <b>A5</b>
+      <h3>临潮线<span lang="en" class="eng">Tidehaven Line</span></h3>
+      <p>临潮市 → 叠泉市 → 岚谷市<span lang="en" class="eng">Tidehaven → Wellspring → Langu</span><span class="time">1h 50m  /  2h 20m</span></p>
+      <p>叠泉以西过山口，从东澜进西岭。图只标换乘站，小站照停。<span lang="en" class="eng">West of Wellspring the pass leads from Donglan into Xiling. Local stops run between the hubs on the diagram.</span></p>
+    </article>
+  </details>
+</section>
+<section id="south" aria-labelledby="south-section">
+  <div class="section-head">
+    <div><strong class="number">B</strong><h2 id="south-section">南部平原与群岛<span lang="en">The southern plains and islands</span></h2></div>
+    <aside class="legend" aria-label="图例 / Key">
+      <span><i></i>铁路 / Rail</span>
+      <span><i class="sea"></i>轮渡 / Ferry</span>
+      <span><i class="transfer"></i>图内换乘 / Transfer</span>
+    </aside>
+  </div>
+  <p class="mobile">横向滚动查看全图，或读<a href="#lines-B">逐段行程 / Route list</a> · Scroll for the full map.</p>
+  <figure>
+    <div tabindex="0" class="diagram" role="region" aria-label="南部平原与群岛 / The southern plains and islands">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="south-title south-desc">
+  <title id="south-title">南部平原与群岛 / The southern plains and islands</title>
+  <desc id="south-desc">从岚谷取道沙海到平原，两条南下航线从双桥和霓光抵达圣维拉。Travel from Langu via Sandsea to the plains, then sail to San Vela from Shuangqiao or Neonfall.</desc>
+  <rect width="1280" height="720" fill="#f5f5f5"/>
+  <path data-leg="B1-1" d="M 96 124 V 340" fill="none" stroke="#4f5d75" stroke-width="4"/>
+  <path data-leg="B1-2" d="M 108 352 H 588" fill="none" stroke="#4f5d75" stroke-width="4"/>
+  <path data-leg="B2-1" d="M 600 124 V 340" fill="none" stroke="#4f5d75" stroke-width="4"/>
+  <path data-leg="B2-2" d="M 600 364 V 592" fill="none" stroke="#4f5d75" stroke-width="4"/>
+  <path data-leg="B3-1" d="M 612 352 H 1172" fill="none" stroke="#4f5d75" stroke-width="4"/>
+  <path data-leg="B3-2" d="M 1184 340 V 124" fill="none" stroke="#4f5d75" stroke-width="4"/>
+  <path data-leg="B4-1" d="M 612 604 H 1172" fill="none" stroke="#2d3142" stroke-width="3.3" stroke-dasharray="8 8"/>
+  <path data-leg="B5-1" d="M 1184 364 V 592" fill="none" stroke="#2d3142" stroke-width="3.3" stroke-dasharray="8 8"/>
+  <rect x="108" y="226" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="296" y="328" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="612" y="226" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="612" y="472" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="840" y="328" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="1068" y="226" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="840" y="580" width="104" height="12" fill="#f5f5f5"/>
+  <rect x="1068" y="472" width="104" height="12" fill="#f5f5f5"/>
+  <text x="160" y="236" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#4f5d75">B1 · 6H15M</text>
+  <text x="348" y="338" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#4f5d75">B1 · 5H05M</text>
+  <text x="664" y="236" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#4f5d75">B2 · 2H05M</text>
+  <text x="664" y="482" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#4f5d75">B2 · 3H15M</text>
+  <text x="892" y="338" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#4f5d75">B3 · 2H50M</text>
+  <text x="1120" y="236" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#4f5d75">B3 · 3H30M</text>
+  <text x="892" y="590" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#2d3142">B4 · 7H30M</text>
+  <text x="1120" y="482" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="600" font-size="11" fill="#2d3142">B5 · 5H20M</text>
+  <g data-place="11"><circle cx="1184" cy="112" r="12" fill="#f5f5f5" stroke="#bf4520" stroke-width="4"/><text x="1160" y="68" text-anchor="end" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#bf4520">临潮市</text><text x="1160" y="92" text-anchor="end" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#bf4520">Tidehaven</text><text x="1160" y="145" text-anchor="end" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">东澜区 · Donglan Region</text></g>
+  <g data-place="12"><circle cx="96" cy="112" r="12" fill="#f5f5f5" stroke="#2d3142" stroke-width="4"/><text x="120" y="68" text-anchor="start" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#2d3142">岚谷市</text><text x="120" y="92" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">Langu</text><text x="120" y="145" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">西岭省 · Xiling Province</text></g>
+  <g data-place="13"><circle cx="600" cy="604" r="12" fill="#f5f5f5" stroke="#2d3142" stroke-width="4"/><circle cx="600" cy="604" r="5" fill="#2d3142"/><text x="624" y="560" text-anchor="start" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#2d3142">双桥市</text><text x="624" y="584" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">Shuangqiao</text><text x="624" y="637" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">赤湾州 · Chiwan State</text></g>
+  <g data-place="15"><circle cx="1184" cy="352" r="12" fill="#f5f5f5" stroke="#2d3142" stroke-width="4"/><circle cx="1184" cy="352" r="5" fill="#2d3142"/><text x="1160" y="308" text-anchor="end" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#2d3142">霓光市</text><text x="1160" y="332" text-anchor="end" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">Neonfall</text><text x="1160" y="385" text-anchor="end" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">镜海区 · Mirror Coast Region</text></g>
+  <g data-place="17"><circle cx="1184" cy="604" r="12" fill="#f5f5f5" stroke="#2d3142" stroke-width="4"/><circle cx="1184" cy="604" r="5" fill="#2d3142"/><text x="1160" y="560" text-anchor="end" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#2d3142">圣维拉市</text><text x="1160" y="584" text-anchor="end" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">San Vela</text><text x="1160" y="637" text-anchor="end" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">千帆州 · Thousand Sails State</text></g>
+  <g data-place="19"><circle cx="600" cy="112" r="12" fill="#f5f5f5" stroke="#2d3142" stroke-width="4"/><text x="624" y="68" text-anchor="start" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#2d3142">星川市</text><text x="624" y="92" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">Hoshikawa</text><text x="624" y="145" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">河织州 · Loomwater State</text></g>
+  <g data-place="20"><circle cx="96" cy="352" r="12" fill="#f5f5f5" stroke="#2d3142" stroke-width="4"/><text x="120" y="308" text-anchor="start" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#2d3142">阿兹兰市</text><text x="120" y="332" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">Azran</text><text x="120" y="385" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">沙海省 · Sandsea Province</text></g>
+  <g data-place="116"><circle cx="600" cy="352" r="12" fill="#f5f5f5" stroke="#2d3142" stroke-width="4"/><circle cx="600" cy="352" r="5" fill="#2d3142"/><text x="624" y="308" text-anchor="start" font-family="'Instrument Serif', 'Songti SC', 'STSong', Georgia, serif" font-weight="600" font-size="28" fill="#2d3142">白格市</text><text x="624" y="332" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">Whitefield</text><text x="624" y="385" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">南平原区 · South Plains Region</text></g>
+  <text x="96" y="559" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">过海之前</text><text x="96" y="582" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="12" fill="#4f5d75">Before the crossing</text><text x="96" y="617" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">双桥东桥下换船。</text><text x="96" y="640" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="450" font-size="12" fill="#4f5d75">Board below the east bridge in Shuangqiao.</text>
+  <path d="M 56 664 H 1224" stroke="#bfc0c0" fill="none"/>
+  <text x="56" y="697" text-anchor="start" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="600" font-size="14" fill="#2d3142">B4 + B5   轮渡 · Ferries</text><text x="1224" y="697" text-anchor="end" font-family="'Geist', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-weight="500" font-size="12" fill="#4f5d75">沿海航线受风季影响   /   Wind may delay sailings.</text>
+</svg>
+    </div>
+  </figure>
+  <details open id="lines-B">
+    <summary>行程与换乘 · Routes and transfers</summary>
+    <article class="line" id="B1">
+      <b>B1</b>
+      <h3>驿路线<span lang="en" class="eng">Caravan Line</span></h3>
+      <p>岚谷市 → 阿兹兰市 → 白格市<span lang="en" class="eng">Langu → Azran → Whitefield</span><span class="time">6h 15m  /  5h 05m</span></p>
+      <p>阿兹兰站中午换乘走低篷，不用穿过日晒的广场。<span lang="en" class="eng">At Azran change beneath the low awning to avoid the square at noon.</span></p>
+    </article>
+    <article class="line" id="B2">
+      <b>B2</b>
+      <h3>河工线<span lang="en" class="eng">River Line</span></h3>
+      <p>星川市 → 白格市 → 双桥市<span lang="en" class="eng">Hoshikawa → Whitefield → Shuangqiao</span><span class="time">2h 05m  /  3h 15m</span></p>
+      <p>农忙时加挂瓜果车。双桥换船，步行到东桥下的浮码头。<span lang="en" class="eng">Extra produce cars at harvest. For boats at Shuangqiao, walk to the pontoon under the east bridge.</span></p>
+    </article>
+    <article class="line" id="B3">
+      <b>B3</b>
+      <h3>南岸线<span lang="en" class="eng">South Coast Line</span></h3>
+      <p>白格市 → 霓光市 → 临潮市<span lang="en" class="eng">Whitefield → Neonfall → Tidehaven</span><span class="time">2h 50m  /  3h 30m</span></p>
+      <p>夜班剪辑师和码头工轮流把靠窗的椅背放低。<span lang="en" class="eng">Night editors and dockers take turns reclining the window seat.</span></p>
+    </article>
+    <article class="line" id="B4">
+      <b>B4</b>
+      <h3>双桥渡<span lang="en" class="eng">Twin Bridge Ferry</span></h3>
+      <p>双桥市 → 圣维拉市<span lang="en" class="eng">Shuangqiao → San Vela</span><span class="time">7h 30m</span></p>
+      <p>载客也载菜。大风季可能在近岛停一夜。<span lang="en" class="eng">Carries passengers and vegetables. A gale may add a night at an inshore island.</span></p>
+    </article>
+    <article class="line" id="B5">
+      <b>B5</b>
+      <h3>镜海快船<span lang="en" class="eng">Mirror Packet</span></h3>
+      <p>霓光市 → 圣维拉市<span lang="en" class="eng">Neonfall → San Vela</span><span class="time">5h 20m</span></p>
+      <p>多一班早船，带婚礼摄影队，也带冷藏箱。<span lang="en" class="eng">An early sailing for wedding photographers and cold boxes.</span></p>
+    </article>
+  </details>
+</section>
+<footer>
+<p>只列故事中常用的枢纽，沿线另有小站。<span class="eng" lang="en">Selected hubs only. Local stops lie between them.</span></p>
+<a href="#top">回页首 / Top ↑</a>
+</footer>
+</main>
+</body>
+</html>
