@@ -86,3 +86,7 @@ Pages 7–30 have no lettering. Omit balloons, labels, sound effects, numerals, 
 | 格 | 画面、动作与对白 | Panel, action and dialogue |
 | --- | --- | --- |
 | 1 | 大跨页感的单幅。站在鹭背眺望上游。一整片白纸从岸边的楼顶垂到水面。成百只纸风车在屋檐下转动。每只风车都带着一道收纸绳。所有的绳子向下汇进一座老水车。鹭背上收得越来越短的线已经挂上最外面那一道。 | One deep vista from the heron’s back. White paper from the roof of a riverside house down to the water. Hundreds of pinwheels turning under the eaves. Each with a thread for lifting paper. All converging on an old waterwheel. The shortening line aboard Heron has caught the outermost one. |
+
+---
+
+[下一回 / Continue · 逆流赛季 07 · 恰好多了半步 / Racing Upstream 07 · Half a Step to Spare](../hoshikawa/upstream-07.md)
