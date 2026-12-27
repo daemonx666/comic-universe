@@ -110,3 +110,7 @@ Silas can heat his palms. He cannot bring anyone back. The writing uses a fictio
 | 3 | 姚砾「我分不出来。我以前还把我搭档认错过。人没回来。」 | Leo. “I don’t know the sound. I got it wrong about my own partner once. He never came back.” |
 | 4 | 麦青「你分不出来，那就咱俩听两样。」她把那根大勺按上铁门，耳朵贴到勺把一头。 | Qing. “Then let’s listen for two different things.” She puts the ladle against an iron door. Ear to the end of the handle. |
 | 5 | 门里像有人拉长了一口气。更远，窑房里，辛火接住父亲的胳膊，两个人再次走进山中。 | A long intake of breath from the other side. Further in, at the kiln, Ember takes her father’s arm. Together they go into the mountain again. |
+
+---
+
+[下一回 / Continue · 山中有火 07 · 石头里没有影子 / Fire Under the Mountain 07 · No Shadows in Stone](../blackridge/ember-07.md)
