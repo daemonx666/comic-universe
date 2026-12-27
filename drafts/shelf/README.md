@@ -4964,3 +4964,27 @@ First up the stairs wins a place at a surface school. The fastest child reaches 
 银行经理给一名劫匪开了后门。那位劫匪每月来一趟，永远只拿走一块钱。
 
 A bank manager lets a robber in the back way. Once a month. Every time he leaves with a single dollar.
+
+### 584 · [十点四十 · 一班玻璃人 / 10.40 am · The Glass Shift](../shelf/the-glass-shift.md)
+
+棱洞市 / Facet　｜　地底动作 · 辐射变异 / Underground action, radiation mutants
+
+玻璃人罢工第一天，资方派来了一个拿小锤的人。他也来罢工。
+
+First day of the glass people’s strike. Management sends a man with a hammer. He wants to strike too.
+
+### 585 · [十二点 · 国王还在送外卖 / Noon · The King Has Two Deliveries Left](../shelf/king-for-lunch.md)
+
+拱厅市 / Arch Hall　｜　地底政治喜剧 / Underground political comedy
+
+地球上只有一个国家。拱厅市还有个国王，主要工作是每年咬一口煤。今天那块煤说话了。
+
+One country on Earth. Arch Hall still has a king. Once a year he takes a bite of coal. Today the coal talks back.
+
+### 586 · [十四点四十 · 叫醒石像 / 2.40 pm · Wake the Statues](../shelf/fourteen-forty-wake-up.md)
+
+侧墙市 / Sidewall　｜　地底格斗 · 超人系 / Underground fighting, superhuman
+
+拳王退役十年，开了家给人叫醒午觉的店。城里一百零八尊石像今天约了同一个钟点。
+
+Ten years after retiring the champion wakes people from naps for a living. All 108 statues in town have booked the same minute.
