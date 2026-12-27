@@ -159,3 +159,7 @@ Picture coming through. Eighteen had parked right beside the school. Thirty-Seve
 「我给它们认了一百多个人。你要不要也来认一认？」
 
 “Introduced them to a hundred people already. Want to meet some too?”
+
+---
+
+[下一回 / Continue · 城市怪兽保育员 Ⅶ · 斑马线游到了对岸 / The City Monster Keepers VII · The Crossing Swims Across](../shelf/where-the-zebras-swim.md)
