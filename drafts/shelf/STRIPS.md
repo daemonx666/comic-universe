@@ -2,9 +2,19 @@
 
 [草稿区 / Drafts](../README.md) · [新作书架 / Story shelf](README.md) · [角色检索 / Find a character](FINDER.md)
 
-212 则，848 格。每则从第 1 格读到第 4 格。左右栏是同一格的中文和英文。全部为非正史文字脚本。
+213 则，852 格。每则按 1 至 4 的顺序阅读，左右栏分别为中文和英文。全为非正史草稿，第 591 篇附四格画稿。
 
-212 strips and 848 panels. Read each numbered strip from 1 to 4. Chinese and English describe the same panel. All are non-canon scripts.
+213 strips and 852 panels. Read each numbered strip from 1 to 4. Chinese and English describe the same panel. All are non-canon drafts. Entry 591 includes the illustrated page.
+
+## 画稿 / Illustrated strip
+
+### [591 · 末日迟到的人 / Late for the End of the World](late-for-the-end.md)
+
+早湾市 / Dawnport　｜　[查看四格原图 / Full page](late-for-the-end.png)
+
+午夜前，报时人举起了宣告世界末日的木槌。披风忽然一沉。
+
+At midnight the keeper raises the mallet that will end the world. Something tugs at his cloak.
 
 ## 第一次试读 / Three starting points
 
