@@ -147,3 +147,7 @@ April showed me what lay in the water by her foot.
 一个包了许多层黑纸的玻璃匣。里头鲜活的一只眼睛，隔着银色的斑点，朝着我眨了眨。
 
 A glass case wrapped in black paper. From inside the silver flecks a living eye blinked at me.
+
+---
+
+[下一回 / Continue · 没有通缉照的人 Ⅶ · 临时字幕员 / No Picture on the Poster VII · The Relief Captioner](../shelf/somebody-blinked.md)
