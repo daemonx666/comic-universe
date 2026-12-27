@@ -63,7 +63,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **转校生来自地外 / Our Transfer Student Is from Space**　[531](../shelf/desk-for-one.md) → [532](../shelf/absent-with-lid-open.md) → [533](../shelf/serve-on-my-back.md) → [534](../shelf/family-seating.md) → [535](../shelf/everything-with-a-leg.md) → [536](../shelf/green-table-speaks.md) → [537](../shelf/thirty-six-season-tickets.md) → [538](../shelf/cone-doubles.md) → [539](../shelf/nobody-moves-the-desk.md) → [540](../shelf/four-paces-home.md)
 - **市民来电 / Calls from the Public**　[541](../shelf/horns-at-the-lights.md) → [542](../shelf/an-apology-bought-in-bulk.md) → [543](../shelf/room-for-a-violin.md) → [544](../shelf/a-vote-against-me.md) → [545](../shelf/tail-number-seventeen.md) → [546](../shelf/the-seventh-receiver.md) → [547](../shelf/organ-up-six-flights.md) → [548](../shelf/trains-before-the-whistle.md) → [549](../shelf/please-let-me-in.md) → [550](../shelf/a-stop-called-here.md)
 - **零号病区的访客 / Visitors to Ward Zero**　[551](../shelf/bring-back-a-hand.md) → [552](../shelf/one-bowl-too-many.md) → [553](../shelf/a-horse-in-the-windpipe.md) → [554](../shelf/get-your-shoes-on.md) → [555](../shelf/names-you-only-hear-at-home.md) → [556](../shelf/before-the-next-knock.md) → [557](../shelf/the-light-on-his-face.md) → [558](../shelf/a-finger-in-the-paint.md) → [559](../shelf/the-man-in-the-jacket.md) → [560](../shelf/two-different-sizes.md)
-- **城市怪兽保育员 / The City Monster Keepers**　[571](../shelf/keeper-of-the-small-end.md) → [572](../shelf/faster-than-a-streetlight.md) → [573](../shelf/vanguard-comes-to-school.md)
+- **城市怪兽保育员 / The City Monster Keepers**　[571](../shelf/keeper-of-the-small-end.md) → [572](../shelf/faster-than-a-streetlight.md) → [573](../shelf/vanguard-comes-to-school.md) → [574](../shelf/the-missing-page-of-the-field-guide.md) → [575](../shelf/pillion.md) → [576](../shelf/live-cargo.md)
 
 <a id="vol-01"></a>
 
@@ -4880,3 +4880,27 @@ Number Thirty-Seven keeps a secret in his mouthguard. At every crossing somethin
 十年前，大芬从极光电站里抱出来的幸存者，当上了这座城最后一名怪兽猎手。
 
 The man Fenn carried alive out of the Aurora plant ten years ago became the city’s last monster hunter.
+
+### 574 · [城市怪兽保育员 Ⅳ · 第十九页，有人在背面画画 / The City Monster Keepers IV · Somebody Drew on Page Nineteen](../shelf/the-missing-page-of-the-field-guide.md)
+
+高架市 / Hightrestle　｜　怪兽冒险 · 缺页 / Kaiju adventure, field notes
+
+去年那本图谱还在。背面画了三百多颗不属于同一张嘴的牙。
+
+Last year’s field guide survives. On the back, three hundred teeth that don’t belong to the same mouth.
+
+### 575 · [城市怪兽保育员 Ⅴ · 你坐后边 / The City Monster Keepers V · You Ride Pillion](../shelf/pillion.md)
+
+高架市 / Hightrestle　｜　怪兽冒险 · 两人载具 / Kaiju adventure, a ride for two
+
+一条街的重量全压在大芬左膝盖上。乌娜蹲下去，替她把一张很小的东西贴上去。
+
+The weight of a street on Fenn’s left knee. Una kneels to stick something very small on it.
+
+### 576 · [城市怪兽保育员 Ⅵ · 不收空车 / The City Monster Keepers VI · No Empty Lorries](../shelf/live-cargo.md)
+
+高架市 / Hightrestle　｜　怪兽冒险 · 猎手 / Kaiju adventure, the hunter
+
+戴雷在驾驶室里给自己的十七位司机讲完了两条规矩。第三条，他打算等车开远了再讲。
+
+Ray gives his seventeen drivers two rules from the cab. He’ll wait until they’re well clear of town to tell them the third.

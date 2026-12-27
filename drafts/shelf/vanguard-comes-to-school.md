@@ -169,3 +169,7 @@ He didn’t. It came up by itself.
 「我两手摸到的是牙齿。后面两只也是。从我们脚下到西边公园，隔三四米就有一颗。有人把老夏给叫醒了。」
 
 “Teeth under my hands. Back hands too. One every few metres, all the way to the west park. Somebody’s woken Summer up.”
+
+---
+
+[下一回 / Continue · 城市怪兽保育员 Ⅳ · 第十九页，有人在背面画画 / The City Monster Keepers IV · Somebody Drew on Page Nineteen](../shelf/the-missing-page-of-the-field-guide.md)
