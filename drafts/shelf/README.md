@@ -4311,3 +4311,27 @@ Mori married three times on Earth. All three husbands were allergic to her. The 
 省长有个特权。他只要当众跪下，周围的人就要替他承受膝盖落地的那一下。换届前三天，他把地毯全撤了。
 
 The governor has one privilege. When he kneels in public, the people present take the impact for him. Three days before the handover he has every carpet removed.
+
+### 507 · [狼要穿小鞋 / Little Shoes for a Wolf](../shelf/wolf-in-little-shoes.md)
+
+白杉市 / Silverpine　｜　反派起源 · 变异童话 / A villain’s beginning, a mutant fairy tale
+
+第一次变成狼，姬望叼着自己的小鞋敲了敲家门。二十七年后她又回来了一次。开门的还是她妈妈。
+
+The first time Kit turned into a wolf she went home with her shoes in her teeth. Twenty-seven years later she knocked again. Her mother still answered.
+
+### 508 · [本场由我妹妹执法 / My Sister Has the Whistle](../shelf/my-sister-the-referee.md)
+
+湖轮市 / Wheelwater　｜　反派起源 · 街头动作 / A villain’s beginning, street action
+
+一条街上的醉鬼有个约定，打架不用超能力。最守规矩的那个长年坐在酒吧门口，把脱下来的超能力都抱在怀里。
+
+The drunks on one street settle their differences without powers. The most law-abiding man sits outside the pub with everybody’s discarded powers in his lap.
+
+### 509 · [今天我把晚霞扣下了 / Tonight I Kept the Sunset](../shelf/little-sun-for-supper.md)
+
+砂镜市 / Sandglass　｜　反派起源 · 天文科幻 / A villain’s beginning, planetary science fiction
+
+继承父亲的天文台那晚，谢桥第一次明白，沙漠上最漂亮的红日是从什么地方借来的。她没有如期归还。
+
+The night she inherits an observatory, Jo Shea discovers where the best red sun in the desert comes from. She keeps it past its due time.
