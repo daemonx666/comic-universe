@@ -2,9 +2,9 @@
 
 [草稿区 / Drafts](../README.md) · [新作书架 / Story shelf](README.md) · [角色检索 / Find a character](FINDER.md)
 
-152 则，608 格。每则从第 1 格读到第 4 格。左右栏是同一格的中文和英文。全部为非正史文字脚本。
+212 则，848 格。每则从第 1 格读到第 4 格。左右栏是同一格的中文和英文。全部为非正史文字脚本。
 
-152 strips and 608 panels. Read each numbered strip from 1 to 4. Chinese and English describe the same panel. All are non-canon scripts.
+212 strips and 848 panels. Read each numbered strip from 1 to 4. Chinese and English describe the same panel. All are non-canon scripts.
 
 ## 第一次试读 / Three starting points
 
@@ -211,3 +211,89 @@ One coin keeps a whole dragon out of her mug. Hero, villain and auditor set off 
 英雄互助社第一次集体休息。有人去约会，有人洗澡，只有巨兽还在城里找一只大一点的杯子。
 
 First office break in Hero Mutual history. A date, a bath and a kaiju looking for a bigger cup.
+
+## 转校生来自地外 / Our Transfer Student Is from Space
+
+唱松市校报社记录了小满在地球的第一个学期。六十则按故事顺序读。只有四步的距离，记住谁替她走了第五步。
+
+The Singing Pine school paper follows Mimi’s first term on Earth. Read these sixty strips in order. She gets four steps. Watch who takes the fifth.
+
+### [531 · 转校生来自地外 01 · 新同学坐哪儿 / Our Transfer Student Is from Space 01 · Find Her a Seat](../shelf/desk-for-one.md)
+
+唱松市 / Singing Pine　｜　6 则 / strips
+
+老师为新同学搬来一把椅子。新同学坚持想要一块折起来的硬纸片。
+
+Teacher gets the new student a chair. The new student is holding out for a folded bit of cardboard.
+
+### [532 · 转校生来自地外 02 · 盖子打开算缺席吗 / Our Transfer Student Is from Space 02 · Does an Open Lid Count as Absent?](../shelf/absent-with-lid-open.md)
+
+唱松市 / Singing Pine　｜　6 则 / strips
+
+上课第一天，贾成章举手举报，有人把答案写在同学身上。
+
+On the first day Jules reports that somebody has written answers on a fellow student.
+
+### [533 · 转校生来自地外 03 · 双打还差一张桌 / Our Transfer Student Is from Space 03 · Doubles, One Table Short](../shelf/serve-on-my-back.md)
+
+唱松市 / Singing Pine　｜　6 则 / strips
+
+校队相中了会跑的课桌。小满看中了一张从来不跑的乒乓球台。
+
+The school team has its eye on a running desk. Mimi has eyes for a stationary ping-pong table.
+
+### [534 · 转校生来自地外 04 · 家长请坐 / Our Transfer Student Is from Space 04 · Please Be Seated](../shelf/family-seating.md)
+
+唱松市 / Singing Pine　｜　6 则 / strips
+
+开家长会那天，邱老师的座位表上多了一列直径。
+
+For parents’ evening Wendy adds a column to her seating plan. Diameter.
+
+### [535 · 转校生来自地外 05 · 旧货换新锅 / Our Transfer Student Is from Space 05 · Trade in Your Old Stuff](../shelf/everything-with-a-leg.md)
+
+唱松市 / Singing Pine　｜　6 则 / strips
+
+校庆义卖，旧货商出价买小满的腿。他还不知道自己是第几位。
+
+At the school fundraiser a dealer bids for Mimi’s legs. He has no idea where he stands in the queue.
+
+### [536 · 转校生来自地外 06 · 前辈开口了 / Our Transfer Student Is from Space 06 · The Old Timer Speaks](../shelf/green-table-speaks.md)
+
+唱松市 / Singing Pine　｜　6 则 / strips
+
+大价钱买回来的球台，到家后一动不动。庞老板特地请来一位翻译。
+
+The dealer’s expensive new table won’t budge. He sends for an interpreter.
+
+### [537 · 转校生来自地外 07 · 三十六张终身票 / Our Transfer Student Is from Space 07 · Thirty-Six Lifetime Passes](../shelf/thirty-six-season-tickets.md)
+
+唱松市 / Singing Pine　｜　6 则 / strips
+
+小满有一位参加过十七届星际运动会的舅舅。给他颁奖那次，有三十六个人同时站了起来。
+
+Mimi’s uncle is a veteran of seventeen Interplanetary Games. Thirty-six people stood up to let him receive his medal.
+
+### [538 · 转校生来自地外 08 · 松塔混双 / Our Transfer Student Is from Space 08 · Mixed Doubles with Pine Cones](../shelf/cone-doubles.md)
+
+唱松市 / Singing Pine　｜　6 则 / strips
+
+有三十六个座位和三十七名观众，谁来跑最后一棒？
+
+Thirty-six seats. Thirty-seven spectators. Who’ll run the last leg?
+
+### [539 · 转校生来自地外 09 · 不要搬动课桌 / Our Transfer Student Is from Space 09 · Please Leave This Desk Alone](../shelf/nobody-moves-the-desk.md)
+
+唱松市 / Singing Pine　｜　6 则 / strips
+
+学校要给英雄立雕像。小满把雕像推到教室替自己上早自习。
+
+The school honours Mimi with a statue. She sends it to morning study in her place.
+
+### [540 · 转校生来自地外 10 · 离你四步 / Our Transfer Student Is from Space 10 · Four Paces from You](../shelf/four-paces-home.md)
+
+唱松市 / Singing Pine　｜　6 则 / strips
+
+一个学期结束，校报摄影师终于学会了给小满拍照。照片上有两个她，只有一个位置。
+
+At the end of term the school photographer learns how to take Mimi’s picture. Two of her share a single seat.
