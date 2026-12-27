@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40) · [寂静之城 · 逐格版 / City of Silence · Panel script](#vol-41) · [岚谷 · 云上的地址 / Langu · Address Above the Clouds](#vol-42) · [双桥 · 第三张脸 / Shuangqiao · A Third Face](#vol-43) · [格兰维尔 · 禁书修复室 / Granville · The Banned Book Bindery](#vol-44) · [霓光 · 夜间重播 / Neonfall · Late Repeat](#vol-45) · [诺斯维克 · 冬日来电 / Northwick · Winter Call](#vol-46) · [圣维拉 · 漂流旅店 / San Vela · Hotel Adrift](#vol-47) · [黑岩 · 山中有火 / Blackridge · Fire Under the Mountain](#vol-48) · [星川 · 逆流赛季 / Hoshikawa · Racing Upstream](#vol-49)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40) · [寂静之城 · 逐格版 / City of Silence · Panel script](#vol-41) · [岚谷 · 云上的地址 / Langu · Address Above the Clouds](#vol-42) · [双桥 · 第三张脸 / Shuangqiao · A Third Face](#vol-43) · [格兰维尔 · 禁书修复室 / Granville · The Banned Book Bindery](#vol-44) · [霓光 · 夜间重播 / Neonfall · Late Repeat](#vol-45) · [诺斯维克 · 冬日来电 / Northwick · Winter Call](#vol-46) · [圣维拉 · 漂流旅店 / San Vela · Hotel Adrift](#vol-47) · [黑岩 · 山中有火 / Blackridge · Fire Under the Mountain](#vol-48) · [星川 · 逆流赛季 / Hoshikawa · Racing Upstream](#vol-49) · [阿兹兰 · 日落之前 / Azran · Before Sundown](#vol-50)
 
 ## 连载顺序 / Reading order
 
@@ -58,6 +58,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **漂流旅店 / Hotel Adrift**　[461](../san-vela/adrift-01.md) → [462](../san-vela/adrift-02.md) → [463](../san-vela/adrift-03.md) → [464](../san-vela/adrift-04.md) → [465](../san-vela/adrift-05.md) → [466](../san-vela/adrift-06.md) → [467](../san-vela/adrift-07.md) → [468](../san-vela/adrift-08.md) → [469](../san-vela/adrift-09.md) → [470](../san-vela/adrift-10.md)
 - **山中有火 / Fire Under the Mountain**　[471](../blackridge/ember-01.md) → [472](../blackridge/ember-02.md) → [473](../blackridge/ember-03.md) → [474](../blackridge/ember-04.md) → [475](../blackridge/ember-05.md) → [476](../blackridge/ember-06.md) → [477](../blackridge/ember-07.md) → [478](../blackridge/ember-08.md) → [479](../blackridge/ember-09.md) → [480](../blackridge/ember-10.md)
 - **逆流赛季 / Racing Upstream**　[481](../hoshikawa/upstream-01.md) → [482](../hoshikawa/upstream-02.md) → [483](../hoshikawa/upstream-03.md) → [484](../hoshikawa/upstream-04.md) → [485](../hoshikawa/upstream-05.md) → [486](../hoshikawa/upstream-06.md) → [487](../hoshikawa/upstream-07.md) → [488](../hoshikawa/upstream-08.md) → [489](../hoshikawa/upstream-09.md) → [490](../hoshikawa/upstream-10.md)
+- **日落之前 / Before Sundown**　[491](../azran/sundown-01.md) → [492](../azran/sundown-02.md) → [493](../azran/sundown-03.md)
 
 <a id="vol-01"></a>
 
@@ -4174,3 +4175,31 @@ Mio walks into the paper shop to find her father working on a very long explanat
 昨天那一千二百四十个字没读给谁听。今天父亲要说的两行字，商会的人等了他很久。
 
 Nobody heard yesterday’s twelve hundred and forty words. The guild waits a long time for the two lines Masaru has brought today.
+
+<a id="vol-50"></a>
+
+## 50　阿兹兰 · 日落之前 / Azran · Before Sundown
+
+### 491 · [日落之前 01 · 七双鞋 / Before Sundown 01 · Seven Pairs of Shoes](../azran/sundown-01.md)
+
+阿兹兰市 / Azran　｜　阿兹兰第二案 · 沙漠劫持 / Azran II, a desert ransom · P01–04 · 20 格 / 20 panels
+
+阿兹兰有一种跳舞的规矩。新娘不肯迈第一步，就请一个会跳舞的人陪她。今天第一步有七个人抢着迈。
+
+Azran custom. If a bride is shy of taking the first step, a dancer takes it with her. Today seven people insist on leading.
+
+### 492 · [日落之前 02 · 从这里拆开 / Before Sundown 02 · Cut Here](../azran/sundown-02.md)
+
+阿兹兰市 / Azran　｜　阿兹兰第二案 · 沙漠劫持 / Azran II, a desert ransom · P05–08 · 20 格 / 20 panels
+
+一条狗只敢踩黑色的地方。莱拉只要给它的路拆开一道口子，七个人就都能停下来。她以为是这样。
+
+The dogs will only step on shade. Open a gap in the road and all seven people can stop. At least that’s what Layla thinks.
+
+### 493 · [日落之前 03 · 称得出吗 / Before Sundown 03 · What Does It Weigh?](../azran/sundown-03.md)
+
+阿兹兰市 / Azran　｜　阿兹兰第二案 · 沙漠劫持 / Azran II, a desert ransom · P09–12 · 20 格 / 20 panels
+
+六柄伞上秤，两家钱庄关门。贾利勒从秤底摸到了第七个东西。
+
+Six parasols on the scales. Two counting houses bolt their doors. Then Jalil discovers a seventh item under the pan.

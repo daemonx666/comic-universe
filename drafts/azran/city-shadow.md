@@ -253,3 +253,7 @@ Sun slips beneath the dunes. Thousands of window shadows slip their stitches and
 | 1 | 第二天清晨。萨米尔提着一只陶罐，老老实实排在队尾。他比篷子高半个头。 | Next morning Samir queues with a clay jar. Half a head too tall. |
 | 2 | 莱拉往旁边挪了半步。他弯下腰，站进她让出来的那块阴凉。 | Layla moves half a step. He ducks into the shade she makes room for. |
 | 3 | 她递过去一根针。「这回我付你工钱。先替我把这里缝高一点。」 | She offers a needle. “I’ll pay you this time. Start by letting this bit up.” |
+
+---
+
+[阿兹兰第二案 / Azran II · 日落之前 01 · 七双鞋 / Before Sundown 01 · Seven Pairs of Shoes](../azran/sundown-01.md)

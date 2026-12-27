@@ -125,3 +125,7 @@ Final panel. Grown Layla empties buttons from her sewing basket. At the bottom a
 ---
 
 [同城故事 / City story](README.md) · [另一篇 / Companion · 日食那天，影子没有回来 / When the Shadows Stayed Out](eclipse.md)
+
+---
+
+[阿兹兰第二案 / Azran II · 日落之前 01 · 七双鞋 / Before Sundown 01 · Seven Pairs of Shoes](../azran/sundown-01.md)

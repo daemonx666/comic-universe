@@ -123,3 +123,7 @@ Lanky 23-year-old man with black curls, brick-red vest, carrying a rolled blue-s
 ---
 
 [地方传说 / Local legend · 元年异闻 · 正午留一盏灯 / Year One · Leave a Lamp at Noon](../azran/year-one.md)
+
+---
+
+[阿兹兰第二案 / Azran II · 日落之前 01 · 七双鞋 / Before Sundown 01 · Seven Pairs of Shoes](../azran/sundown-01.md)
