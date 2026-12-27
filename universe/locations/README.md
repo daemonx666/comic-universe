@@ -9,19 +9,37 @@
 In Tidehaven the first service might be a ferry, a shift bus or a train over the pass. In Langu it usually means the one lift that can take two full baskets of greens.
 
 <a id="world-map"></a>
-## 地球共同体世界地图 / World map
+## 六大洲与中央海 / The Six Continents and the Central Sea
 
-[![地球历 217 年全国地形、13 地区界与 150 城 / Earth Year 217, relief, 13 regions and 150 cities](world-map.jpg)](world-map.jpg)
+[![地球历 217 年，六洲、中央海、千帆群岛、13 地区界与 150 城 / Earth Year 217, six continents, the Central Sea, the Thousand Sails, 13 regions and 150 cities](world-map.jpg)](world-map.jpg)
 
-[高清原图 / Full map · 6400 × 4400](world-map.jpg) · [离线地图与双语索引 / Offline map and bilingual index](world-map.html) · [150 城原稿出处 / Gazetteer](atlas.md)
+[高清原图 / Full map · 6400 × 4400](world-map.jpg) · [可搜索的离线地图 / Searchable offline map](world-map.html) · [150 城地名册 / Gazetteer](atlas.md) · [旧版单大陆图 / Earlier single-continent draft](https://github.com/daemonx666/comic-universe/blob/9b12a575e3b47f247a983a60696d8935d9fd6835/universe/locations/world-map.jpg)
 
-**从 E3 到 H4。** 找到 E3 的星标朗山城，顺河向东，经过格兰维尔市，就能在 H4 的河口看到橘红双圈标出的临潮市。向南越过镜海区，在 H6 的岛链里找圣维拉市。下载上方 HTML 文件后，用浏览器打开即可按中英文地名或图格搜索、拖动、缩放和打印。点选城市可看原稿线索。查车船用时请看[行程表](#routes)。
+**从 H2 到 I3。** 从星标朗山城顺河东下，过格兰维尔市，到河口就能认出临潮市的橘红双圈。想去 H6 的圣维拉，可以从 J5 的霓光市搭镜海快船，也可以到 F6 的双桥市赶渡船。六个深蓝色洲名沿中央海的海岸排列。
 
-**From E3 to H4.** Start at the star in E3, Mount Clarion. Follow the river east through Granville to the orange rings of Tidehaven at the estuary in H4. Look south past the Mirror Coast for San Vela in the islands of H6. Download the HTML file and open it in a browser to search by either name or grid square, pan, zoom and print. Select a city for a detail from the drafts. For travel times see the [timetable](#routes).
+**From H2 to I3.** Start at the star in Mount Clarion. Follow the river east through Granville to the orange rings of Tidehaven at the estuary. For San Vela in H6, take the Mirror Packet from Neonfall in J5 or the ferry from Shuangqiao in F6. The six dark blue continent names follow the shores of the Central Sea.
 
-**设定草案。** 地区归属与中英文名称沿用地名册。海岸、区界走向、地形细节、水域名称和具体城址为本图提案。图格只供检索。地下标记按地表方位或往来关系落图，空心菱形只标方位，详见[地下通行](../people/README.md#below)。
+从北面顺时针绕行一圈。洲名标地理位置，区、州、省是同级行政区。东南的千帆群岛单列为岛群。
 
-**Setting draft.** Names and regional groupings follow the gazetteer. Coastlines, boundary courses, terrain details, water names and precise city positions are proposed here. Grid squares serve as a finder. Underground symbols show a surface bearing or a point of contact. An open diamond marks a bearing only. See [access below ground](../people/README.md#below).
+Start in the north and follow the coast clockwise. Continents are geographic names. Regions, states and provinces form one administrative tier. The Thousand Sails are a separate archipelago to the southeast.
+
+| 地理分区 / Geography | 位置 / Bearing | 行政区 / Regions | 城市 / Cities | 从海上看 / From the sea |
+| --- | --- | --- | ---: | --- |
+| 霜冠洲 / Frostcrown | 北 / N | [北灯州 / Northlight](#northlight) · [北原区 / Northmoor](#northmoor) | 17 | 穿过冰弧列岛，雪线底下才露出海湾。<br>Past the Icebow Isles, fjords appear below the snow line. |
+| 晨岬洲 / Avelis | 东北 / NE | [格兰维尔州 / Granville](#granville) · [东澜区 / Donglan](#donglan) | 30 | 西南角是叠泉山口，东岸船坞排到河口。<br>Wellspring Pass rises in the southwest. Shipyards line the eastern estuary. |
+| 雨弦洲 / Veyra | 东南 / SE | [河织州 / Loomwater](#loomwater) · [镜海区 / Mirror Coast](#mirror) | 25 | 越过落珠群岛，西岸水网一路通到东岸片场。<br>Beyond the Pearldrop Isles, channels lead from the west to the studios on the east coast. |
+| 穗原洲 / Sorelia | 南 / S | [南平原区 / South Plains](#plains) · [赤湾州 / Chiwan](#chiwan) | 23 | 从麦田下来的河水在赤湾分成几支。<br>Rivers from the wheat fields fan out into the Chiwan delta. |
+| 赭风洲 / Oradan | 西南 / SW | [西岭省 / Xiling](#xiling) · [沙海省 / Sandsea](#sandsea) | 23 | 过琥珀海峡，先见白盐泽，再见高原雪峰。<br>Cross Amber Strait for white salt pans backed by snowy peaks. |
+| 松脊洲 / Keldren | 西北 / NW | [西北林省 / Northwest Forests](#forests) · [铁脊省 / Ironspine](#ironspine) | 19 | 雾帆群岛外能闻到树脂，南岸入夜可见炉火。<br>Resin drifts past the Mistveil Isles. Furnaces glow on the southern shore at night. |
+| 千帆群岛 / Thousand Sails Islands | 东南暖海 / Warm southeastern waters | [千帆州 / Thousand Sails](#sails) | 13 | 两道弧形岛链，礁湖里停着水上巴士。<br>Two island arcs shelter lagoons full of water buses. |
+
+下载 HTML 后用浏览器打开。点洲名看所属地区，或搜中英文地名与图格。点城市可看原稿线索，查车船用时请看[行程表](#routes)。
+
+Download the HTML file and open it in a browser. Select a continent to see its regions or search by either name or grid square. Select a city for a detail from the drafts. See the [timetable](#routes) for travel times.
+
+**设定草案。** 城市双名与行政归属沿用地名册。洲名、海岸走向、地形、岛链、具体城址及跨海工程均为本图提案。图格只供检索，不能换算里程。空心菱形只标地下方位。详见[地下通行](../people/README.md#below)。
+
+**Setting draft.** City names and administrative groupings follow the gazetteer. Continent names, coastlines, terrain, island arcs, precise sites and sea crossings are proposals. Grid squares locate places and have no fixed distance. An open diamond marks an underground bearing only. See [access below ground](../people/README.md#below).
 
 <sub>制图依据为本仓库的地区、行程、族群和城市资料。Codex 辅助绘制原创地形、编排双语地名和制作离线索引，待人工审定。 / Based on this repository’s regions, routes, peoples and city notes. Codex assisted with original terrain, bilingual lettering and the offline index. Pending editorial review. [CC BY-NC-SA 4.0](../../LICENSE)</sub>
 
@@ -61,6 +79,10 @@ Regions, states and provinces share one tier. Hubs are convenient interchanges, 
 
 Two-way passenger services. Figures give elapsed travel time per leg, excluding stops and transfers. A direct service does not imply a shared border. Local trains, airfields and freight corridors also exist. No border checks.
 
+**跨海车次。** A1、A2、A3 分别在北原以西、铁脊以南、北原东南穿越海峡。A5 从叠泉翻过山口，入海底隧道，沿星桥列岛下方的岩脊进入西岭。B1 经琥珀海峡，B2 经飞燕群岛，B3 从穗原洲到雨弦洲，再经落珠群岛到晨岬洲。跨海段计入原车程，乘客留在车上。B4、B5 仍是客船。
+
+**Sea crossings.** A1 crosses west of Northmoor, A2 south of Ironspine and A3 southeast of Northmoor. Beyond Wellspring Pass the A5 dives under the Central Sea, following the rock ridge under the Starbridge Isles into Xiling. B1 crosses Amber Strait, B2 passes the Petrel Isles and B3 runs from Sorelia to Veyra and on past the Pearldrop Isles to Avelis. Through passengers stay on board. All crossing times are included. B4 and B5 remain boat services.
+
 <a id="north"></a>
 ### 北部、山口与东岸 / North, pass and east coast
 
@@ -70,7 +92,7 @@ Two-way passenger services. Figures give elapsed travel time per leg, excluding 
 | A2 铁脊线<br>Ironspine Line | 白桦市 → 黑岩市 → 岚谷市<br>Whitebirch → Blackridge → Langu | 3h 35m<br>3h 10m | 林场枕木南下，空车把修好的刀具和矿灯带回。夜间货运优先。<br>Sleepers south. Repaired tools and mine lamps back. Freight gets priority at night. |
 | A3 议会线<br>Assembly Line | 北阙市 → 朗山城 → 格兰维尔市 → 临潮市<br>Northgate → Mount Clarion → Granville → Tidehaven | 3h 40m<br>1h 15m<br>4h 30m | 跨日的票写到站日。朗山城下车办事，去格兰维尔看戏只需再坐一站快车。<br>Tickets mark the arrival date. Get off at Mount Clarion for government business or stay aboard one more express stop for theatre. |
 | A4 山泉支线<br>Spring Branch | 朗山城 → 叠泉市<br>Mount Clarion → Wellspring | 2h 25m | 首都往山口的换乘车。随车字幕先报叠泉的两个叫法。<br>A connection from the capital to the pass. Both local names for Wellspring appear on board. |
-| A5 临潮线<br>Tidehaven Line | 临潮市 → 叠泉市 → 岚谷市<br>Tidehaven → Wellspring → Langu | 1h 50m<br>2h 20m | 叠泉以西过山口，从东澜进西岭。图只标换乘站，小站照停。<br>West of Wellspring the pass leads from Donglan into Xiling. Local stops run between the hubs on the diagram. |
+| A5 临潮线<br>Tidehaven Line | 临潮市 → 叠泉市 → 岚谷市<br>Tidehaven → Wellspring → Langu | 1h 50m<br>2h 20m | 叠泉以西过山口，列车经星桥列岛下的海底隧道进入西岭。图只标换乘站，小站照停。<br>West of Wellspring the train crosses the pass and takes the undersea tunnel beneath the Starbridge Isles into Xiling. Local stops run between the hubs on the diagram. |
 
 <a id="south"></a>
 ### 南部平原与岛路 / Southern plains and islands
@@ -94,9 +116,9 @@ Two-way passenger services. Figures give elapsed travel time per leg, excluding 
 
 **盐风进了洗衣店 / Salt in the laundry** · [地名册 / Places](atlas.md#donglan) · [街区走读 / On foot](streets.md#tidehaven)
 
-大陆东缘的河口、内湖和造船带。东边出海，往西经叠泉过山，南下沿海到镜海。大型修船订单留在临潮，二手机件在铆江再过一次秤，老船票最后常落到照港的相册里。
+晨岬洲东缘的河口、内湖和造船带。东边出海，往西经叠泉过山，南下穿过落珠群岛到镜海。大型修船订单留在临潮，二手机件在铆江再过一次秤，老船票最后常落到照港的相册里。
 
-Shipyards line the eastern estuaries and inland lakes. Westbound trains climb past Wellspring. The coast runs south to Mirror Coast. Tidehaven gets the repair contracts, Rivermark weighs the used parts and Flashwater puts old tickets in albums.
+Shipyards line the eastern estuaries and inland lakes of Avelis. Westbound trains climb past Wellspring. Southbound trains cross the strait by the Pearldrop Isles to the Mirror Coast. Tidehaven gets the repair contracts, Rivermark weighs the used parts and Flashwater puts old tickets in albums.
 
 普通话、港口方言和船工手势轮流上场。铁蓝雨衣缀橙色补丁，早市卖虾皮米浆和梅渍萝卜。「今天几格？」问的是水没过了几级台阶。退潮露出最老刻线那天，渡船为刚学会走路的孩子空出头排。
 
@@ -111,9 +133,9 @@ Night crews berth by sound. Shift families need quiet. Before fitting new kit, v
 
 **门牌上写高度 / Addresses with altitude** · [地名册 / Places](atlas.md#xiling) · [街区走读 / On foot](streets.md#langu)
 
-大陆西部，峡谷切开了高原。北接铁脊，南边的驮道进沙海。钢索、耐寒果树和索道检修养活三代人。谷底租金低，出一趟门的开销却可能比饭还贵。
+赭风洲北部，峡谷切开了高原。向北隔海峡望见铁脊，南边的驮道进沙海。钢索、耐寒果树和索道检修养活三代人。谷底租金低，出一趟门的开销却可能比饭还贵。
 
-Gorges cut the western plateau between Ironspine and Sandsea. Cable making, hardy orchards and lift maintenance feed three generations. Rent is cheap on the valley floor. Going out can cost more than lunch.
+Gorges cut the high plateau of northern Oradan. Ironspine lies across the strait to the north, and pack trails lead south into Sandsea. Cable making, hardy orchards and lift maintenance feed three generations. Rent is cheap on the valley floor. Going out can cost more than lunch.
 
 普通话和几支山地方言都用得上，隔谷靠手语和布旗。湿石发青，吊篮漆成蛋黄。初春过「换篮日」，山上送蒸荞糕，谷底回一篮酸汤和磨好的刀。
 
@@ -145,9 +167,9 @@ Mind a stall for someone and you earn a wage. Sign for them and the terms change
 
 **钟声停了才开后台 / Backstage after the bells** · [地名册 / Places](atlas.md#granville) · [街区走读 / On foot](streets.md#granville)
 
-中部石灰岩河谷，往北到北原，顺流向东进东澜。格兰维尔市做纸、修剧场、管遗产拍卖。上游朗山城是国家首都，文书与演员常挤同一节末班车。
+晨岬洲西部的石灰岩河谷，西北渡海到北原，顺流向东进东澜。格兰维尔市做纸、修剧场、管遗产拍卖。上游朗山城是国家首都，文书与演员常挤同一节末班车。
 
-A central limestone valley. North to Northmoor, east downriver to Donglan. Granville makes paper, restores theatres and auctions estates. Upstream is Mount Clarion, the national capital. Clerks and actors squeeze into the same last carriage.
+A limestone valley in western Avelis. Cross the strait northwest to Northmoor or follow the river east to Donglan. Granville makes paper, restores theatres and auctions estates. Upstream is Mount Clarion, the national capital. Clerks and actors squeeze into the same last carriage.
 
 法语、英语和议会通译员带回的各种话都能在石廊听见。墨紫天鹅绒、铜钥匙、洋葱清汤。换锁周，房东把旧钥匙挂到广场，孩子拿去拓印，不得带走原件。
 
@@ -230,9 +252,9 @@ Owners collect safety bonuses. A casual worker needs a tag even to count. When a
 
 **家家有一只不同的齿轮 / A different gear in every house** · [地名册 / Places](atlas.md#loomwater) · [街区走读 / On foot](streets.md#hoshikawa)
 
-南平原北缘的水网，沿支流到星川的钟表作坊和素川的窑，再沿河向东转运到镜海。陶瓷、细钢丝和修理学徒同坐一条慢船。双眠市的店铺还有一扇朝下开的门。
+雨弦洲西岸河网密布。沿支流可到星川的钟表作坊和素川的窑，再顺河向东转运到镜海。陶瓷、细钢丝和修理学徒同坐一条慢船。双眠市的店铺还有一扇朝下开的门。
 
-Waterways along the north edge of the South Plains connect Hoshikawa watch shops and Glazeford kilns to Mirror Coast. Ceramics, fine wire and apprentices share slow boats. Twinwake shops also open downwards.
+Waterways in western Veyra connect the watch shops of Hoshikawa and the kilns of Glazeford to the Mirror Coast in the east. Ceramics, fine wire and apprentices share slow boats. Twinwake shops also open downwards.
 
 日语、普通话和河工暗号沿河变调。夜里靛布染深，焊火发白。灯节吃米曲甜汤和齿轮脆饼，作坊把本年最不合格的零件挂在门外，看谁能说出它还能做什么。
 
@@ -247,9 +269,9 @@ Bulk buying can lower fees and material costs. A sole supplier can stop a street
 
 **蓝线走在影子里 / Where the blue seam runs** · [地名册 / Places](atlas.md#sandsea) · [街区走读 / On foot](streets.md#azran)
 
-西岭雨影下的干盆地，盐泽和峡谷一路向东接南平原。蓄水池、编篷、玻璃砂、日照台是常见的谋生去处。沙海北边的伞湾仍用旧水道叫路名，天上可以两年不下雨。
+西岭雨影下的干盆地。盐车沿峡谷到东岸，越过琥珀海峡去南平原。蓄水池、编篷、玻璃砂、日照台是常见的谋生去处。沙海北边的伞湾仍用旧水道叫路名，天上可以两年不下雨。
 
-A dry basin in Xiling’s rain shadow. Salt pans and ravines open east to the South Plains. Cistern crews, weavers, glass sand yards and solar stations hire here. Parasol Bay still names roads after canals through two-year droughts.
+A dry basin in Xiling’s rain shadow. Salt trains follow the ravines to the east coast and cross Amber Strait to the South Plains. Cistern crews, weavers, glass sand yards and solar stations hire here. Parasol Bay still names roads after canals through two-year droughts.
 
 阿拉伯语、柏柏尔语诸变体和驿路上的多种商用语并用。看篷底才看见城里的颜色。蓝线、赭墙、铜盘的反光。枣泥饼和酸乳分两顿吃，正午只留修篷人走街。
 
@@ -281,9 +303,9 @@ An interim order can travel faster than a person. A mayor may hold a second post
 
 **有水就有棋盘 / A chessboard by every sluice** · [地名册 / Places](atlas.md#plains)
 
-沙海下游的粮区，北接河织，水路向南汇入赤湾，铁路往东接镜海。稻、麦、棉、瓜各占一季的路权。白格市的市政钟对着水闸，开闸前棋摊先收桌。
+穗原洲北部的粮区，西隔琥珀海峡与沙海相望。河水向南汇入赤湾，跨海列车往东北到河织，往东到镜海。稻、麦、棉、瓜各占一季的路权。白格市的市政钟对着水闸，开闸前棋摊先收桌。
 
-Farmland downstream of Sandsea. North to Loomwater, south by water to Chiwan, east by rail to Mirror Coast. Rice, wheat, cotton and melons each get a season of priority. Whitefield’s clock faces a sluice. The chess tables fold first.
+The grain belt of northern Sorelia faces Sandsea across Amber Strait. Rivers flow south to Chiwan. Trains cross the sea northeast to Loomwater and east to the Mirror Coast. Rice, wheat, cotton and melons each get a season of priority. Whitefield’s clock faces a sluice. The chess tables fold first.
 
 普通话、印地语、泰米尔语和本地农时词汇混用。晒棉场雪白，水渠发乌。灌水节用黑白芝麻团摆两军，先过桥的孩子有权决定哪一边先走。
 
@@ -298,9 +320,9 @@ The region wants stable prices now. Towns need seed for next season. When freigh
 
 **木头要留下年轮 / Keep the rings in the timber** · [地名册 / Places](atlas.md#forests)
 
-铁脊和北原之间的高纬林带，越往西河越窄。林场、树脂厂、观火塔和康复小镇共用一条河运线。白桦市开听证会，唱松市先报当天有没有松塔落下来。
+松脊洲的高纬林带，南接铁脊，东隔海峡与北原相望。越往西河越窄。林场、树脂厂、观火塔和康复小镇共用一条河运线。白桦市开听证会，唱松市先报当天有没有松塔落下来。
 
-High forests between Ironspine and Northmoor. Rivers narrow westward. Timber crews, resin works, fire lookouts and recovery towns share river traffic. Hearings in Whitebirch, daily cone-fall reports in Singing Pine.
+The high-latitude forests of Keldren border Ironspine to the south and face Northmoor across the eastern strait. Rivers narrow westward. Timber crews, resin works, fire lookouts and recovery towns share river traffic. Hearings in Whitebirch, daily cone-fall reports in Singing Pine.
 
 俄语、芬兰语、普通话和林场呼号混在短波里。松绿、雾灰、号衣黄。开河时把腌菇铺在烫手的土豆饼上，外出的人把第一根漂木留给漂回来的船。
 
