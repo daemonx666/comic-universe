@@ -181,3 +181,7 @@ They waited too long for the next knock. Rocky listened. Tore the sheet off his 
 一只没有手的木头小孩蜷在老人身旁，两只胳膊夹着一根断梆子，睡得眼泪糊了一脸。
 
 Curled up beside the old man a wooden boy with no hands slept with a broken block between his arms. Dried tears all over his face.
+
+---
+
+[下一回 / Continue · 零号病区的访客 Ⅶ · 一张不肯见人的脸 / Visitors to Ward Zero VII · The Face He Wouldn’t Show](../shelf/the-light-on-his-face.md)
