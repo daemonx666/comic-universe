@@ -4988,3 +4988,27 @@ One country on Earth. Arch Hall still has a king. Once a year he takes a bite of
 拳王退役十年，开了家给人叫醒午觉的店。城里一百零八尊石像今天约了同一个钟点。
 
 Ten years after retiring the champion wakes people from naps for a living. All 108 statues in town have booked the same minute.
+
+### 587 · [十六点零五 · 请把情话扔进河里 / 4.05 pm · Throw the Sweet Talk in the River](../shelf/a-stone-for-every-word.md)
+
+腹河市 / Riverwithin　｜　地底爱情 · 书信 / Underground romance, letters
+
+在腹河，说出口的话会变成石子。一对离婚十年的老人因为非法修桥，又要一起出庭。
+
+Words spoken in Riverwithin turn into pebbles. Ten years after their divorce two people are back in court for building a bridge without permission.
+
+### 588 · [十八点二十 · 天花板上的证人 / 6.20 pm · Witness on the Ceiling](../shelf/a-chair-on-the-ceiling.md)
+
+倒檐市 / Underhang　｜　地底刑侦 · 密室 / Underground crime, locked room
+
+一间没有楼上的公寓里，死人倒在天花板上。楼下老太太坚持说，从头到尾，死者都在她家吃饭。
+
+A dead man on the ceiling of a top-floor flat. The woman downstairs insists he was having dinner with her the whole time.
+
+### 589 · [二十点十分 · 我们星球的第一位大使 / 8.10 pm · Our Planet’s First Ambassador](../shelf/first-offworld-ambassador.md)
+
+水星井市 / Quicksilver　｜　地外接触 · 家庭喜剧 / First contact, family comedy
+
+地球人降落在外星的第二十九年，探险队长的女儿发现，爸爸当年没飞出去，往地下钻了八百公里。
+
+Twenty-nine years after the landing on an alien world, the expedition leader’s daughter learns that Dad went eight hundred kilometres into the ground.
