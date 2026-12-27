@@ -261,3 +261,7 @@ Never play a tremor for laughs. Establish the extra beat in Pip’s third step a
 | 1 | 豆雀抬脚。嗒，嗒，嗒嗒。 | Pip lifts a foot. Tap, tap, tadap. |
 | 2 | 赤狐迟疑一会儿。嗒，嗒。 | Russet hesitates. Tap, tap. |
 | 3 | 小孩站在长桌边，补出最后两下。狐狸跟上了。十座金杯的底面同时映出一只正在跳舞的狐狸。 | The child at the table supplies the last two beats. The fox joins in. Ten golden trophy bases reflect a fox dancing. |
+
+---
+
+[星川第二季 / Hoshikawa II · 逆流赛季 01 · 回信迟了四十五年 / Racing Upstream 01 · Forty-Five Years Late](../hoshikawa/upstream-01.md)

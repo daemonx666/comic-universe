@@ -115,3 +115,7 @@ Below the podium the two women swap parts. The fox learns to dance.
 ---
 
 [地方传说 / Local legend · 元年异闻 · 不会过河的鱼 / Year One · A Fish That Couldn’t Cross the River](../hoshikawa/year-one.md)
+
+---
+
+[星川第二季 / Hoshikawa II · 逆流赛季 01 · 回信迟了四十五年 / Racing Upstream 01 · Forty-Five Years Late](../hoshikawa/upstream-01.md)

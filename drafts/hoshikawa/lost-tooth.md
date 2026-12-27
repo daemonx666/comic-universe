@@ -103,3 +103,7 @@ After [Lose One for Me](README.md). A twelve-page pantomime. Keep all directions
 **12** Dawn. Two animals dance on the bench again. Mio turns over the paper. A fresh oily handprint. A matching hand enters the frame. She takes it. Tilt down to their shoes. The old wooden lion, a tooth short, gives Pip a conspiratorial wink.
 
 **人物余味 / Aftertaste**　父亲仍欠女儿公开署名和道歉。这一晚只还一颗牙。 / He still owes her public credit and an apology. Tonight he gives back one tooth.
+
+---
+
+[星川第二季 / Hoshikawa II · 逆流赛季 01 · 回信迟了四十五年 / Racing Upstream 01 · Forty-Five Years Late](../hoshikawa/upstream-01.md)
