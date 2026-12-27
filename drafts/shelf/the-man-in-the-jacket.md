@@ -207,3 +207,7 @@ Joe shut both eyes. A full minute passed before he opened them. A bright spot of
 「是你啊。小石。」
 
 “There you are. Rocky.”
+
+---
+
+[下一回 / Continue · 零号病区的访客 Ⅹ · 左三十九，右四十 / Visitors to Ward Zero X · Left 39, Right 40](../shelf/two-different-sizes.md)

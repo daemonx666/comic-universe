@@ -62,7 +62,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **没有通缉照的人 / No Picture on the Poster**　[521](../shelf/thirteenth-key.md) → [522](../shelf/family-portrait-in-wax.md) → [523](../shelf/stairs-between-the-boats.md) → [524](../shelf/floating-school.md) → [525](../shelf/the-boatman-smiles.md) → [526](../shelf/the-one-who-waits.md) → [527](../shelf/somebody-blinked.md) → [528](../shelf/fifth-man-in-the-water.md) → [529](../shelf/clip-ons.md) → [530](../shelf/a-second-before-one.md)
 - **转校生来自地外 / Our Transfer Student Is from Space**　[531](../shelf/desk-for-one.md) → [532](../shelf/absent-with-lid-open.md) → [533](../shelf/serve-on-my-back.md) → [534](../shelf/family-seating.md) → [535](../shelf/everything-with-a-leg.md) → [536](../shelf/green-table-speaks.md) → [537](../shelf/thirty-six-season-tickets.md) → [538](../shelf/cone-doubles.md) → [539](../shelf/nobody-moves-the-desk.md) → [540](../shelf/four-paces-home.md)
 - **市民来电 / Calls from the Public**　[541](../shelf/horns-at-the-lights.md) → [542](../shelf/an-apology-bought-in-bulk.md) → [543](../shelf/room-for-a-violin.md) → [544](../shelf/a-vote-against-me.md) → [545](../shelf/tail-number-seventeen.md) → [546](../shelf/the-seventh-receiver.md) → [547](../shelf/organ-up-six-flights.md) → [548](../shelf/trains-before-the-whistle.md) → [549](../shelf/please-let-me-in.md) → [550](../shelf/a-stop-called-here.md)
-- **零号病区的访客 / Visitors to Ward Zero**　[551](../shelf/bring-back-a-hand.md) → [552](../shelf/one-bowl-too-many.md) → [553](../shelf/a-horse-in-the-windpipe.md) → [554](../shelf/get-your-shoes-on.md) → [555](../shelf/names-you-only-hear-at-home.md) → [556](../shelf/before-the-next-knock.md) → [557](../shelf/the-light-on-his-face.md) → [558](../shelf/a-finger-in-the-paint.md) → [559](../shelf/the-man-in-the-jacket.md)
+- **零号病区的访客 / Visitors to Ward Zero**　[551](../shelf/bring-back-a-hand.md) → [552](../shelf/one-bowl-too-many.md) → [553](../shelf/a-horse-in-the-windpipe.md) → [554](../shelf/get-your-shoes-on.md) → [555](../shelf/names-you-only-hear-at-home.md) → [556](../shelf/before-the-next-knock.md) → [557](../shelf/the-light-on-his-face.md) → [558](../shelf/a-finger-in-the-paint.md) → [559](../shelf/the-man-in-the-jacket.md) → [560](../shelf/two-different-sizes.md)
 
 <a id="vol-01"></a>
 
@@ -4759,3 +4759,11 @@ Rose intends to give Lights Out two new eyes. The person most afraid she’ll ta
 铁闸只差一掌宽就能落下。一家人得把留在门底下的那一小截人也接回来。
 
 A palm’s width and the shutter will close. One little piece of a man still has to come through.
+
+### 560 · [零号病区的访客 Ⅹ · 左三十九，右四十 / Visitors to Ward Zero X · Left 39, Right 40](../shelf/two-different-sizes.md)
+
+灰泉市 / Cinderwell　｜　怪谈 · 探视簿拾 / Strange tales, visitors’ book 10
+
+白日井纪念馆改期开门。潘家三口这天也有一件要紧事，得等天亮才知道能不能去办。
+
+The Sunwell museum postpones its opening. The Pans have an important errand too. They won’t know until daybreak whether they can go.
