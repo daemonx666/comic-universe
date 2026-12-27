@@ -87,3 +87,7 @@ An ordinary voice after the long silence on page 31. The question twice on page 
 | 3 | 「那件叫上颌止回……」神田胜没说完。澪把手里一截纸往他那边推。 | “The upper jaw non-return…” Masaru stops. Mio pushes the little strip toward him. |
 | 4 | 「你总记得叫什么。十年里你跟一百个人讲过它叫什么。我叫神田澪，爸。我听见你在台上一次都没说过。」 | “You always knew its name. In ten years you’ve told a hundred people what it’s called. I’m Mio Kanda, Dad. Never once heard you say that up there.” |
 | 5 | 外面，一只赤狐嚼出一个刚刚能放下那张小纸条的浅槽。等他写。 | Outside a copper fox chews a little slot exactly wide enough for that strip. Waits for him to write. |
+
+---
+
+[下一回 / Continue · 逆流赛季 10 · 两行字 / Racing Upstream 10 · Two Lines](../hoshikawa/upstream-10.md)

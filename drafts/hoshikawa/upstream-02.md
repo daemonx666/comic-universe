@@ -69,7 +69,7 @@ Old oxidised oil marks, then fresh cuts. Recognise the plans by the number of le
 | 格 | 画面、动作与对白 | Panel, action and dialogue |
 | --- | --- | --- |
 | 1 | 咔嚓。剪子一合，黑缎套散开。折了十折的图纸弹过两张工作台，折返到饭桌前，碰翻了一瓶不肯倒出来的酱油。 | Snip. Black stitches give. A concertina of ten sheets springs over two benches, doubles back to the dinner table. Topples a stubborn bottle of sauce. |
-| 2 | 第一张图纸。狐狸有五条腿。一旁贴着一绺被齿轮咬断的黑头发。澪赶紧把手盖上去。 | First design. Five legs. A wisp of black hair caught in the gears taped beside the drawing. Mio slaps a hand over it. |
+| 2 | 第一张图纸。狐狸有五条腿。第五条腿上画着一道折纸用的歪斜虚线。一旁贴着一绺被齿轮咬断的黑头发。澪赶紧把手盖上去。 | First design. Five legs. A crooked dotted fold down the fifth. A wisp of black hair caught in the gears taped beside the drawing. Mio slaps a hand over it. |
 | 3 | 灯里「第五条干吗的？」澪「换发条的时候，怕它坐在地上凉。」 | Akari. “What’s the fifth for?” Mio. “Stops it sitting on a cold floor when I change the spring.” |
 | 4 | 最后一张图纸。清清爽爽四只脚，旁边十个深深浅浅的油脚印。从第一年到最后一年，每年用当天最先动起来的那只爪子盖一次。 | Last sheet. Four elegant feet. Ten oily prints down the edge. From year one to the last, a mark from the first paw to move each season. |
 | 5 | 父亲伸手去接。「我拿去让他们改名字。」澪把图纸抱住。「是改名字，还是在你的名字底下再加小小一行？」 | Father holds out a hand. “I’ll have the names changed.” Mio gathers up the paper. “Changed? Or do I still get the little line under you?” |

@@ -258,3 +258,24 @@ A separate case after The Thirteenth Shift. Look back at the shoes on page 2 and
 | 478 | [到桥上来 / Come Out on the Bridge](../blackridge/ember-08.md) | P29–32 | 20 |
 | 479 | [最后一个往下走 / Last One Down](../blackridge/ember-09.md) | P33–36 | 22 |
 | 480 | [未告知 / Did Not Inform](../blackridge/ember-10.md) | P37–40 | 22 |
+
+## 星川市 / Hoshikawa　·　[逆流赛季 / Racing Upstream](../hoshikawa/upstream-01.md)
+
+36 页、166 格 / 36 pages, 166 panels
+
+第 7–30 页全程无字。风向、反光和三段不同粗细的线，能带你找到狐狸，也能领你去四十五年前的小纸行。
+
+No lettering on pages 7–30. Follow the wind, reflections and threads to the fox and a paper shop from forty-five years ago.
+
+| 回 / Part | 标题 / Title | 页 / Pages | 格 / Panels |
+| --- | --- | --- | --- |
+| 481 | [回信迟了四十五年 / Forty-Five Years Late](../hoshikawa/upstream-01.md) | P01–03 | 16 |
+| 482 | [十个脚印 / Ten Paw Prints](../hoshikawa/upstream-02.md) | P04–06 | 16 |
+| 483 | [走错了的线 / The Wrong Wire](../hoshikawa/upstream-03.md) | P07–10 | 15 |
+| 484 | [鸟嘴合上时 / When the Beak Shuts](../hoshikawa/upstream-04.md) | P11–14 | 19 |
+| 485 | [她的第五条腿 / The Fifth Leg](../hoshikawa/upstream-05.md) | P15–18 | 18 |
+| 486 | [一百个裁缝 / A Hundred Tailors](../hoshikawa/upstream-06.md) | P19–22 | 15 |
+| 487 | [恰好多了半步 / Half a Step to Spare](../hoshikawa/upstream-07.md) | P23–26 | 18 |
+| 488 | [四十五年后的河灯 / A Lantern, Forty-Five Years On](../hoshikawa/upstream-08.md) | P27–30 | 17 |
+| 489 | [改大一点 / Bigger Type](../hoshikawa/upstream-09.md) | P31–33 | 15 |
+| 490 | [两行字 / Two Lines](../hoshikawa/upstream-10.md) | P34–36 | 17 |

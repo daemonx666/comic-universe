@@ -57,7 +57,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **冬日来电 / Winter Call**　[451](../northwick/winter-01.md) → [452](../northwick/winter-02.md) → [453](../northwick/winter-03.md) → [454](../northwick/winter-04.md) → [455](../northwick/winter-05.md) → [456](../northwick/winter-06.md) → [457](../northwick/winter-07.md) → [458](../northwick/winter-08.md) → [459](../northwick/winter-09.md) → [460](../northwick/winter-10.md)
 - **漂流旅店 / Hotel Adrift**　[461](../san-vela/adrift-01.md) → [462](../san-vela/adrift-02.md) → [463](../san-vela/adrift-03.md) → [464](../san-vela/adrift-04.md) → [465](../san-vela/adrift-05.md) → [466](../san-vela/adrift-06.md) → [467](../san-vela/adrift-07.md) → [468](../san-vela/adrift-08.md) → [469](../san-vela/adrift-09.md) → [470](../san-vela/adrift-10.md)
 - **山中有火 / Fire Under the Mountain**　[471](../blackridge/ember-01.md) → [472](../blackridge/ember-02.md) → [473](../blackridge/ember-03.md) → [474](../blackridge/ember-04.md) → [475](../blackridge/ember-05.md) → [476](../blackridge/ember-06.md) → [477](../blackridge/ember-07.md) → [478](../blackridge/ember-08.md) → [479](../blackridge/ember-09.md) → [480](../blackridge/ember-10.md)
-- **逆流赛季 / Racing Upstream**　[481](../hoshikawa/upstream-01.md) → [482](../hoshikawa/upstream-02.md) → [483](../hoshikawa/upstream-03.md) → [484](../hoshikawa/upstream-04.md) → [485](../hoshikawa/upstream-05.md) → [486](../hoshikawa/upstream-06.md) → [487](../hoshikawa/upstream-07.md) → [488](../hoshikawa/upstream-08.md) → [489](../hoshikawa/upstream-09.md)
+- **逆流赛季 / Racing Upstream**　[481](../hoshikawa/upstream-01.md) → [482](../hoshikawa/upstream-02.md) → [483](../hoshikawa/upstream-03.md) → [484](../hoshikawa/upstream-04.md) → [485](../hoshikawa/upstream-05.md) → [486](../hoshikawa/upstream-06.md) → [487](../hoshikawa/upstream-07.md) → [488](../hoshikawa/upstream-08.md) → [489](../hoshikawa/upstream-09.md) → [490](../hoshikawa/upstream-10.md)
 
 <a id="vol-01"></a>
 
@@ -4166,3 +4166,11 @@ The papermaker receives a gift from upstream. A battered wooden paw still holdin
 神田澪一进纸行就看见父亲在给自己写一张很长的说明。她把稿纸整叠拿走，只给他留了一小条。
 
 Mio walks into the paper shop to find her father working on a very long explanation. She takes away the whole pad and leaves him a strip.
+
+### 490 · [逆流赛季 10 · 两行字 / Racing Upstream 10 · Two Lines](../hoshikawa/upstream-10.md)
+
+星川市 / Hoshikawa　｜　星川第二季 · 机械童话 / Hoshikawa II, clockwork fable · P34–36 · 17 格 / 17 panels
+
+昨天那一千二百四十个字没读给谁听。今天父亲要说的两行字，商会的人等了他很久。
+
+Nobody heard yesterday’s twelve hundred and forty words. The guild waits a long time for the two lines Masaru has brought today.
