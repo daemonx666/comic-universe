@@ -62,7 +62,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **没有通缉照的人 / No Picture on the Poster**　[521](../shelf/thirteenth-key.md) → [522](../shelf/family-portrait-in-wax.md) → [523](../shelf/stairs-between-the-boats.md) → [524](../shelf/floating-school.md) → [525](../shelf/the-boatman-smiles.md) → [526](../shelf/the-one-who-waits.md) → [527](../shelf/somebody-blinked.md) → [528](../shelf/fifth-man-in-the-water.md) → [529](../shelf/clip-ons.md) → [530](../shelf/a-second-before-one.md)
 - **转校生来自地外 / Our Transfer Student Is from Space**　[531](../shelf/desk-for-one.md) → [532](../shelf/absent-with-lid-open.md) → [533](../shelf/serve-on-my-back.md) → [534](../shelf/family-seating.md) → [535](../shelf/everything-with-a-leg.md) → [536](../shelf/green-table-speaks.md) → [537](../shelf/thirty-six-season-tickets.md) → [538](../shelf/cone-doubles.md) → [539](../shelf/nobody-moves-the-desk.md) → [540](../shelf/four-paces-home.md)
 - **市民来电 / Calls from the Public**　[541](../shelf/horns-at-the-lights.md) → [542](../shelf/an-apology-bought-in-bulk.md) → [543](../shelf/room-for-a-violin.md) → [544](../shelf/a-vote-against-me.md) → [545](../shelf/tail-number-seventeen.md) → [546](../shelf/the-seventh-receiver.md) → [547](../shelf/organ-up-six-flights.md) → [548](../shelf/trains-before-the-whistle.md) → [549](../shelf/please-let-me-in.md) → [550](../shelf/a-stop-called-here.md)
-- **零号病区的访客 / Visitors to Ward Zero**　[551](../shelf/bring-back-a-hand.md) → [552](../shelf/one-bowl-too-many.md) → [553](../shelf/a-horse-in-the-windpipe.md)
+- **零号病区的访客 / Visitors to Ward Zero**　[551](../shelf/bring-back-a-hand.md) → [552](../shelf/one-bowl-too-many.md) → [553](../shelf/a-horse-in-the-windpipe.md) → [554](../shelf/get-your-shoes-on.md) → [555](../shelf/names-you-only-hear-at-home.md) → [556](../shelf/before-the-next-knock.md)
 
 <a id="vol-01"></a>
 
@@ -4711,3 +4711,27 @@ Everyone knows 246 people got out of Sunwell. The cook insists somebody never br
 给纸马补肚子之前，潘蔷得先让它吐出最后一口气。那口气里，有人吹了个她很久没吹过的口哨。
 
 Before Rose can mend a paper horse, it must let out one last breath. Somebody in it whistles a tune she’s forgotten how to make.
+
+### 554 · [零号病区的访客 Ⅳ · 去把鞋穿上 / Visitors to Ward Zero IV · Get Your Shoes On](../shelf/get-your-shoes-on.md)
+
+灰泉市 / Cinderwell　｜　怪谈 · 探视簿肆 / Strange tales, visitors’ book 4
+
+高跷先生登门，一条腿在零号病区，另一条腿已经到了白日井。从这头走到那头，潘蔷只走了七步。
+
+Mr. Stilts visits. One leg in Ward Zero, the other down at Sunwell. Rose needs only seven steps to get between them.
+
+### 555 · [零号病区的访客 Ⅴ · 外头没人这么叫他 / Visitors to Ward Zero V · The Name They Used at Home](../shelf/names-you-only-hear-at-home.md)
+
+灰泉市 / Cinderwell　｜　怪谈 · 探视簿伍 / Strange tales, visitors’ book 5
+
+为了把一个五十岁的男人从墙上请下来，潘家父女得先想起他断奶以前的名字。
+
+To get a fifty-year-old man down from the wall the Pans must remember what they called him before he was weaned.
+
+### 556 · [零号病区的访客 Ⅵ · 不许天亮 / Visitors to Ward Zero VI · No Daybreak Allowed](../shelf/before-the-next-knock.md)
+
+灰泉市 / Cinderwell　｜　怪谈 · 探视簿陆 / Strange tales, visitors’ book 6
+
+小石跟着妹妹回到病区，见到了妹妹七岁那年许愿请来的孩子。
+
+Rocky follows his sister to the ward and finds the child Rose wished into existence at seven.

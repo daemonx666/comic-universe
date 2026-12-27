@@ -197,3 +197,7 @@ He held her hand down on the edge of the bed. Got it out fast.
 「别再敲开神像的背。你哥哥还在里头喘气。」
 
 “Don’t open the backs of any more gods. Your brother’s still breathing in there.”
+
+---
+
+[下一回 / Continue · 零号病区的访客 Ⅳ · 去把鞋穿上 / Visitors to Ward Zero IV · Get Your Shoes On](../shelf/get-your-shoes-on.md)
