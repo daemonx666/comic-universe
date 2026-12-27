@@ -91,3 +91,7 @@ Fifty-eight. Keeper of the equipment room. Pencil behind each ear. Repairs thing
 | 2 | 晓晓拿花边剪刀沿着照片底边剪。「这么多腿，多吓人，裁一点。」 | Dawn gets out the pinking shears. “All those legs’ll frighten people. Crop a bit.” |
 | 3 | 次日标题「我校新星，腿上功夫了得」。 | Next day. RISING STAR, A MASTER OF FOOTWORK. |
 | 4 | 照片上只剩一对辫子。小满翻到另一版。「我腿呢？」 | Just two plaits in the photograph. Mimi turns the page. “Where are my legs?” |
+
+---
+
+[下一回 / Continue · 转校生来自地外 04 · 家长请坐 / Our Transfer Student Is from Space 04 · Please Be Seated](../shelf/family-seating.md)

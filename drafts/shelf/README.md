@@ -60,7 +60,7 @@ The main era begins in Earth Year 217. Prequels and possible futures carry indiv
 - **逆流赛季 / Racing Upstream**　[481](../hoshikawa/upstream-01.md) → [482](../hoshikawa/upstream-02.md) → [483](../hoshikawa/upstream-03.md) → [484](../hoshikawa/upstream-04.md) → [485](../hoshikawa/upstream-05.md) → [486](../hoshikawa/upstream-06.md) → [487](../hoshikawa/upstream-07.md) → [488](../hoshikawa/upstream-08.md) → [489](../hoshikawa/upstream-09.md) → [490](../hoshikawa/upstream-10.md)
 - **日落之前 / Before Sundown**　[491](../azran/sundown-01.md) → [492](../azran/sundown-02.md) → [493](../azran/sundown-03.md) → [494](../azran/sundown-04.md) → [495](../azran/sundown-05.md) → [496](../azran/sundown-06.md) → [497](../azran/sundown-07.md) → [498](../azran/sundown-08.md) → [499](../azran/sundown-09.md) → [500](../azran/sundown-10.md)
 - **没有通缉照的人 / No Picture on the Poster**　[521](../shelf/thirteenth-key.md) → [522](../shelf/family-portrait-in-wax.md) → [523](../shelf/stairs-between-the-boats.md) → [524](../shelf/floating-school.md) → [525](../shelf/the-boatman-smiles.md) → [526](../shelf/the-one-who-waits.md) → [527](../shelf/somebody-blinked.md) → [528](../shelf/fifth-man-in-the-water.md) → [529](../shelf/clip-ons.md) → [530](../shelf/a-second-before-one.md)
-- **转校生来自地外 / Our Transfer Student Is from Space**　[531](../shelf/desk-for-one.md) → [532](../shelf/absent-with-lid-open.md) → [533](../shelf/serve-on-my-back.md)
+- **转校生来自地外 / Our Transfer Student Is from Space**　[531](../shelf/desk-for-one.md) → [532](../shelf/absent-with-lid-open.md) → [533](../shelf/serve-on-my-back.md) → [534](../shelf/family-seating.md) → [535](../shelf/everything-with-a-leg.md) → [536](../shelf/green-table-speaks.md)
 
 <a id="vol-01"></a>
 
@@ -4541,3 +4541,27 @@ On the first day Jules reports that somebody has written answers on a fellow stu
 校队相中了会跑的课桌。小满看中了一张从来不跑的乒乓球台。
 
 The school team has its eye on a running desk. Mimi has eyes for a stationary ping-pong table.
+
+### 534 · [转校生来自地外 04 · 家长请坐 / Our Transfer Student Is from Space 04 · Please Be Seated](../shelf/family-seating.md)
+
+唱松市 / Singing Pine　｜　四格 × 6 / 6 four-panel strips
+
+开家长会那天，邱老师的座位表上多了一列直径。
+
+For parents’ evening Wendy adds a column to her seating plan. Diameter.
+
+### 535 · [转校生来自地外 05 · 旧货换新锅 / Our Transfer Student Is from Space 05 · Trade in Your Old Stuff](../shelf/everything-with-a-leg.md)
+
+唱松市 / Singing Pine　｜　四格 × 6 / 6 four-panel strips
+
+校庆义卖，旧货商出价买小满的腿。他还不知道自己是第几位。
+
+At the school fundraiser a dealer bids for Mimi’s legs. He has no idea where he stands in the queue.
+
+### 536 · [转校生来自地外 06 · 前辈开口了 / Our Transfer Student Is from Space 06 · The Old Timer Speaks](../shelf/green-table-speaks.md)
+
+唱松市 / Singing Pine　｜　四格 × 6 / 6 four-panel strips
+
+大价钱买回来的球台，到家后一动不动。庞老板特地请来一位翻译。
+
+The dealer’s expensive new table won’t budge. He sends for an interpreter.
