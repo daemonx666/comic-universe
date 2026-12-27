@@ -6,7 +6,7 @@
 
 The main era begins in Earth Year 217. Prequels and possible futures carry individual dates. One country, many local ways of life. Read serials in the order below. These are non-canon drafts with occasional horror and spoilers.
 
-[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40) · [寂静之城 · 逐格版 / City of Silence · Panel script](#vol-41) · [岚谷 · 云上的地址 / Langu · Address Above the Clouds](#vol-42) · [双桥 · 第三张脸 / Shuangqiao · A Third Face](#vol-43) · [格兰维尔 · 禁书修复室 / Granville · The Banned Book Bindery](#vol-44) · [霓光 · 夜间重播 / Neonfall · Late Repeat](#vol-45) · [诺斯维克 · 冬日来电 / Northwick · Winter Call](#vol-46) · [圣维拉 · 漂流旅店 / San Vela · Hotel Adrift](#vol-47) · [黑岩 · 山中有火 / Blackridge · Fire Under the Mountain](#vol-48) · [星川 · 逆流赛季 / Hoshikawa · Racing Upstream](#vol-49) · [阿兹兰 · 日落之前 / Azran · Before Sundown](#vol-50)
+[普通人的另一面 / Unusual Lives](#vol-01) · [十城加映 / More from the First Ten Cities](#vol-02) · [反派主场 / The Villains Take the Lead](#vol-03) · [民间异常物目录 / Curiosities in Circulation](#vol-04) · [离地一厘米 / One Centimeter Above Earth](#vol-05) · [别处来的人 / Arrivals](#vol-06) · [一日英雄 / Heroes for a Day](#vol-07) · [夜班特别调查 / After-Hours Investigations](#vol-08) · [大事发生以前 / Before It All Happened](#vol-09) · [无主之能 / Unclaimed Powers](#vol-10) · [失控研究室 / Laboratory Incidents](#vol-11) · [英雄下班后 / Off-Duty Heroes](#vol-12) · [搭档招募中 / Partners Wanted](#vol-13) · [星际长途 / Interstellar Passage](#vol-14) · [十城长篇脚本 / Ten Cities on the Page](#vol-15) · [今天，坏人赢了 / Today the Villain Wins](#vol-16) · [城市里的另一层 / The Other Side of Town](#vol-17) · [城市危机 / Cities in Peril](#vol-18) · [远方来信 / Letters from Afar](#vol-19) · [未来的证词 / Future Witnesses](#vol-20) · [野生英雄社 / Heroes in the Wild](#vol-21) · [无名之辈 / Names Unlisted](#vol-22) · [怪物家谱 / A Family of Monsters](#vol-23) · [装备维修日 / In the Workshop](#vol-24) · [第七次黎明 / The Seventh Dawn](#vol-25) · [反派的学徒 / Villains’ Apprentices](#vol-26) · [小小的宇宙 / Pocket Universes](#vol-27) · [消失的周末 / The Missing Weekend](#vol-28) · [故乡在地球 / Earth Is Home](#vol-29) · [最后一个普通人 / The Last Ordinary Human](#vol-30) · [危险失物招领 / Hazardous Lost Property](#vol-31) · [飞行学校 / The Flight School](#vol-32) · [英雄的对手 / Opposite Numbers](#vol-33) · [雪线以下 / Below the Snow Line](#vol-34) · [铁雨 / Iron Rain](#vol-35) · [会计部有条龙 / A Dragon in Accounts](#vol-36) · [并肩 / Side by Side](#vol-37) · [地球历元年 / Earth Year One](#vol-38) · [英雄招聘会 / Heroes Wanted](#vol-39) · [向老朋友开火 / Friendly Fire](#vol-40) · [寂静之城 · 逐格版 / City of Silence · Panel script](#vol-41) · [岚谷 · 云上的地址 / Langu · Address Above the Clouds](#vol-42) · [双桥 · 第三张脸 / Shuangqiao · A Third Face](#vol-43) · [格兰维尔 · 禁书修复室 / Granville · The Banned Book Bindery](#vol-44) · [霓光 · 夜间重播 / Neonfall · Late Repeat](#vol-45) · [诺斯维克 · 冬日来电 / Northwick · Winter Call](#vol-46) · [圣维拉 · 漂流旅店 / San Vela · Hotel Adrift](#vol-47) · [黑岩 · 山中有火 / Blackridge · Fire Under the Mountain](#vol-48) · [星川 · 逆流赛季 / Hoshikawa · Racing Upstream](#vol-49) · [阿兹兰 · 日落之前 / Azran · Before Sundown](#vol-50) · [第一次作恶 / First Offence](#vol-51)
 
 ## 连载顺序 / Reading order
 
@@ -4259,3 +4259,31 @@ Rima has always counted from the rear. When there’s nobody in the last place t
 日落会把所有影子送回去。那以后谁还肯留下来跳舞，就得一双脚一双脚地问了。
 
 Sundown sends every shadow home. If you want to know who’ll stay for a second dance you have to ask each pair of feet.
+
+<a id="vol-51"></a>
+
+## 51　第一次作恶 / First Offence
+
+### 501 · [掌声交出来 / Give Me the Applause](../shelf/hand-over-the-cheering.md)
+
+松节市 / Knotpine　｜　反派起源 · 超人体质 / A villain’s beginning, superhuman strength
+
+贺迁可以把别人为他鼓过的掌存进骨头里。救人第九年，他第一次走进一位刚刚获救的女店主家里，要求对方把手拍疼。
+
+Qian He stores the applause he earns in his bones. Nine years into a rescue career he visits a woman he’s saved and asks her to clap until it hurts.
+
+### 502 · [地图上最后一排 / Last Row on the Map](../shelf/last-desk-atlas.md)
+
+针叶市 / Needlepoint　｜　反派起源 · 校园惊悚 / A villain’s beginning, school thriller
+
+全校公认我画的地图最好。毕业旅行回来，老师说我把一个同学落在地图上了。
+
+Everyone at school agreed I drew the best maps. After the class trip our teacher said I’d left a boy on one.
+
+### 503 · [鸽子将军 / General Pigeon](../shelf/monument-of-bird-droppings.md)
+
+冠山市 / Crownpeak　｜　反派起源 · 市政黑色喜剧 / A villain’s beginning, civic farce
+
+在没有国境线的地球上，荣誉卫队最后一位骑兵将军向一千八百只鸽子宣战。战争持续了三天，最后人类失去了广场。
+
+On an Earth without national borders the last mounted general of the guard declares war on eighteen hundred pigeons. Three days later humanity loses the square.
